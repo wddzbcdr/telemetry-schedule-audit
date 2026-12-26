@@ -1,0 +1,15 @@
+{
+  "cases": 375,
+  "rows": 24000,
+  "pairs": 12000,
+  "checks": {
+    "fixed_acquisition_counts": 12000,
+    "rank_support": 360000
+  },
+  "failed": 0,
+  "root_absent": {
+    "": 0,
+    "within_common_": 0,
+    "all_common_": 0
+  }
+}

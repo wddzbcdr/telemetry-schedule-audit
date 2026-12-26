@@ -1,0 +1,22 @@
+{
+  "compact_case_rows": {
+    "rca_rank_heldout90_v1": 1260,
+    "rca_order_v1": 864,
+    "rca_imputation_v1": 3780,
+    "rca_order_imputation_v1": 2592,
+    "rca_phase_sweep90_v1": 17820,
+    "rca_phase_complete90_v1": 17820,
+    "rca_calibration_oracle162_v1": 3888
+  },
+  "independent_checks": {
+    "rca_rank_heldout90_v1": 392,
+    "rca_order_v1": 336,
+    "rca_imputation_v1": 4550,
+    "rca_order_imputation_v1": 4410,
+    "rca_phase_sweep90_v1": 18480,
+    "rca_phase_complete90_v1": 25590,
+    "rca_calibration_oracle162_v1": 5446
+  },
+  "total_checks": 59204,
+  "status": "PASS"
+}

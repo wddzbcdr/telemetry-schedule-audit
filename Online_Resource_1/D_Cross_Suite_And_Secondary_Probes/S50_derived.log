@@ -1,0 +1,17 @@
+ss medium burst4p1 71 33 33 77
+ss medium burst4p2 67 30 30 77
+ss medium full 40 30 30 80
+ss medium rr4 52 29 33 54
+ss small burst4p1 0 33 33 78
+ss small burst4p2 0 30 30 80
+ss small full 0 30 30 80
+ss small rr4 0 33 33 52
+tt medium burst4p1 36 10 10 41
+tt medium burst4p2 36 14 14 40
+tt medium full 25 8 8 42
+tt medium rr4 33 10 10 27
+tt small burst4p1 0 10 10 42
+tt small burst4p2 0 14 14 42
+tt small full 0 8 8 42
+tt small rr4 0 8 10 19
+PASS 5856 derived native candidate comparisons; 976 shared-mask comparisons; 0 restricted root absences kept; 0 equal-mask shared eligible score diffs beyond tolerance (should be interpreted, not hidden).

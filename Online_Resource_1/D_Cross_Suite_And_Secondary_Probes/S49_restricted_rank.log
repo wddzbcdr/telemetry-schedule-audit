@@ -1,0 +1,13 @@
+('ss', 'baro', 'canonical') [80, 30, 30, 80, 0]
+('ss', 'baro', 'carry_nozero') [80, 30, 30, 80, 0]
+('ss', 'baro', 'observed_only') [80, 30, 30, 80, 0]
+('ss', 'nsigma', 'canonical') [80, 45, 45, 80, 0]
+('ss', 'nsigma', 'carry_nozero') [80, 45, 45, 80, 0]
+('ss', 'nsigma', 'observed_only') [80, 45, 45, 80, 0]
+('tt', 'baro', 'canonical') [42, 8, 8, 42, 0]
+('tt', 'baro', 'carry_nozero') [42, 8, 8, 42, 0]
+('tt', 'baro', 'observed_only') [42, 8, 8, 42, 0]
+('tt', 'nsigma', 'canonical') [42, 31, 31, 42, 0]
+('tt', 'nsigma', 'carry_nozero') [42, 31, 31, 42, 0]
+('tt', 'nsigma', 'observed_only') [42, 31, 31, 42, 0]
+PASS 732 exact target ranks after restricting original native order to shared keys; differences in metric tie order do not alter target rank in this full-only control.

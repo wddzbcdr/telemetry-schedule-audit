@@ -1,0 +1,5 @@
+90 cases, main effect, full window: n=90, estimate -8.89 pp, exact 95% limits [-14.44, -3.33]; 97.7% of 1,000 seeds (5,000 draws each) give the same limits
+90 cases, main effect, 60 s: n=90, estimate -2.22 pp, exact 95% limits [-7.78, +3.33]; 80.1% of 1,000 seeds (5,000 draws each) give the same limits
+90 cases, canonical minus no-zero: n=90, estimate -7.78 pp, exact 95% limits [-13.33, -2.22]; 97.6% of 1,000 seeds (5,000 draws each) give the same limits
+72 cases, canonical minus no-zero (balanced vs sorted): n=72, estimate +13.89 pp, exact 95% limits [+6.94, +20.83]; 99.0% of 1,000 seeds (5,000 draws each) give the same limits
+162 cases, canonical minus oracle: n=162, estimate -9.26 pp, exact 95% limits [-14.20, -4.94]; 56.9% of 1,000 seeds (5,000 draws each) give the same limits

@@ -1,0 +1,15 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv*/
+.env
+.env.*
+*.pem
+*.key
+*.docx
+*.whl
+*.parquet
+/build/
+/scratch/
+/primary/*/source/
+/primary/*/runs/

@@ -1,0 +1,204 @@
+{
+  "cases": 122,
+  "small_extra_node_only_cases": 122,
+  "medium_extra_container_only_cases": 122,
+  "support_records": 1464,
+  "shared_metric_slots": 274104,
+  "eligible_shared_slots": 213204,
+  "mismatches": {
+    "eligible_diff": 0,
+    "normal_n_diff": 0,
+    "post_n_diff": 0,
+    "score_exact_diff": 0,
+    "score_tol_diff": 0,
+    "center_exact_diff": 0,
+    "center_tol_diff": 0,
+    "scale_exact_diff": 0,
+    "scale_tol_diff": 0
+  },
+  "shared_order_equal": 1284,
+  "full_canonical_winner_prefix": [
+    {
+      "system": "ss",
+      "view": "medium",
+      "method": "baro",
+      "prefix": "c-",
+      "cases": 68
+    },
+    {
+      "system": "ss",
+      "view": "medium",
+      "method": "baro",
+      "prefix": "s-",
+      "cases": 12
+    },
+    {
+      "system": "ss",
+      "view": "medium",
+      "method": "nsigma",
+      "prefix": "c-",
+      "cases": 61
+    },
+    {
+      "system": "ss",
+      "view": "medium",
+      "method": "nsigma",
+      "prefix": "s-",
+      "cases": 19
+    },
+    {
+      "system": "ss",
+      "view": "shared",
+      "method": "baro",
+      "prefix": "c-",
+      "cases": 36
+    },
+    {
+      "system": "ss",
+      "view": "shared",
+      "method": "baro",
+      "prefix": "s-",
+      "cases": 44
+    },
+    {
+      "system": "ss",
+      "view": "shared",
+      "method": "nsigma",
+      "prefix": "c-",
+      "cases": 32
+    },
+    {
+      "system": "ss",
+      "view": "shared",
+      "method": "nsigma",
+      "prefix": "s-",
+      "cases": 48
+    },
+    {
+      "system": "ss",
+      "view": "small",
+      "method": "baro",
+      "prefix": "c-",
+      "cases": 2
+    },
+    {
+      "system": "ss",
+      "view": "small",
+      "method": "baro",
+      "prefix": "n-",
+      "cases": 77
+    },
+    {
+      "system": "ss",
+      "view": "small",
+      "method": "baro",
+      "prefix": "s-",
+      "cases": 1
+    },
+    {
+      "system": "ss",
+      "view": "small",
+      "method": "nsigma",
+      "prefix": "c-",
+      "cases": 15
+    },
+    {
+      "system": "ss",
+      "view": "small",
+      "method": "nsigma",
+      "prefix": "n-",
+      "cases": 41
+    },
+    {
+      "system": "ss",
+      "view": "small",
+      "method": "nsigma",
+      "prefix": "s-",
+      "cases": 24
+    },
+    {
+      "system": "tt",
+      "view": "medium",
+      "method": "baro",
+      "prefix": "c-",
+      "cases": 42
+    },
+    {
+      "system": "tt",
+      "view": "medium",
+      "method": "nsigma",
+      "prefix": "c-",
+      "cases": 39
+    },
+    {
+      "system": "tt",
+      "view": "medium",
+      "method": "nsigma",
+      "prefix": "s-",
+      "cases": 3
+    },
+    {
+      "system": "tt",
+      "view": "shared",
+      "method": "baro",
+      "prefix": "c-",
+      "cases": 34
+    },
+    {
+      "system": "tt",
+      "view": "shared",
+      "method": "baro",
+      "prefix": "s-",
+      "cases": 8
+    },
+    {
+      "system": "tt",
+      "view": "shared",
+      "method": "nsigma",
+      "prefix": "c-",
+      "cases": 33
+    },
+    {
+      "system": "tt",
+      "view": "shared",
+      "method": "nsigma",
+      "prefix": "s-",
+      "cases": 9
+    },
+    {
+      "system": "tt",
+      "view": "small",
+      "method": "baro",
+      "prefix": "c-",
+      "cases": 3
+    },
+    {
+      "system": "tt",
+      "view": "small",
+      "method": "baro",
+      "prefix": "n-",
+      "cases": 39
+    },
+    {
+      "system": "tt",
+      "view": "small",
+      "method": "nsigma",
+      "prefix": "c-",
+      "cases": 11
+    },
+    {
+      "system": "tt",
+      "view": "small",
+      "method": "nsigma",
+      "prefix": "n-",
+      "cases": 24
+    },
+    {
+      "system": "tt",
+      "view": "small",
+      "method": "nsigma",
+      "prefix": "s-",
+      "cases": 7
+    }
+  ]
+}

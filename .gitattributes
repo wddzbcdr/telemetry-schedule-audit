@@ -1,0 +1,7 @@
+# Preserve bytes in the study manifests, including mixed CRLF/LF records.
+* -text
+*.zip binary
+*.gz binary
+*.pdf binary
+*.png binary
+evidence/OR1_02_Evidence.csv -diff

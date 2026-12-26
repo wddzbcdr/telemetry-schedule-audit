@@ -1,0 +1,11 @@
+PASS  64,877 CSV records, GUIDE, 348 study files, 347 manifest entries, 3 PNGs
+PASS  8 archive manifests, 475 members, 106 Python sources, 16 gzip streams, primary mirror
+PASS  repository checksums
+PASS  selected manuscript and supplement values
+OK primary/MANIFEST_SHA256SUMS: 151 entries
+PASS  59,204 checks on compact records
+2025 interval pairs, one outcome each
+9 cases pass, also with A and B swapped
+PASS: independently reaggregated v0.6 source-derived ranks and native summary; no raw-ranker replay claim
+PASS  S25 output matches expected_audit.txt
+PASS: 14 outputs; 25 source files. No raw replay.

@@ -1,0 +1,13 @@
+{
+  "cases": 162,
+  "conditions": 3600,
+  "failed": 0,
+  "canonical_parity_exact": 1440,
+  "canonical_parity_total": 1440,
+  "identical_matrix_reuse": 972,
+  "unrestricted_absent": 0,
+  "within_common_absent": 0,
+  "all_common_absent": 0,
+  "coverage_rows": 1440,
+  "first_acquisition_rows": 122827
+}

@@ -1,0 +1,9 @@
+cohort,receiver,margin,outcome
+re2,ample,5,NO PRACTICAL DIFFERENCE
+re2,ample,3,INCONCLUSIVE
+re2,queue64,5,UNSUPPORTED
+re2,queue64,3,UNSUPPORTED
+eadro_sn,ample,5,NO PRACTICAL DIFFERENCE
+eadro_sn,ample,3,NO PRACTICAL DIFFERENCE
+eadro_sn,queue64,5,UNSUPPORTED
+eadro_sn,queue64,3,UNSUPPORTED

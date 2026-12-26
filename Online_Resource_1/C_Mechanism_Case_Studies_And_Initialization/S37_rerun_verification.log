@@ -1,0 +1,4 @@
+source_manifest.sha256 16476 31cd77dd6c018ce4ced1931643c3d07dc8dbe1cd863d6bce51ab39b15a3583c9 exact decoded or text match
+summary.csv 1322 62dfff6ad5872a16741233a80f917025bdca44122a09d6c10b98d9c6bebd54d6 exact decoded or text match
+mismatches.csv 9423 f8bdc8979486034dac817782c00c1e9bd0986fc5e6af12a81a503f75a4895eb9 exact decoded or text match
+all_metric_fits.csv.gz 37339159 e1e8d0423a88dd59e3557a9c058492f042389c3feac992df09b3ff16b68cd507 exact decoded or text match

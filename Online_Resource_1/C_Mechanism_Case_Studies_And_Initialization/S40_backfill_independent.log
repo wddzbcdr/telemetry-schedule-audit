@@ -1,0 +1,3 @@
+disk_socket RR16 prefix full card: total backfill 147910 normal from post 12240 beyond prefix 6240 crop first normal-from-post 6480
+cpu_delay RR16 prefix full card: total backfill 127295 normal from post 14400 beyond prefix 15600 crop first normal-from-post 0
+Independent direct checkpoint verification: {'first_records': 122827, 'source_index_timestamp': 122603, 'provenance_identities': 31680, 'rank_support_identities': 54000, 'canonical_parity_flags': 1440} all identities passed.

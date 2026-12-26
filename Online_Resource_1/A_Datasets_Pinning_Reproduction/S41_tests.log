@@ -1,0 +1,13 @@
+test_absent_failure (test_audit_pairs.Tests.test_absent_failure) ... ok
+test_actual_count_mismatch (test_audit_pairs.Tests.test_actual_count_mismatch) ... ok
+test_duplicate_file (test_audit_pairs.Tests.test_duplicate_file) ... ok
+test_invalid_rank_file (test_audit_pairs.Tests.test_invalid_rank_file) ... ok
+test_label_mismatch (test_audit_pairs.Tests.test_label_mismatch) ... ok
+test_missing_case (test_audit_pairs.Tests.test_missing_case) ... ok
+test_planned_count_mismatch (test_audit_pairs.Tests.test_planned_count_mismatch) ... ok
+test_same_counts_changed_paired_ranks (test_audit_pairs.Tests.test_same_counts_changed_paired_ranks) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.002s
+
+OK

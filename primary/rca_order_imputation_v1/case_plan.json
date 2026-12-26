@@ -1,0 +1,578 @@
+[
+  {
+    "case": "re2ob_currencyservice_cpu_1",
+    "system": "ob",
+    "root_cause_service": "currencyservice",
+    "fault": "cpu",
+    "rep": 1,
+    "inject_index_unix_s": 1705682817
+  },
+  {
+    "case": "re2ob_currencyservice_cpu_2",
+    "system": "ob",
+    "root_cause_service": "currencyservice",
+    "fault": "cpu",
+    "rep": 2,
+    "inject_index_unix_s": 1705685216
+  },
+  {
+    "case": "re2ob_currencyservice_cpu_3",
+    "system": "ob",
+    "root_cause_service": "currencyservice",
+    "fault": "cpu",
+    "rep": 3,
+    "inject_index_unix_s": 1705687618
+  },
+  {
+    "case": "re2ob_currencyservice_delay_1",
+    "system": "ob",
+    "root_cause_service": "currencyservice",
+    "fault": "delay",
+    "rep": 1,
+    "inject_index_unix_s": 1705702012
+  },
+  {
+    "case": "re2ob_currencyservice_delay_2",
+    "system": "ob",
+    "root_cause_service": "currencyservice",
+    "fault": "delay",
+    "rep": 2,
+    "inject_index_unix_s": 1705704343
+  },
+  {
+    "case": "re2ob_currencyservice_delay_3",
+    "system": "ob",
+    "root_cause_service": "currencyservice",
+    "fault": "delay",
+    "rep": 3,
+    "inject_index_unix_s": 1705706604
+  },
+  {
+    "case": "re2ob_emailservice_cpu_1",
+    "system": "ob",
+    "root_cause_service": "emailservice",
+    "fault": "cpu",
+    "rep": 1,
+    "inject_index_unix_s": 1705350165
+  },
+  {
+    "case": "re2ob_emailservice_cpu_2",
+    "system": "ob",
+    "root_cause_service": "emailservice",
+    "fault": "cpu",
+    "rep": 2,
+    "inject_index_unix_s": 1705592998
+  },
+  {
+    "case": "re2ob_emailservice_cpu_3",
+    "system": "ob",
+    "root_cause_service": "emailservice",
+    "fault": "cpu",
+    "rep": 3,
+    "inject_index_unix_s": 1705595469
+  },
+  {
+    "case": "re2ob_emailservice_delay_1",
+    "system": "ob",
+    "root_cause_service": "emailservice",
+    "fault": "delay",
+    "rep": 1,
+    "inject_index_unix_s": 1705733346
+  },
+  {
+    "case": "re2ob_emailservice_delay_2",
+    "system": "ob",
+    "root_cause_service": "emailservice",
+    "fault": "delay",
+    "rep": 2,
+    "inject_index_unix_s": 1705735702
+  },
+  {
+    "case": "re2ob_emailservice_delay_3",
+    "system": "ob",
+    "root_cause_service": "emailservice",
+    "fault": "delay",
+    "rep": 3,
+    "inject_index_unix_s": 1705738059
+  },
+  {
+    "case": "re2ob_productcatalogservice_cpu_1",
+    "system": "ob",
+    "root_cause_service": "productcatalogservice",
+    "fault": "cpu",
+    "rep": 1,
+    "inject_index_unix_s": 1705340542
+  },
+  {
+    "case": "re2ob_productcatalogservice_cpu_2",
+    "system": "ob",
+    "root_cause_service": "productcatalogservice",
+    "fault": "cpu",
+    "rep": 2,
+    "inject_index_unix_s": 1705486848
+  },
+  {
+    "case": "re2ob_productcatalogservice_cpu_3",
+    "system": "ob",
+    "root_cause_service": "productcatalogservice",
+    "fault": "cpu",
+    "rep": 3,
+    "inject_index_unix_s": 1705489222
+  },
+  {
+    "case": "re2ob_productcatalogservice_delay_1",
+    "system": "ob",
+    "root_cause_service": "productcatalogservice",
+    "fault": "delay",
+    "rep": 1,
+    "inject_index_unix_s": 1705394578
+  },
+  {
+    "case": "re2ob_productcatalogservice_delay_2",
+    "system": "ob",
+    "root_cause_service": "productcatalogservice",
+    "fault": "delay",
+    "rep": 2,
+    "inject_index_unix_s": 1705514496
+  },
+  {
+    "case": "re2ob_productcatalogservice_delay_3",
+    "system": "ob",
+    "root_cause_service": "productcatalogservice",
+    "fault": "delay",
+    "rep": 3,
+    "inject_index_unix_s": 1705516829
+  },
+  {
+    "case": "re2ob_recommendationservice_cpu_1",
+    "system": "ob",
+    "root_cause_service": "recommendationservice",
+    "fault": "cpu",
+    "rep": 1,
+    "inject_index_unix_s": 1705345765
+  },
+  {
+    "case": "re2ob_recommendationservice_cpu_2",
+    "system": "ob",
+    "root_cause_service": "recommendationservice",
+    "fault": "cpu",
+    "rep": 2,
+    "inject_index_unix_s": 1705525832
+  },
+  {
+    "case": "re2ob_recommendationservice_cpu_3",
+    "system": "ob",
+    "root_cause_service": "recommendationservice",
+    "fault": "cpu",
+    "rep": 3,
+    "inject_index_unix_s": 1705528257
+  },
+  {
+    "case": "re2ob_recommendationservice_delay_1",
+    "system": "ob",
+    "root_cause_service": "recommendationservice",
+    "fault": "delay",
+    "rep": 1,
+    "inject_index_unix_s": 1705400377
+  },
+  {
+    "case": "re2ob_recommendationservice_delay_2",
+    "system": "ob",
+    "root_cause_service": "recommendationservice",
+    "fault": "delay",
+    "rep": 2,
+    "inject_index_unix_s": 1705545315
+  },
+  {
+    "case": "re2ob_recommendationservice_delay_3",
+    "system": "ob",
+    "root_cause_service": "recommendationservice",
+    "fault": "delay",
+    "rep": 3,
+    "inject_index_unix_s": 1705547762
+  },
+  {
+    "case": "re2ss_catalogue_cpu_1",
+    "system": "ss",
+    "root_cause_service": "catalogue",
+    "fault": "cpu",
+    "rep": 1,
+    "inject_index_unix_s": 1705600751
+  },
+  {
+    "case": "re2ss_catalogue_cpu_2",
+    "system": "ss",
+    "root_cause_service": "catalogue",
+    "fault": "cpu",
+    "rep": 2,
+    "inject_index_unix_s": 1705697873
+  },
+  {
+    "case": "re2ss_catalogue_cpu_3",
+    "system": "ss",
+    "root_cause_service": "catalogue",
+    "fault": "cpu",
+    "rep": 3,
+    "inject_index_unix_s": 1705699341
+  },
+  {
+    "case": "re2ss_catalogue_delay_1",
+    "system": "ss",
+    "root_cause_service": "catalogue",
+    "fault": "delay",
+    "rep": 1,
+    "inject_index_unix_s": 1705640134
+  },
+  {
+    "case": "re2ss_catalogue_delay_2",
+    "system": "ss",
+    "root_cause_service": "catalogue",
+    "fault": "delay",
+    "rep": 2,
+    "inject_index_unix_s": 1705709883
+  },
+  {
+    "case": "re2ss_catalogue_delay_3",
+    "system": "ss",
+    "root_cause_service": "catalogue",
+    "fault": "delay",
+    "rep": 3,
+    "inject_index_unix_s": 1705711624
+  },
+  {
+    "case": "re2ss_orders_cpu_1",
+    "system": "ss",
+    "root_cause_service": "orders",
+    "fault": "cpu",
+    "rep": 1,
+    "inject_index_unix_s": 1705605431
+  },
+  {
+    "case": "re2ss_orders_cpu_2",
+    "system": "ss",
+    "root_cause_service": "orders",
+    "fault": "cpu",
+    "rep": 2,
+    "inject_index_unix_s": 1705731846
+  },
+  {
+    "case": "re2ss_orders_cpu_3",
+    "system": "ss",
+    "root_cause_service": "orders",
+    "fault": "cpu",
+    "rep": 3,
+    "inject_index_unix_s": 1705733437
+  },
+  {
+    "case": "re2ss_orders_delay_1",
+    "system": "ss",
+    "root_cause_service": "orders",
+    "fault": "delay",
+    "rep": 1,
+    "inject_index_unix_s": 1705644992
+  },
+  {
+    "case": "re2ss_orders_delay_2",
+    "system": "ss",
+    "root_cause_service": "orders",
+    "fault": "delay",
+    "rep": 2,
+    "inject_index_unix_s": 1705743799
+  },
+  {
+    "case": "re2ss_orders_delay_3",
+    "system": "ss",
+    "root_cause_service": "orders",
+    "fault": "delay",
+    "rep": 3,
+    "inject_index_unix_s": 1705745388
+  },
+  {
+    "case": "re2ss_payment_cpu_1",
+    "system": "ss",
+    "root_cause_service": "payment",
+    "fault": "cpu",
+    "rep": 1,
+    "inject_index_unix_s": 1705610176
+  },
+  {
+    "case": "re2ss_payment_cpu_2",
+    "system": "ss",
+    "root_cause_service": "payment",
+    "fault": "cpu",
+    "rep": 2,
+    "inject_index_unix_s": 1705753762
+  },
+  {
+    "case": "re2ss_payment_cpu_3",
+    "system": "ss",
+    "root_cause_service": "payment",
+    "fault": "cpu",
+    "rep": 3,
+    "inject_index_unix_s": 1705755357
+  },
+  {
+    "case": "re2ss_payment_delay_1",
+    "system": "ss",
+    "root_cause_service": "payment",
+    "fault": "delay",
+    "rep": 1,
+    "inject_index_unix_s": 1705650625
+  },
+  {
+    "case": "re2ss_payment_delay_2",
+    "system": "ss",
+    "root_cause_service": "payment",
+    "fault": "delay",
+    "rep": 2,
+    "inject_index_unix_s": 1705766874
+  },
+  {
+    "case": "re2ss_payment_delay_3",
+    "system": "ss",
+    "root_cause_service": "payment",
+    "fault": "delay",
+    "rep": 3,
+    "inject_index_unix_s": 1705768845
+  },
+  {
+    "case": "re2ss_user_cpu_1",
+    "system": "ss",
+    "root_cause_service": "user",
+    "fault": "cpu",
+    "rep": 1,
+    "inject_index_unix_s": 1705614889
+  },
+  {
+    "case": "re2ss_user_cpu_2",
+    "system": "ss",
+    "root_cause_service": "user",
+    "fault": "cpu",
+    "rep": 2,
+    "inject_index_unix_s": 1705778631
+  },
+  {
+    "case": "re2ss_user_cpu_3",
+    "system": "ss",
+    "root_cause_service": "user",
+    "fault": "cpu",
+    "rep": 3,
+    "inject_index_unix_s": 1705780240
+  },
+  {
+    "case": "re2ss_user_delay_1",
+    "system": "ss",
+    "root_cause_service": "user",
+    "fault": "delay",
+    "rep": 1,
+    "inject_index_unix_s": 1705656234
+  },
+  {
+    "case": "re2ss_user_delay_2",
+    "system": "ss",
+    "root_cause_service": "user",
+    "fault": "delay",
+    "rep": 2,
+    "inject_index_unix_s": 1705792232
+  },
+  {
+    "case": "re2ss_user_delay_3",
+    "system": "ss",
+    "root_cause_service": "user",
+    "fault": "delay",
+    "rep": 3,
+    "inject_index_unix_s": 1705793827
+  },
+  {
+    "case": "re2tt_ts-order-service_cpu_1",
+    "system": "tt",
+    "root_cause_service": "ts-order-service",
+    "fault": "cpu",
+    "rep": 1,
+    "inject_index_unix_s": 1705935125
+  },
+  {
+    "case": "re2tt_ts-order-service_cpu_2",
+    "system": "tt",
+    "root_cause_service": "ts-order-service",
+    "fault": "cpu",
+    "rep": 2,
+    "inject_index_unix_s": 1706051909
+  },
+  {
+    "case": "re2tt_ts-order-service_cpu_3",
+    "system": "tt",
+    "root_cause_service": "ts-order-service",
+    "fault": "cpu",
+    "rep": 3,
+    "inject_index_unix_s": 1706053461
+  },
+  {
+    "case": "re2tt_ts-order-service_delay_1",
+    "system": "tt",
+    "root_cause_service": "ts-order-service",
+    "fault": "delay",
+    "rep": 1,
+    "inject_index_unix_s": 1705952245
+  },
+  {
+    "case": "re2tt_ts-order-service_delay_2",
+    "system": "tt",
+    "root_cause_service": "ts-order-service",
+    "fault": "delay",
+    "rep": 2,
+    "inject_index_unix_s": 1706067125
+  },
+  {
+    "case": "re2tt_ts-order-service_delay_3",
+    "system": "tt",
+    "root_cause_service": "ts-order-service",
+    "fault": "delay",
+    "rep": 3,
+    "inject_index_unix_s": 1706068673
+  },
+  {
+    "case": "re2tt_ts-route-service_cpu_1",
+    "system": "tt",
+    "root_cause_service": "ts-route-service",
+    "fault": "cpu",
+    "rep": 1,
+    "inject_index_unix_s": 1705938117
+  },
+  {
+    "case": "re2tt_ts-route-service_cpu_2",
+    "system": "tt",
+    "root_cause_service": "ts-route-service",
+    "fault": "cpu",
+    "rep": 2,
+    "inject_index_unix_s": 1706076163
+  },
+  {
+    "case": "re2tt_ts-route-service_cpu_3",
+    "system": "tt",
+    "root_cause_service": "ts-route-service",
+    "fault": "cpu",
+    "rep": 3,
+    "inject_index_unix_s": 1706077706
+  },
+  {
+    "case": "re2tt_ts-route-service_delay_1",
+    "system": "tt",
+    "root_cause_service": "ts-route-service",
+    "fault": "delay",
+    "rep": 1,
+    "inject_index_unix_s": 1705939611
+  },
+  {
+    "case": "re2tt_ts-route-service_delay_2",
+    "system": "tt",
+    "root_cause_service": "ts-route-service",
+    "fault": "delay",
+    "rep": 2,
+    "inject_index_unix_s": 1706091325
+  },
+  {
+    "case": "re2tt_ts-route-service_delay_3",
+    "system": "tt",
+    "root_cause_service": "ts-route-service",
+    "fault": "delay",
+    "rep": 3,
+    "inject_index_unix_s": 1706092874
+  },
+  {
+    "case": "re2tt_ts-train-service_cpu_1",
+    "system": "tt",
+    "root_cause_service": "ts-train-service",
+    "fault": "cpu",
+    "rep": 1,
+    "inject_index_unix_s": 1705942599
+  },
+  {
+    "case": "re2tt_ts-train-service_cpu_2",
+    "system": "tt",
+    "root_cause_service": "ts-train-service",
+    "fault": "cpu",
+    "rep": 2,
+    "inject_index_unix_s": 1706105498
+  },
+  {
+    "case": "re2tt_ts-train-service_cpu_3",
+    "system": "tt",
+    "root_cause_service": "ts-train-service",
+    "fault": "cpu",
+    "rep": 3,
+    "inject_index_unix_s": 1706107045
+  },
+  {
+    "case": "re2tt_ts-train-service_delay_1",
+    "system": "tt",
+    "root_cause_service": "ts-train-service",
+    "fault": "delay",
+    "rep": 1,
+    "inject_index_unix_s": 1705944092
+  },
+  {
+    "case": "re2tt_ts-train-service_delay_2",
+    "system": "tt",
+    "root_cause_service": "ts-train-service",
+    "fault": "delay",
+    "rep": 2,
+    "inject_index_unix_s": 1706123446
+  },
+  {
+    "case": "re2tt_ts-train-service_delay_3",
+    "system": "tt",
+    "root_cause_service": "ts-train-service",
+    "fault": "delay",
+    "rep": 3,
+    "inject_index_unix_s": 1706124991
+  },
+  {
+    "case": "re2tt_ts-travel-service_cpu_1",
+    "system": "tt",
+    "root_cause_service": "ts-travel-service",
+    "fault": "cpu",
+    "rep": 1,
+    "inject_index_unix_s": 1708453056
+  },
+  {
+    "case": "re2tt_ts-travel-service_cpu_2",
+    "system": "tt",
+    "root_cause_service": "ts-travel-service",
+    "fault": "cpu",
+    "rep": 2,
+    "inject_index_unix_s": 1706135598
+  },
+  {
+    "case": "re2tt_ts-travel-service_cpu_3",
+    "system": "tt",
+    "root_cause_service": "ts-travel-service",
+    "fault": "cpu",
+    "rep": 3,
+    "inject_index_unix_s": 1706137144
+  },
+  {
+    "case": "re2tt_ts-travel-service_delay_1",
+    "system": "tt",
+    "root_cause_service": "ts-travel-service",
+    "fault": "delay",
+    "rep": 1,
+    "inject_index_unix_s": 1706013574
+  },
+  {
+    "case": "re2tt_ts-travel-service_delay_2",
+    "system": "tt",
+    "root_cause_service": "ts-travel-service",
+    "fault": "delay",
+    "rep": 2,
+    "inject_index_unix_s": 1706151818
+  },
+  {
+    "case": "re2tt_ts-travel-service_delay_3",
+    "system": "tt",
+    "root_cause_service": "ts-travel-service",
+    "fault": "delay",
+    "rep": 3,
+    "inject_index_unix_s": 1706153370
+  }
+]

@@ -1,0 +1,13 @@
+cohort,horizon,representation,policy_a,policy_b,n,both_correct,a_only,b_only,neither,same_exact_root_rank
+disk_socket,full,canonical,rr16,burst16p1,90,75,0,8,7,81
+disk_socket,full,carry_nozero,rr16,burst16p1,90,77,1,2,10,85
+disk_socket,full,observed_only,rr16,burst16p1,90,76,1,2,11,84
+disk_socket,short60,canonical,rr16,burst16p1,90,82,2,4,2,84
+disk_socket,short60,carry_nozero,rr16,burst16p1,90,81,3,1,5,85
+disk_socket,short60,observed_only,rr16,burst16p1,90,81,3,1,5,85
+cpu_delay,full,canonical,balanced16,rr16,72,57,10,1,4,60
+cpu_delay,full,carry_nozero,balanced16,rr16,72,63,1,2,6,68
+cpu_delay,full,observed_only,balanced16,rr16,72,64,1,1,6,69
+cpu_delay,short60,canonical,balanced16,rr16,72,58,9,1,4,62
+cpu_delay,short60,carry_nozero,balanced16,rr16,72,65,0,0,7,71
+cpu_delay,short60,observed_only,balanced16,rr16,72,65,0,0,7,71

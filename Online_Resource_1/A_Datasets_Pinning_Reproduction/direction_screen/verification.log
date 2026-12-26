@@ -1,0 +1,22 @@
+RE2 disk_socket: rr16 versus burst16p1 full {'cold/canonical': -6, 'cold/carry_nozero': -1, 'warm/canonical': -1, 'warm/carry_nozero': -1} B consistently ahead within tested arms
+RE2 disk_socket: rr16 versus burst16p1 short60 {'cold/canonical': -3, 'cold/carry_nozero': 1, 'warm/canonical': 1, 'warm/carry_nozero': 1} sign reversal: no unconditioned preference
+RE2 cpu_delay: rr16 versus burst16p1 full {'cold/canonical': -11, 'cold/carry_nozero': 1, 'warm/canonical': 1, 'warm/carry_nozero': 1} sign reversal: no unconditioned preference
+RE2 cpu_delay: rr16 versus burst16p1 short60 {'cold/canonical': -9, 'cold/carry_nozero': 4, 'warm/canonical': 4, 'warm/carry_nozero': 5} sign reversal: no unconditioned preference
+RE2 all: balanced16 versus rr16 full {'cold/canonical': 14, 'cold/carry_nozero': -2, 'warm/canonical': -1, 'warm/carry_nozero': -2} sign reversal: no unconditioned preference
+RE2 all: balanced16 versus rr16 short60 {'cold/canonical': 12, 'cold/carry_nozero': 0, 'warm/canonical': 0, 'warm/carry_nozero': 0} tie in at least one arm: no unconditioned strict preference
+RE1 nsigma full rr16__burst16p1 (carry) {'canonical': -22, 'nozero': 1} sign reversal: no unconditioned preference
+RE1 nsigma full rr16__burst16p1 (fixed actual) {'fixed_actual_canonical': -22, 'fixed_actual_nozero': 1} sign reversal: no unconditioned preference
+RE1 nsigma full rr16__burst16p8 (carry) {'canonical': -32, 'nozero': -2} B consistently ahead within tested arms
+RE1 nsigma full rr16__burst16p8 (fixed actual) {'fixed_actual_canonical': -32, 'fixed_actual_nozero': -2} B consistently ahead within tested arms
+RE1 nsigma short60 rr16__burst16p1 (carry) {'canonical': -27, 'nozero': -9} B consistently ahead within tested arms
+RE1 nsigma short60 rr16__burst16p1 (fixed actual) {'fixed_actual_canonical': -27, 'fixed_actual_nozero': -9} B consistently ahead within tested arms
+RE1 nsigma short60 rr16__burst16p8 (carry) {'canonical': -36, 'nozero': -16} B consistently ahead within tested arms
+RE1 nsigma short60 rr16__burst16p8 (fixed actual) {'fixed_actual_canonical': -36, 'fixed_actual_nozero': -16} B consistently ahead within tested arms
+RE1 baro full rr16__burst16p1 (carry) {'canonical': 0, 'nozero': 6} tie in at least one arm: no unconditioned strict preference
+RE1 baro full rr16__burst16p1 (fixed actual) {'fixed_actual_canonical': 2, 'fixed_actual_nozero': 8} A consistently ahead within tested arms
+RE1 baro full rr16__burst16p8 (carry) {'canonical': -3, 'nozero': 3} sign reversal: no unconditioned preference
+RE1 baro full rr16__burst16p8 (fixed actual) {'fixed_actual_canonical': -1, 'fixed_actual_nozero': 5} sign reversal: no unconditioned preference
+RE1 baro short60 rr16__burst16p1 (carry) {'canonical': 6, 'nozero': 8} A consistently ahead within tested arms
+RE1 baro short60 rr16__burst16p1 (fixed actual) {'fixed_actual_canonical': 7, 'fixed_actual_nozero': 9} A consistently ahead within tested arms
+RE1 baro short60 rr16__burst16p8 (carry) {'canonical': 6, 'nozero': 10} A consistently ahead within tested arms
+RE1 baro short60 rr16__burst16p8 (fixed actual) {'fixed_actual_canonical': 8, 'fixed_actual_nozero': 11} A consistently ahead within tested arms

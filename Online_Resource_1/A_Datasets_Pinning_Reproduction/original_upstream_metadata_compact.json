@@ -1,0 +1,48 @@
+{
+  "original_zenodo": {
+    "title": "RCAEval: A Benchmark for Root Cause Analysis of Microservice Systems",
+    "creator_names": [
+      "Pham, Luan"
+    ],
+    "doi": "10.5281/zenodo.14590730",
+    "publication_date": "2024-01-03",
+    "record_created": "2025-01-03T12:06:03.078444+00:00",
+    "displayed_version": "v2 according to landing page",
+    "license": {
+      "id": "cc-by-4.0"
+    }
+  },
+  "wheel": {
+    "name": "RCAEval",
+    "version": "1.12.3",
+    "upload": [
+      {
+        "filename": "rcaeval-1.12.3-py3-none-any.whl",
+        "upload_time_iso_8601": "2026-11-23T11:51:07.082376Z",
+        "digests": {
+          "blake2b_256": "fcc5297bb3a04565473bb0755612271a301ff0eb31abc12153b04cdabd198fa8",
+          "md5": "c4a7fe4946e9f0763728cd8668beb1f2",
+          "sha256": "630903eb3ddb353e814d8cad811ae0c0f07be24979070e804899b7dea4e99d2f"
+        }
+      }
+    ]
+  },
+  "metricsifter": {
+    "title": "Dataset v1.0.0",
+    "tag": "data-v1.0.0",
+    "released": "2023-11-30T07:09:28Z",
+    "release_page": "https://github.com/ai4sre/metricsifter/releases/tag/data-v1.0.0",
+    "selected_assets": [
+      {
+        "name": "ss-small.tar.bz2",
+        "size": 12619292,
+        "browser_download_url": "https://github.com/ai4sre/metricsifter/releases/download/data-v1.0.0/ss-small.tar.bz2"
+      },
+      {
+        "name": "tt-small.tar.bz2",
+        "size": 16338766,
+        "browser_download_url": "https://github.com/ai4sre/metricsifter/releases/download/data-v1.0.0/tt-small.tar.bz2"
+      }
+    ]
+  }
+}

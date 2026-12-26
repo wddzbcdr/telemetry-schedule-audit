@@ -1,0 +1,1 @@
+All 27 exceptions reproduced from public raw inputs, 14 cases, one metric; all confirm near-constant feature scale=1 fallback for nozero. Reconstructed exact variance identity matches, true variance increases in every exception. No scores changed or reranked. Held unique counts: Counter({2: 27}) true var range 3.0733183306469737e-34 7.065186718482217e-34

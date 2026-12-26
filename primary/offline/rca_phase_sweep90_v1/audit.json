@@ -1,0 +1,11 @@
+{
+  "cases": 90,
+  "conditions": 17820,
+  "failed": 0,
+  "canonical_parity_expected": 720,
+  "canonical_parity_passed": 720,
+  "canonical_vector_passed": 720,
+  "scalar_fallbacks": 0,
+  "canonical_parity_failed": 0,
+  "nonrankable": 0
+}

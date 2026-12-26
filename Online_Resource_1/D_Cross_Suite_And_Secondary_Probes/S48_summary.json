@@ -1,0 +1,44 @@
+{
+  "ss": {
+    "cases": 80,
+    "shared_columns_min": 78,
+    "shared_columns_max": 83,
+    "max_abs_error": 0,
+    "mismatch_cases": 0,
+    "cells": 1172340,
+    "exact_text": 1172340,
+    "both_finite": 1172340,
+    "both_missing": 0,
+    "both_nonfinite_or_text": 0,
+    "kind_mismatch": 0,
+    "semantic_mismatch": 0
+  },
+  "tt": {
+    "cases": 42,
+    "shared_columns_min": 329,
+    "shared_columns_max": 480,
+    "max_abs_error": 0,
+    "mismatch_cases": 0,
+    "cells": 2961180,
+    "exact_text": 2961180,
+    "both_finite": 2961180,
+    "both_missing": 0,
+    "both_nonfinite_or_text": 0,
+    "kind_mismatch": 0,
+    "semantic_mismatch": 0
+  },
+  "all": {
+    "cases": 122,
+    "shared_columns_min": 78,
+    "shared_columns_max": 480,
+    "max_abs_error": 0,
+    "mismatch_cases": 0,
+    "cells": 4133520,
+    "exact_text": 4133520,
+    "both_finite": 4133520,
+    "both_missing": 0,
+    "both_nonfinite_or_text": 0,
+    "kind_mismatch": 0,
+    "semantic_mismatch": 0
+  }
+}

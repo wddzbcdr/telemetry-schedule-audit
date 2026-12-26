@@ -1,0 +1,15 @@
+{
+  "cases": 162,
+  "conditions": 3888,
+  "failed": 0,
+  "root_unranked": 0,
+  "case_horizons": 324,
+  "root_common_absent_case_horizons": 0,
+  "empty_common_case_horizons": 0,
+  "full_A_B_exact_checks": 324,
+  "scalar_max_identity_mismatches": 0,
+  "vector_score_mismatches": 7,
+  "vector_rank_nonexact_conditions": 103,
+  "vector_service_nonexact_conditions": 8,
+  "vector_fit_mismatch_case_normal_sets": 0
+}

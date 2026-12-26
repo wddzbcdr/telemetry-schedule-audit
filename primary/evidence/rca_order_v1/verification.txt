@@ -1,0 +1,7 @@
+exact independent scorer rerun re2ob_currencyservice_cpu_1
+exact independent scorer rerun re2ob_currencyservice_delay_1
+exact independent scorer rerun re2ss_catalogue_cpu_1
+exact independent scorer rerun re2ss_catalogue_delay_1
+exact independent scorer rerun re2tt_ts-order-service_cpu_1
+exact independent scorer rerun re2tt_ts-order-service_delay_1
+six deterministic representative cases verified; not all72 rescored

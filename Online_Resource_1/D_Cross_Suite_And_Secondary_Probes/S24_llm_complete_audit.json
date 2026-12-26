@@ -1,0 +1,14 @@
+{
+  "cases": 120,
+  "conditions": 12960,
+  "distinct_score_cells": 7290,
+  "reused_endpoint_rows": 5670,
+  "raw_score_rows": 388800,
+  "failed": 0,
+  "empty": 0,
+  "root_absent": 48,
+  "canonical_exact": 4320,
+  "canonical_total": 4320,
+  "original_parity_checks": 2208,
+  "original_parity_failed": 0
+}

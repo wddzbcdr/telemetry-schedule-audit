@@ -1,0 +1,6 @@
+OK reviewer_bundle_smoke_extraction_v1/MANIFEST_SHA256SUMS: 147 entries
+environment Linux-6.18.64-x86_64-with-glibc2.41 3.12.16 exact pins
+OK rca_rank_heldout90_v1/SOURCE_SHA256SUMS: 185 entries
+OK extracted official wheel rca_rank_heldout90_v1
+OK rca_order_v1/SOURCE_SHA256SUMS: 145 entries
+OK extracted official wheel rca_order_v1

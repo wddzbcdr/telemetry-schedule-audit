@@ -1,0 +1,24 @@
+full rr16 vs burst16p1 canonical: 277 vs 299, exclusive 21 vs 43, equal ranks 281, by system {'ob': 2, 'ss': 5, 'tt': -29}
+full rr16 vs burst16p1 nozero: 266 vs 265, exclusive 14 vs 13, equal ranks 318, by system {'ob': 4, 'ss': -2, 'tt': -1}
+   canonical: -22/375 = -5.87 pp, exact 95% limits [-11.47, -0.53]
+   nozero: +1/375 = +0.27 pp, exact 95% limits [-2.40, +2.93]
+   interaction: -23/375 = -6.13 pp, exact 95% limits [-11.73, -0.53]
+   interaction without TrainTicket +2.00 pp; leave-one-fault-out {'cpu': -25, 'delay': -15, 'disk': -16, 'loss': -23, 'mem': -13} leave-one-group-out range [-27, -18]
+full rr16 vs burst16p8 canonical: 277 vs 309, exclusive 9 vs 41, equal ranks 293, by system {'ob': 4, 'ss': 0, 'tt': -36}
+full rr16 vs burst16p8 nozero: 266 vs 268, exclusive 10 vs 12, equal ranks 328, by system {'ob': -2, 'ss': 0, 'tt': 0}
+   canonical: -32/375 = -8.53 pp, exact 95% limits [-13.33, -3.73]
+   nozero: -2/375 = -0.53 pp, exact 95% limits [-2.67, +1.60]
+   interaction: -30/375 = -8.00 pp, exact 95% limits [-13.07, -2.93]
+   interaction without TrainTicket +2.40 pp; leave-one-fault-out {'cpu': -27, 'delay': -20, 'disk': -25, 'loss': -26, 'mem': -22} leave-one-group-out range [-34, -25]
+short60 rr16 vs burst16p1 canonical: 290 vs 317, exclusive 17 vs 44, equal ranks 293, by system {'ob': 1, 'ss': 2, 'tt': -30}
+short60 rr16 vs burst16p1 nozero: 294 vs 303, exclusive 14 vs 23, equal ranks 321, by system {'ob': -3, 'ss': -2, 'tt': -4}
+   canonical: -27/375 = -7.20 pp, exact 95% limits [-12.53, -2.13]
+   nozero: -9/375 = -2.40 pp, exact 95% limits [-5.87, +1.07]
+   interaction: -18/375 = -4.80 pp, exact 95% limits [-10.13, +0.53]
+   interaction without TrainTicket +3.20 pp; leave-one-fault-out {'cpu': -20, 'delay': -16, 'disk': -10, 'loss': -16, 'mem': -10} leave-one-group-out range [-23, -13]
+short60 rr16 vs burst16p8 canonical: 290 vs 326, exclusive 13 vs 49, equal ranks 292, by system {'ob': -2, 'ss': 1, 'tt': -35}
+short60 rr16 vs burst16p8 nozero: 294 vs 310, exclusive 9 vs 25, equal ranks 324, by system {'ob': -5, 'ss': -3, 'tt': -8}
+   canonical: -36/375 = -9.60 pp, exact 95% limits [-14.93, -4.00]
+   nozero: -16/375 = -4.27 pp, exact 95% limits [-7.20, -0.80]
+   interaction: -20/375 = -5.33 pp, exact 95% limits [-10.40, +0.00]
+   interaction without TrainTicket +2.80 pp; leave-one-fault-out {'cpu': -20, 'delay': -15, 'disk': -16, 'loss': -20, 'mem': -9} leave-one-group-out range [-23, -15]

@@ -1,0 +1,142 @@
+section,claim,manuscript,recomputed,level,source,result
+Table 3,nsigma full: Full/Stagger16/Burst1/Burst8 of 90,76 / 75 / 83 / 82,76.0 / 75.0 / 83.0 / 82.0,R,S3 per-case rows,PASS
+Table 3,nsigma short60: Full/Stagger16/Burst1/Burst8 of 90,83 / 84 / 86 / 86,83.0 / 84.0 / 86.0 / 86.0,R,S3 per-case rows,PASS
+Table 3,baro full: Full/Stagger16/Burst1/Burst8 of 90,30 / 31 / 32 / 32,30.0 / 31.0 / 32.0 / 32.0,R,S3 per-case rows,PASS
+Table 3,baro short60: Full/Stagger16/Burst1/Burst8 of 90,62 / 62 / 63 / 62,62.0 / 62.0 / 63.0 / 62.0,R,S3 per-case rows,PASS
+5.1,N-sigma AC1 75/90 vs 83/90,75 / 83,75.0 / 83.0,R,core per-case rows,PASS
+5.1,AC1 contrast -8.89 pp,-8.89,-8.888889,R,core per-case rows,PASS
+5.1,MRR contrast -0.0435,-0.0435,-0.043519,R,core per-case rows,PASS
+5.1,"grouped bootstrap interval, full window (-14.44, -3.33)",-14.44 / -3.33,-14.444444 / -3.333333,R,"rerun, seed 20261224",PASS
+5.1,"grouped bootstrap interval, 60 s (-7.78, +3.33)",-7.78 / 3.33,-7.777778 / 3.333333,R,"rerun, seed 20261224",PASS
+5.1,"Stagger16 retains 68, gains 7; phase 1 retains 74, gains 9",68 / 7 / 74 / 9,68.0 / 7.0 / 74.0 / 9.0,R,core per-case rows,PASS
+5.1,"BARO 60 s stagger vs burst8: 62 = 62, 3 lost, 3 gained",62 / 62 / 3 / 3,62.0 / 62.0 / 3.0 / 3.0,R,S3 per-case rows,PASS
+5.1,TrainTicket SOCKET holds 5 of 8 difference cases,8 / 5,8.0 / 5.0,R,core per-case rows,PASS
+5.1,"TrainTicket DISK all 15 correct, full and staggered",15 / 15,15.0 / 15.0,R,core per-case rows,PASS
+5.1,"complete-block opportunities 1,311,840 each",1311840 / 1311840,1311840.0 / 1311840.0,R,core complete-block rows,PASS
+5.1,"finite observations 1,303,600 and 1,303,522",1303600 / 1303522,1303600.0 / 1303522.0,R,core complete-block rows,PASS
+5.1,peak 23 vs 368 (16-fold),23 / 368 / 16,23.0 / 368.0 / 16.0,R,core complete-block rows,PASS
+5.1,complete-block N-sigma 75/83,75 / 83,75.0 / 83.0,R,core complete-block rows,PASS
+Table 4,canonical: Stagger16/Burst1 AC1,75 / 83,75.0 / 83.0,R,core per-case rows,PASS
+Table 4,canonical: MRR,0.909 / 0.9525,0.908995 / 0.952513,R,core per-case rows,PASS
+5.2,canonical: joint / stagger-only / burst-only / same rank,75 / 0 / 8 / 81,75.0 / 0.0 / 8.0 / 81.0,R,core per-case rows,PASS
+Table 4,carry_nozero: Stagger16/Burst1 AC1,78 / 79,78.0 / 79.0,R,core per-case rows,PASS
+Table 4,carry_nozero: MRR,0.9161 / 0.9244,0.916111 / 0.924444,R,core per-case rows,PASS
+5.2,carry_nozero: joint / stagger-only / burst-only / same rank,77 / 1 / 2 / 85,77.0 / 1.0 / 2.0 / 85.0,R,core per-case rows,PASS
+Table 4,observed_only: Stagger16/Burst1 AC1,77 / 78,77.0 / 78.0,R,core per-case rows,PASS
+Table 4,observed_only: MRR,0.9106 / 0.9183,0.910556 / 0.918333,R,core per-case rows,PASS
+5.2,observed_only: joint / stagger-only / burst-only / same rank,76 / 1 / 2 / 84,76.0 / 1.0 / 2.0 / 84.0,R,core per-case rows,PASS
+5.2,60 s canonical,84 / 86,84.0 / 86.0,R,core per-case rows,PASS
+5.2,60 s carry_nozero,84 / 82,84.0 / 82.0,R,core per-case rows,PASS
+5.2,60 s observed_only,84 / 82,84.0 / 82.0,R,core per-case rows,PASS
+5.2,TrainTicket SOCKET canonical of 15,8 / 13,8.0 / 13.0,R,core per-case rows,PASS
+5.2,TrainTicket SOCKET carry_nozero of 15,11 / 10,11.0 / 10.0,R,core per-case rows,PASS
+5.2,TrainTicket SOCKET observed_only of 15,10 / 10,10.0 / 10.0,R,core per-case rows,PASS
+Fig. 1 / 5.2,post maximum 56.938 ms (stagger and full),56.938 / 56.938,56.938484 / 56.938484,T,metric_peaks.csv,PASS
+Fig. 1 / 5.2,normal SD 0.030 -> 0.394 ms; 11 missing steps,0.03 / 0.394 / 11,0.029655 / 0.39402 / 11.0,T,metric_peaks.csv,PASS
+Fig. 1 / 5.2,"scores 136.5, 1,812, competitor 335.92",136.5 / 1812 / 335.92,136.50078 / 1812.036186 / 335.920439,T,metric_peaks.csv,PASS
+Eq. (1),Eq. (1) reproduces the padded SD in the Fig. 1 case (ms),0.39402,0.39402,A,metric_peaks.csv + Eq. (1),PASS
+Eq. (1),"Eq. (1) holds on 2,000 random windows (max abs error)",0,0.0,A,synthetic,PASS
+5.2,"17,820 configurations in each phase campaign",17820 / 17820,17820.0 / 17820.0,R,core phase rows,PASS
+5.2,canonical: mean contrast fixed stagger / phase-matched,-7.19 / -2.56,-7.1875 / -2.5625,R,core phase rows,PASS
+5.2,canonical: same after complete-block truncation,-7.19 / -2.56,-7.1875 / -2.5625,R,core complete-block rows,PASS
+5.2,carry_nozero: mean contrast fixed stagger / phase-matched,-0.94 / 0.25,-0.9375 / 0.25,R,core phase rows,PASS
+5.2,carry_nozero: same after complete-block truncation,-0.94 / 0.25,-0.9375 / 0.25,R,core complete-block rows,PASS
+5.2,observed_only: mean contrast fixed stagger / phase-matched,-1.81 / -0.06,-1.8125 / -0.0625,R,core phase rows,PASS
+5.2,observed_only: same after complete-block truncation,-1.81 / -0.06,-1.8125 / -0.0625,R,core complete-block rows,PASS
+5.2,"48 s matched means -0.875, 0, +0.50",-0.875 / 0 / 0.5,-0.875 / 0.0 / 0.5,R,core complete-block rows,PASS
+5.2,cases whose top-1 varies across rotations 29 / 5 / 6,29 / 5 / 6,29.0 / 5.0 / 6.0,R,core phase rows,PASS
+5.2,"equalized opportunities 1,311,840 / 699,648 for every reduced policy",1311840 / 1311840 / 699648 / 699648,1311840.0 / 1311840.0 / 699648.0 / 699648.0,R,core complete-block rows,PASS
+5.2,one unrankable root in the 48 s window (minimum per policy),1,1.0,R,core complete-block rows,PASS
+5.3,72 cases full: balanced/sorted/hash/burst1/burst8/full,67 / 58 / 64 / 65 / 66 / 64,67.0 / 58.0 / 64.0 / 65.0 / 66.0 / 64.0,R,core per-case rows,PASS
+5.3,60 s balanced 67 vs sorted 59,67 / 59,67.0 / 59.0,R,core per-case rows,PASS
+5.3,balanced/sorted observed ratio 1.000033,1.000033,1.000033,R,core per-case rows,PASS
+5.3,"TT CPU 8->11, TT DELAY 5->12, SS DELAY 10->9",8 / 11 / 5 / 12 / 10 / 9,8.0 / 11.0 / 5.0 / 12.0 / 10.0 / 9.0,R,core per-case rows,PASS
+5.3,canonical: joint/balanced-only/sorted-only/same rank,57 / 10 / 1 / 60,57.0 / 10.0 / 1.0 / 60.0,R,core per-case rows,PASS
+5.3,carry_nozero: joint/balanced-only/sorted-only/same rank,63 / 1 / 2 / 68,63.0 / 1.0 / 2.0 / 68.0,R,core per-case rows,PASS
+5.3,carry_nozero: balanced vs sorted,64 / 65,64.0 / 65.0,R,core per-case rows,PASS
+5.3,60 s carry_nozero: 65 vs 65,65 / 65,65.0 / 65.0,R,core per-case rows,PASS
+5.3,observed_only: joint/balanced-only/sorted-only/same rank,64 / 1 / 1 / 69,64.0 / 1.0 / 1.0 / 69.0,R,core per-case rows,PASS
+5.3,observed_only: balanced vs sorted,65 / 65,65.0 / 65.0,R,core per-case rows,PASS
+5.3,60 s observed_only: 65 vs 65,65 / 65,65.0 / 65.0,R,core per-case rows,PASS
+5.4.1,"3,888 conditions; 324 case-horizons with the root retained",3888 / 324,3888.0 / 324.0,R,core calibration rows,PASS
+Table 5,RR16 132/143/143,132 / 143 / 143,132.0 / 143.0 / 143.0,R,core calibration rows,PASS
+Table 5,Burst1 147/143/142,147 / 143 / 142,147.0 / 143.0 / 142.0,R,core calibration rows,PASS
+5.4.1,90-case 74/82 -> 78/79,74 / 82 / 78 / 79,74.0 / 82.0 / 78.0 / 79.0,R,core calibration rows,PASS
+5.4.1,72-case 58/65 -> 65/64,58 / 65 / 65 / 64,58.0 / 65.0 / 65.0 / 64.0,R,core calibration rows,PASS
+5.4.1,60 s 142/148 -> 149/143 (oracle and no-zero),142 / 148 / 149 / 143 / 149 / 143,142.0 / 148.0 / 149.0 / 143.0 / 149.0 / 143.0,R,core calibration rows,PASS
+5.4.1,"metric slots kept 83.2% full, 76.2% short",83.2 / 76.2,83.215746 / 76.196679,R,core calibration rows,PASS
+5.4.1,"post maxima equal to full: 56-58% of metrics, 49-51% of targets",56 / 58 / 49 / 51,56.0 / 58.0 / 49.0 / 51.0,R,core calibration rows,PASS
+5.4.1,27 effective-scale exceptions,27 / 27,27.0 / 27.0,T,S37,PASS
+Table 6,"disk_socket rr16/burst16p1: full cold, full warm, 60 s cold, 60 s warm",77 / 83 / 77 / 78 / 84 / 87 / 84 / 83,77.0 / 83.0 / 77.0 / 78.0 / 84.0 / 87.0 / 84.0 / 83.0,T,S39,PASS
+Table 6,"cpu_delay rr16/burst16p1: full cold, full warm, 60 s cold, 60 s warm",54 / 65 / 65 / 64 / 56 / 65 / 66 / 62,54.0 / 65.0 / 65.0 / 64.0 / 56.0 / 65.0 / 66.0 / 62.0,T,S39,PASS
+Table 6,"cpu_delay balanced16/rr16: full cold, full warm, 60 s cold, 60 s warm",68 / 54 / 64 / 65 / 68 / 56 / 66 / 66,68.0 / 54.0 / 64.0 / 65.0 / 68.0 / 56.0 / 66.0 / 66.0,T,S39,PASS
+5.4.2,"unrestricted: 78/84->77/78, 54/65->64/63, 68/54->64/64",78 / 84 / 77 / 78 / 54 / 65 / 64 / 63 / 68 / 54 / 64 / 64,78.0 / 84.0 / 77.0 / 78.0 / 54.0 / 65.0 / 64.0 / 63.0 / 68.0 / 54.0 / 64.0 / 64.0,T,S39,PASS
+5.4.2,"72-case RR16 within-policy: 54->65, +14/-3",54 / 65 / 14 / 3,54.0 / 65.0 / 14.0 / 3.0,T,S39,PASS
+5.4.2,"90-case phase 1 common: 83->78, +1/-6",83 / 78 / 1 / 6,83.0 / 78.0 / 1.0 / 6.0,T,S39,PASS
+5.4.2,"pre-roll 57,640/58,304 and 46,048/46,464",57640 / 58304 / 46048 / 46464,57640.0 / 58304.0 / 46048.0 / 46464.0,T,S39,PASS
+5.4.2,"undefined cutoff cells 14,465->148, 11,555->99",14465 / 148 / 11555 / 99,14465.0 / 148.0 / 11555.0 / 99.0,T,S39,PASS
+5.4.2,"5,760 configurations; 44/36 of 1,440 post arrays differ",5760 / 44 / 36 / 1440,5760.0 / 44.0 / 36.0 / 1440.0,T,S39,PASS
+5.4.2,"equal-post subset 76/82->76/77 (88), 66/52->63/64 (70)",76 / 82 / 76 / 77 / 88 / 66 / 52 / 63 / 64 / 70,76.0 / 82.0 / 76.0 / 77.0 / 88.0 / 66.0 / 52.0 / 63.0 / 64.0 / 70.0,T,S39,PASS
+5.4.3,card-style 74/82->78/79 and 67/58->65/65,74 / 82 / 78 / 79 / 67 / 58 / 65 / 65,74.0 / 82.0 / 78.0 / 79.0 / 67.0 / 58.0 / 65.0 / 65.0,T,S40,PASS
+5.4.3,"3,600 conditions",3600,3600.0,T,S40,PASS
+5.4.4,"1,116 records; minus 148/70/19; plus 11/0/0; doubling 0 rank changes",1116 / 148 / 70 / 19 / 11 / 0 / 0 / 0,1116.0 / 148.0 / 70.0 / 19.0 / 11.0 / 0.0 / 0.0 / 0.0,T,S42,PASS
+6.1,RE1 full: RR/B1 277/299 -> 266/265; B8 309->268,277 / 299 / 266 / 265 / 309 / 268,277.0 / 299.0 / 266.0 / 265.0 / 309.0 / 268.0,T,S44,PASS
+6.1,60 s 290/317 -> 294/303; RobustScaler 270/268 -> 275/267,290 / 317 / 294 / 303 / 270 / 268 / 275 / 267,290.0 / 317.0 / 294.0 / 303.0 / 270.0 / 268.0 / 275.0 / 267.0,T,S44,PASS
+6.1,"metric slots 37,186 full / 33,956 short; 375 cases",37186 / 33956 / 375,37186.0 / 33956.0 / 375.0,T,S44,PASS
+6.1,exclusive wins 21/43 -> 14/13; equal rank 281 -> 318,21 / 43 / 14 / 13 / 281 / 318,21.0 / 43.0 / 14.0 / 13.0 / 281.0 / 318.0,T,S44,PASS
+6.1,"intervals -22 (-11.47,-0.53), +1 (-2.40,+2.93), -23 (-12.00,-0.53)",-22 / -11.47 / -0.53 / 1 / -2.4 / 2.93 / -23 / -12.0 / -0.53,-22.0 / -11.466667 / -0.533333 / 1.0 / -2.4 / 2.933333 / -23.0 / -12.0 / -0.533333,T,S44,PASS
+6.1,"system gaps OB +2, SS +5, TT -29",2 / 5 / -29,2.0 / 5.0 / -29.0,T,S44,PASS
+6.1,"without TT: +7/250; interaction +2.0 pp full, +3.2 pp short",7 / 2.0 / 3.2,7.0 / 2.0 / 3.2,T,S44,PASS
+6.1,interaction negative for all fault and 75 group omissions,True / True / 75,True / True / 75.0,T,S47,PASS
+Table 7,"ss canonical: Full, Stagger4, Burst p1, Burst p2 (MRR, correct)",0.513 / 21 / 0.497 / 20 / 0.419 / 12 / 0.416 / 11,0.512956 / 21.0 / 0.496939 / 20.0 / 0.418641 / 12.0 / 0.415501 / 11.0,T,S49,PASS
+Table 7,"ss carry_nozero: Full, Stagger4, Burst p1, Burst p2 (MRR, correct)",0.513 / 21 / 0.428 / 14 / 0.379 / 5 / 0.435 / 14,0.512956 / 21.0 / 0.428215 / 14.0 / 0.379225 / 5.0 / 0.434658 / 14.0,T,S49,PASS
+Table 7,"ss observed_only: Full, Stagger4, Burst p1, Burst p2 (MRR, correct)",0.513 / 21 / 0.428 / 14 / 0.379 / 5 / 0.435 / 14,0.512956 / 21.0 / 0.428215 / 14.0 / 0.378877 / 5.0 / 0.434594 / 14.0,T,S49,PASS
+Table 7,"tt canonical: Full, Stagger4, Burst p1, Burst p2 (MRR, correct)",0.537 / 10 / 0.642 / 16 / 0.351 / 3 / 0.338 / 3,0.537103 / 10.0 / 0.641667 / 16.0 / 0.351474 / 3.0 / 0.338243 / 3.0,T,S49,PASS
+Table 7,"tt carry_nozero: Full, Stagger4, Burst p1, Burst p2 (MRR, correct)",0.537 / 10 / 0.539 / 11 / 0.512 / 10 / 0.557 / 11,0.537103 / 10.0 / 0.538587 / 11.0 / 0.511706 / 10.0 / 0.556973 / 11.0,T,S49,PASS
+Table 7,"tt observed_only: Full, Stagger4, Burst p1, Burst p2 (MRR, correct)",0.537 / 10 / 0.555 / 12 / 0.532 / 11 / 0.573 / 12,0.537103 / 10.0 / 0.55479 / 12.0 / 0.531548 / 11.0 / 0.572846 / 12.0,T,S49,PASS
+6.1,BARO-style small view 0 hits for every policy and variant,0,0.0,T,S49,PASS
+6.1,"BARO-style full: small 0/0, shared 30/8, medium 40/25",0 / 0 / 30 / 8 / 40 / 25,0.0 / 0.0 / 30.0 / 8.0 / 40.0 / 25.0,T,S49,PASS
+6.1,TT phase 2: small 16/3->11/11; medium 35/35->39/39,16 / 3 / 11 / 11 / 35 / 35 / 39 / 39,16.0 / 3.0 / 11.0 / 11.0 / 35.0 / 35.0 / 39.0 / 39.0,T,S49,PASS
+6.1,"122 descriptors; 4,133,520 cells; 0 mismatch",122 / 4133520 / 0,122.0 / 4133520.0 / 0.0,T,S48,PASS
+6.1,node-prefixed winners 77/80 and 39/42,77 / 39,77.0 / 39.0,T,S49,PASS
+Table 8,EASE full 63 for all four; short 41 / 13 / 20 / 18,63 / 63 / 63 / 63 / 41 / 13 / 20 / 18,63.0 / 63.0 / 63.0 / 63.0 / 41.0 / 13.0 / 20.0 / 18.0,T,S27,PASS
+Table 8,GPU inference RR4 86 vs 68 -> 69 vs 68,86 / 68 / 69 / 68,86.0 / 68.0 / 69.0 / 68.0,T,S19 + S24,PASS
+Table 8,"period-16 observed-only 1,440 empty",1440,1440.0,T,S19,PASS
+Table 8 / 7.1,"8 runs, 896 reads, 0 deadline misses",8 / 896 / 0,8.0 / 896.0 / 0.0,T,S36,PASS
+Table 8,perturbed process highest in all live runs,True,True,T,S36,PASS
+Table 8,loopback middle-delay sorted RR4 rank 2 -> 1,2 / 1,2.0 / 1.0,T,S46,PASS
+6.2,"360 matrices from 90 cases, key multisets matched",360 / 90 / True,360.0 / 90.0 / True,R,input_audit90 rows,PASS
+6.2,"distinct vectors 1,318-1,440 vs 87-91",1318 / 1440 / 87 / 91,1318.0 / 1440.0 / 87.0 / 91.0,R,input_audit90 rows,PASS
+6.2,numerically rank deficient 59/90 vs 90/90,59 / 90,59.0 / 90.0,T,input_audit90 summary,PASS
+6.2,"distinct-row bound: 30 burst (all TT), 0 staggered",30 / 30 / 0,30.0 / 30.0 / 0.0,T,input_audit90 summary,PASS
+6.2,no-zero arms contain NaN in 90/90 for both policies,90 / 90,90.0 / 90.0,R,input_audit90 rows,PASS
+6.2 / Table 9,"ICA-LiNGAM 48 calls: 24 ranks, 12 NaN errors, 12 timeouts",48 / 24 / 12 / 12,48.0 / 24.0 / 12.0 / 12.0,R,LiNGAM result rows,PASS
+6.2 / Table 9,"8 valid cold/warm pairs, 6 rank changes, top-1 0->1, 2 of 4 reversals",8 / 6 / 0 / 1 / 2 / 4,8.0 / 6.0 / 0.0 / 1.0 / 2.0 / 4.0,R,LiNGAM result rows,PASS
+6.2 / Table 9,"CIRCA 24 calls: 5 singular, 7 timeouts, 12 NaN errors, 0 ranks",24 / 5 / 7 / 12 / 0,24.0 / 5.0 / 7.0 / 12.0 / 0.0,R,CIRCA result rows,PASS
+6.3,"BARO probe 18 conditions: 8 change points, 10 endpoint-only, 0 joint success",18 / 8 / 10 / 0,18.0 / 8.0 / 10.0 / 0.0,R,BARO pilot rows,PASS
+6.2,"rank bound min(n-1, d, q-1) violated in 300 random matrices",0,0.0,A,synthetic,PASS
+6.2,"shrinkage (1-l)S + l t I positive definite, failures in 200",0,0.0,A,synthetic,PASS
+7.1 / Table 11,"two-hop bytes 898,126 vs 763,050; +17.70%",898126 / 763050 / 17.7,898126.0 / 763050.0 / 17.702117,R,S12 run rows,PASS
+7.1 / Table 11,"peak 22 vs 352; 5,632 opportunities; 256 vs 16 requests",22 / 352 / 5632 / 5632 / 256 / 16,22.0 / 352.0 / 5632.0 / 5632.0 / 256.0 / 16.0,R,S12 run rows,PASS
+Table 11,"process CPU 5.70, 6.29 vs 3.95, 4.33 s",5.7 / 6.29 / 3.95 / 4.33,5.703938 / 6.293357 / 3.950377 / 4.32728,R,S12 run rows,PASS
+7.1,"ideal queue backlog 345, cleared inside the 16-step block",345 / 0,345.0 / 0.0,A,recomputed recurrence,PASS
+7.1,"480 client requests, 0 errors; 480 acquisitions; 478 finite; 0 misses",480 / 0 / 480 / 478 / 0,480.0 / 0.0 / 480.0 / 478.0 / 0.0,R,live_summary run rows,PASS
+7.1 / Table 11,live peak 3 vs 12,3 / 12,3.0 / 12.0,R,live_summary run rows,PASS
+Table 11,"live bytes RR 22,747/22,726, burst 22,755/22,749",22747 / 22726 / 22755 / 22749,22747.0 / 22726.0 / 22755.0 / 22749.0,R,live_summary run rows,PASS
+Table 11,metric-request CPU 55.06/63.04 vs 33.51/34.82 ms,55.06 / 63.04 / 33.51 / 34.82,55.057388 / 63.038638 / 33.510704 / 34.819513,R,live_summary run rows,PASS
+7.1,"middle-burst rank 1 cold-zero, 2 no-zero, 2 warm",1 / 2 / 2,1.0 / 2.0 / 2.0,R,live_summary run rows,PASS
+7.2,"direction screen 22 comparisons: 8 reversals, 2 ties, 12 consistent",22 / 8 / 2 / 12,22.0 / 8.0 / 2.0 / 12.0,T,direction_screen,PASS
+7.3,30 s late cutoff no-zero gap 63/69,True,True,T,S43,PASS
+7.3,no eligible target metric in 88/720 short windows,88 / 720,88.0 / 720.0,T,S43,PASS
+7.3,"target-frequency baseline AC@1 0.170, Avg@5 0.511",0.17 / 0.511,0.17037 / 0.511111,T,S45,PASS
+5.2,full-window top-1 contrasts unchanged after truncation; MRR shifts in 12 of 672 rows,672 / 12 / 0,672.0 / 12.0 / 0.0,T,S14 + S18,PASS
+5.3,"16 s cutoff: full 62 vs 64, 60 s 63 vs 63",62 / 64 / 63 / 63,62.0 / 64.0 / 63.0 / 63.0,T,plot_sources/burn16_summary.csv,PASS
+5.3,"keys unobserved at t=16: 771 in 70, 404 in 62, 118 in 27 cases",771 / 70 / 404 / 62 / 118 / 27,771.0 / 70.0 / 404.0 / 62.0 / 118.0 / 27.0,T,plot_sources/burn16_summary.csv,PASS
+5.3,"BARO 60 s: sorted 55, balanced 54",55 / 54,55.0 / 54.0,T,plot_sources/imputation72_summary.csv,PASS
+5.4.3,"121,680 normal cells from post-marker values; 102,960 beyond horizon; 720 short records; 845 memberships, 0 eligible",121680 / 102960 / 720 / 845 / 0,121680.0 / 102960.0 / 720.0 / 845.0 / 0.0,T,S40,PASS
+5.4.4,"guard keys excluded: 130 literal-zero changes, 0 rank changes in both controls",130 / 0 / 0,130.0 / 0.0 / 0.0,T,S42,PASS
+5.4.4,"17,280 conditions",17280,17280.0,T,S42,PASS
+6.2 / Table 9,"rank deficiency recounted per matrix: 59 staggered, 90 burst",59 / 90,59.0 / 90.0,R,input_audit90 rows,PASS
+6.2,"measured rank never exceeds min(n-1, d, q-1)",0,0.0,R,input_audit90 rows,PASS
+7.3,"+/-3 s cutoffs keep the full-window pattern (canonical gap -8, no-zero gap within 2)",True / True,True / True,T,S43,PASS
+6.1,small-view order restricted to shared keys reproduces all 732 shared-view target ranks,732 / 732,732.0 / 732.0,T,S50,PASS

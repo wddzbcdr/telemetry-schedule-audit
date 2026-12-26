@@ -1,0 +1,63 @@
+{
+  "counts": {
+    "catalog": 110556,
+    "dual": 93739,
+    "mean_match": 93739,
+    "ordinary_scale_match": 93712,
+    "no_prefix": 24752,
+    "excluded": 16817,
+    "positive_prefix": 68987,
+    "common_prefix": 67722,
+    "guard_exception": 27
+  },
+  "variance_direction": {
+    "increase": 67190,
+    "decrease": 1797
+  },
+  "variance_x_score": {
+    "increase|decrease": 59932,
+    "decrease|increase": 1515,
+    "increase|increase": 6275
+  },
+  "first_examples": {
+    "increase|decrease": {
+      "case": "re2ob_checkoutservice_disk_1",
+      "policy": "rr16",
+      "metric": "cartservice_cpu",
+      "m": "719",
+      "n": "720",
+      "nozero_mean": "1.946377797742954",
+      "nozero_scale": "0.3018462960872066",
+      "canonical_scale": "0.31022408556256176",
+      "post_max": "2.549165203511331",
+      "canonical_score": "1.9517849723603584",
+      "nozero_score": "1.9970011677540187"
+    },
+    "decrease|increase": {
+      "case": "re2ob_checkoutservice_disk_1",
+      "policy": "rr16",
+      "metric": "redis_diskio",
+      "m": "704",
+      "n": "720",
+      "nozero_mean": "3316.1444314731693",
+      "nozero_scale": "9777.039160120576",
+      "canonical_scale": "9680.144866620032",
+      "post_max": "29691.199922679163",
+      "canonical_score": "2.732267745381186",
+      "nozero_score": "2.6976526389284423"
+    },
+    "increase|increase": {
+      "case": "re2ob_checkoutservice_disk_2",
+      "policy": "rr16",
+      "metric": "cartservice_latency-50",
+      "m": "718",
+      "n": "720",
+      "nozero_mean": "0.0035887618735804434",
+      "nozero_scale": "0.00034662884755278124",
+      "canonical_scale": "0.0003943272946251254",
+      "post_max": "0.0036563181536987156",
+      "canonical_score": "0.19660080384275863",
+      "nozero_score": "0.19489514676929878"
+    }
+  }
+}

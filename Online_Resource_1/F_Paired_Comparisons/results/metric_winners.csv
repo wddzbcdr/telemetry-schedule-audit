@@ -1,0 +1,12 @@
+system,view,method,prefix,cases
+ss,small,baro,c-,2
+ss,small,baro,n-,77
+ss,small,baro,s-,1
+ss,small,nsigma,c-,15
+ss,small,nsigma,n-,41
+ss,small,nsigma,s-,24
+tt,small,baro,c-,3
+tt,small,baro,n-,39
+tt,small,nsigma,c-,11
+tt,small,nsigma,n-,24
+tt,small,nsigma,s-,7

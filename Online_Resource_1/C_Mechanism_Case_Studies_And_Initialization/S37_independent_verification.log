@@ -1,0 +1,5 @@
+All 162 checkpoint hashes and 14 raw exception source hashes validated against frozen manifests.
+{'catalog': 110556, 'dual': 93739, 'mean_match': 93739, 'ordinary_scale_match': 93712, 'no_prefix': 24752, 'excluded': 16817, 'positive_prefix': 68987, 'common_prefix': 67722, 'guard_exception': 27}
+{'increase': 67190, 'decrease': 1797}
+{('increase', 'decrease'): 59932, ('decrease', 'increase'): 1515, ('increase', 'increase'): 6275}
+Corrected direction cross table reconciled; examples are first lexicographic rows in the deterministic data order, not hand-selected.

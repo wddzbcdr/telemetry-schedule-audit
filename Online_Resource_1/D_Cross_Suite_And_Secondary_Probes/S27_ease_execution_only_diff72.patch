@@ -1,0 +1,15 @@
+--- pilot.py	2026-12-24 03:47:08.268615503 -0800
++++ pilot72.py	2026-12-24 03:48:52.311900364 -0800
+@@ -32,9 +32,9 @@
+     def base(*args,**kwargs):
+         out=original_base(*args,**kwargs);diagnostics['metric_anchor_scores']=out.copy();return out
+     ns['_local_explain_order']=explain;ns['_compute_metric_anchor_trend_scores']=base
+-    out=R/'results';out.mkdir(exist_ok=True)
+-    for c in json.loads((R/'cases12.json').read_text()):
+-        path=R.parent/'rca_rank_heldout90_v1/source'/c['case'];f=pd.read_parquet(path/'metrics.parquet').set_index('time');f=f.reindex(range(int(f.index.min()),int(f.index.max())+1));inj=int((path/'inject_time.txt').read_text());assert inj==c['inject_index_unix_s'];a=f.to_numpy(float);names=list(f.columns);keep=np.array([x!='time.1' and not x.endswith('_latency-50') for x in names]);ret=[x.replace('_latency-90','_latency') if x.endswith('_latency-90') else x for x,k in zip(names,keep) if k];assert len(set(ret))==len(ret);rows=[]
++    out=R/'results72';out.mkdir(exist_ok=True)
++    for c in json.loads((R/'cases72.json').read_text()):
++        path=R.parent/'rca_order_v1/source'/c['case'];f=pd.read_parquet(path/'metrics.parquet').set_index('time');f=f.reindex(range(int(f.index.min()),int(f.index.max())+1));inj=int((path/'inject_time.txt').read_text());assert inj==c['inject_index_unix_s'];a=f.to_numpy(float);names=list(f.columns);keep=np.array([x!='time.1' and not x.endswith('_latency-50') for x in names]);ret=[x.replace('_latency-90','_latency') if x.endswith('_latency-90') else x for x,k in zip(names,keep) if k];assert len(set(ret))==len(ret);rows=[]
+         for p,mask in masks(a,names):
+             finite=mask&np.isfinite(a);dense=pd.DataFrame(np.where(finite[:,keep],a[:,keep],np.nan),index=f.index,columns=ret).ffill().fillna(0).reset_index(names='time')
+             for h,postmax in [('full600',600),('short60',60)]:

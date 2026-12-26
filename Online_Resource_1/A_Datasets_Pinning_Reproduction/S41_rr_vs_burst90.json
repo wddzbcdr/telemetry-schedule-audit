@@ -1,0 +1,67 @@
+{
+  "window": "disk_socket_full",
+  "policy_A": "rr16",
+  "policy_B": "burst16p1",
+  "case_count": 90,
+  "variants": [
+    {
+      "variant": "cold",
+      "n": 90,
+      "A_correct": 77,
+      "B_correct": 83,
+      "A_minus_B_correct": -6,
+      "A_minus_B_MRR": -0.03779100529100529,
+      "A_only_correct": 1,
+      "B_only_correct": 7,
+      "both_correct": 76,
+      "neither_correct": 6,
+      "same_exact_rank": 79,
+      "A_absent": 0,
+      "B_absent": 0,
+      "A_failed": 0,
+      "B_failed": 0,
+      "mean_eligible_A": 141.86666666666667,
+      "mean_eligible_B": 141.86666666666667,
+      "plan_A": 1254447,
+      "plan_B": 1253536,
+      "actual_A": 1246862,
+      "actual_B": 1245883
+    },
+    {
+      "variant": "warm",
+      "n": 90,
+      "A_correct": 77,
+      "B_correct": 78,
+      "A_minus_B_correct": -1,
+      "A_minus_B_MRR": -0.0077777777777777776,
+      "A_only_correct": 1,
+      "B_only_correct": 2,
+      "both_correct": 76,
+      "neither_correct": 11,
+      "same_exact_rank": 85,
+      "A_absent": 0,
+      "B_absent": 0,
+      "A_failed": 0,
+      "B_failed": 0,
+      "mean_eligible_A": 141.86666666666667,
+      "mean_eligible_B": 141.86666666666667,
+      "plan_A": 1254447,
+      "plan_B": 1253536,
+      "actual_A": 1246862,
+      "actual_B": 1245883
+    }
+  ],
+  "contrast_vs_reference": [
+    {
+      "reference": "cold",
+      "variant": "warm",
+      "reference_delta": -6,
+      "delta": -1,
+      "direction_changes": false,
+      "absolute_gap_attenuates": true,
+      "paired_case_outcomes_or_ranks_changed": 16
+    }
+  ],
+  "declared_decision": "representation_sensitive",
+  "scope_note": "Equal acquisition counts within each policy across variants verified. Equal opportunity COUNT is not equal key multiset or cost; caller must verify source/mask identity using acquisition evidence separately. Sensitivity is descriptive, no p-value or preferred deployable policy. Absent/failed/empty ranks contribute zero reciprocal rank. The audit rejects missing cases, duplicate/label mismatches and changed actual counts within a policy. No causal inference. No equivalence if input scope is different."
+}

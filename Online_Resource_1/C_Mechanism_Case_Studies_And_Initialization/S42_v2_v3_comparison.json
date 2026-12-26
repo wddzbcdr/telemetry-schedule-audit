@@ -1,0 +1,48 @@
+{
+  "rows": 17280,
+  "changed": [
+    {
+      "case": "re2tt_ts-travel-service_delay_3",
+      "horizon": "full",
+      "policy": "burst16p1",
+      "transform": "plus",
+      "mode": "canonical",
+      "fields": {
+        "unguarded_score_diff": [
+          "313",
+          "314"
+        ],
+        "guard_in_either": [
+          "1",
+          "0"
+        ],
+        "guard_diff": [
+          "1",
+          "0"
+        ]
+      }
+    },
+    {
+      "case": "re2tt_ts-travel-service_delay_3",
+      "horizon": "short60",
+      "policy": "burst16p1",
+      "transform": "plus",
+      "mode": "canonical",
+      "fields": {
+        "unguarded_score_diff": [
+          "292",
+          "293"
+        ],
+        "guard_in_either": [
+          "1",
+          "0"
+        ],
+        "guard_diff": [
+          "1",
+          "0"
+        ]
+      }
+    }
+  ],
+  "rank_and_score_count_fields_all_unchanged": true
+}

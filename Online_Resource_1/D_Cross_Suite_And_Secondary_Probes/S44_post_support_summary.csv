@@ -1,0 +1,9 @@
+horizon,policy,within_grand_keys,post_max_equal,post_max_diff,canonical_metric_rank_equal,nozero_metric_rank_equal,canonical_root_equal,nozero_root_equal
+full,burst16p1,37398,35285,2113,61,61,375,375
+full,burst16p8,37389,35981,1408,161,164,374,374
+full,full,37698,37698,0,375,375,375,375
+full,rr16,37396,35482,1914,68,74,374,374
+short60,burst16p1,34986,28010,6976,0,0,375,373
+short60,burst16p8,35001,30187,4814,50,46,372,373
+short60,full,36309,36309,0,375,375,375,375
+short60,rr16,34858,28098,6760,1,1,371,372

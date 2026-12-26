@@ -1,0 +1,1 @@
+Independent direct log check: 1860 assertions, 896 reads, 8 independent live conditions and 6 distinct reduced offline masks on 2 full conditions; all target medians strongest. Max tick lag across live conditions 174.903 ms. No evidence of a superiority in this simple CPU-duty experiment.

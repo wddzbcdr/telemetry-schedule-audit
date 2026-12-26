@@ -1,0 +1,24 @@
+control,quantity,cells,mismatches,largest_difference
+"prehistory, common catalog",top1,112,0,0.0
+"prehistory, common catalog",mrr,112,0,2.220446049250313e-16
+"prehistory, common catalog",size,112,0,0.0
+"prehistory, unrestricted",top1_all,112,0,0.0
+"prehistory, unrestricted",mrr_all,112,0,2.220446049250313e-16
+"backfill, common catalog",top1,70,0,0.0
+"backfill, common catalog",mrr,70,0,2.220446049250313e-16
+"backfill, unrestricted",top1_all,70,0,0.0
+"backfill, unrestricted",mrr_all,70,0,2.220446049250313e-16
+"marker, large grid",top1,360,0,0.0
+"marker, large grid",size_sum,360,0,0.0
+"marker, large grid",absent,360,0,0.0
+"marker, large grid",top1_all,360,0,0.0
+"marker, small grid",top1,216,0,0.0
+"marker, small grid",size_sum,216,0,0.0
+"marker, small grid",absent,216,0,0.0
+"marker, small grid",top1_all,216,0,0.0
+numerical origin,top1,216,0,0.0
+numerical origin,changed,216,0,0.0
+"RE1, common catalog",top1,64,0,0.0
+"RE1, common catalog",mrr,64,0,1.1102230246251565e-16
+"RE1, common catalog",size_sum,64,0,0.0
+"RE1, unrestricted",top1_all,64,0,0.0

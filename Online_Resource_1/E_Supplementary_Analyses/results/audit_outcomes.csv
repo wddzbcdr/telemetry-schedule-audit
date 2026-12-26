@@ -1,0 +1,33 @@
+cohort,receiver,method,horizon,A,primary,outcome,outcome_bootstrap
+re2,ample,nsigma,full,target,True,NO PRACTICAL DIFFERENCE,NO PRACTICAL DIFFERENCE
+re2,queue64,nsigma,full,target,True,UNSUPPORTED,UNSUPPORTED
+eadro_sn,ample,nsigma,full,target,True,NO PRACTICAL DIFFERENCE,NO PRACTICAL DIFFERENCE
+eadro_sn,queue64,nsigma,full,target,True,UNSUPPORTED,UNSUPPORTED
+re2,ample,baro,full,key,False,NO PRACTICAL DIFFERENCE,NO PRACTICAL DIFFERENCE
+re2,ample,baro,full,target,False,NO PRACTICAL DIFFERENCE,NO PRACTICAL DIFFERENCE
+re2,ample,baro,short60,key,False,NO PRACTICAL DIFFERENCE,NO PRACTICAL DIFFERENCE
+re2,ample,baro,short60,target,False,NO PRACTICAL DIFFERENCE,NO PRACTICAL DIFFERENCE
+re2,ample,nsigma,full,key,False,NO PRACTICAL DIFFERENCE,NO PRACTICAL DIFFERENCE
+re2,ample,nsigma,short60,key,False,NO PRACTICAL DIFFERENCE,NO PRACTICAL DIFFERENCE
+re2,ample,nsigma,short60,target,False,NO PRACTICAL DIFFERENCE,NO PRACTICAL DIFFERENCE
+re2,queue64,baro,full,key,False,UNSUPPORTED,UNSUPPORTED
+re2,queue64,baro,full,target,False,UNSUPPORTED,UNSUPPORTED
+re2,queue64,baro,short60,key,False,UNSUPPORTED,UNSUPPORTED
+re2,queue64,baro,short60,target,False,UNSUPPORTED,UNSUPPORTED
+re2,queue64,nsigma,full,key,False,UNSUPPORTED,UNSUPPORTED
+re2,queue64,nsigma,short60,key,False,UNSUPPORTED,UNSUPPORTED
+re2,queue64,nsigma,short60,target,False,UNSUPPORTED,UNSUPPORTED
+eadro_tt,ample,baro,full,key,False,NO PRACTICAL DIFFERENCE,NO PRACTICAL DIFFERENCE
+eadro_tt,ample,baro,full,target,False,NO PRACTICAL DIFFERENCE,NO PRACTICAL DIFFERENCE
+eadro_tt,ample,nsigma,full,key,False,NO PRACTICAL DIFFERENCE,NO PRACTICAL DIFFERENCE
+eadro_tt,ample,nsigma,full,target,False,NO PRACTICAL DIFFERENCE,NO PRACTICAL DIFFERENCE
+eadro_tt,queue64,baro,full,key,False,UNSUPPORTED,UNSUPPORTED
+eadro_tt,queue64,baro,full,target,False,UNSUPPORTED,UNSUPPORTED
+eadro_tt,queue64,nsigma,full,key,False,UNSUPPORTED,UNSUPPORTED
+eadro_tt,queue64,nsigma,full,target,False,UNSUPPORTED,UNSUPPORTED
+eadro_sn,ample,baro,full,key,False,NO PRACTICAL DIFFERENCE,NO PRACTICAL DIFFERENCE
+eadro_sn,ample,baro,full,target,False,NO PRACTICAL DIFFERENCE,NO PRACTICAL DIFFERENCE
+eadro_sn,ample,nsigma,full,key,False,NO PRACTICAL DIFFERENCE,NO PRACTICAL DIFFERENCE
+eadro_sn,queue64,baro,full,key,False,UNSUPPORTED,UNSUPPORTED
+eadro_sn,queue64,baro,full,target,False,UNSUPPORTED,UNSUPPORTED
+eadro_sn,queue64,nsigma,full,key,False,UNSUPPORTED,UNSUPPORTED

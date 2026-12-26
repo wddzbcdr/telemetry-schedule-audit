@@ -1,0 +1,2 @@
+# Only for the comparisons and Figure 6. Use a separate environment for raw replay.
+-r Online_Resource_1/F_Paired_Comparisons/requirements.txt

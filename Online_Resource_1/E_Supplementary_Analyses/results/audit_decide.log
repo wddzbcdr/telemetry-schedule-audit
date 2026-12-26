@@ -1,0 +1,115 @@
+cohort    method  horizon  representation
+eadro_sn  baro    full     nozero            21
+                           zero              21
+          nsigma  full     nozero            23
+                           zero              23
+eadro_tt  baro    full     nozero            27
+                           zero              27
+          nsigma  full     nozero            28
+                           zero              28
+re2       baro    full     nozero            38
+                           zero              37
+                  short60  nozero            61
+                           zero              61
+          nsigma  full     nozero            73
+                           zero              74
+                  short60  nozero            73
+                           zero              74
+      cohort receiver  method  horizon       A representation   n  A_hits  B_hits    gap  gap_pp  lo_pp  hi_pp  boot_lo  boot_hi  gap_min  gap_max  A_only  B_only  A_eligible  B_eligible  supported  A_lost  B_lost  A_peak  B_peak
+0   eadro_sn    ample    baro     full  target           zero  36   17.81   17.88  -0.06   -0.17  -1.82   1.47    -1.74     1.39       -3        2    1.69    1.75       100.0      100.00       True     0.0    0.00    21.0    80.0
+1   eadro_sn    ample    baro     full  target         nozero  36   17.88   18.00  -0.12   -0.35  -1.88   1.18    -1.74     1.04       -3        2    1.50    1.62       100.0      100.00       True     0.0    0.00    21.0    80.0
+2   eadro_sn    ample    baro     full     key           zero  36   18.31   17.88   0.44    1.22  -1.14   3.58    -0.87     3.65       -3        3    1.94    1.50       100.0      100.00       True     0.0    0.00     5.0    80.0
+3   eadro_sn    ample    baro     full     key         nozero  36   18.31   18.00   0.31    0.87  -1.07   2.81    -0.87     2.78       -2        2    1.88    1.56       100.0      100.00       True     0.0    0.00     5.0    80.0
+4   eadro_sn    ample  nsigma     full  target           zero  36   15.25   15.00   0.25    0.69  -1.41   2.80    -1.22     2.60       -7        6    2.75    2.50       100.0      100.00       True     0.0    0.00    21.0    80.0
+5   eadro_sn    ample  nsigma     full  target         nozero  36   19.50   19.81  -0.31   -0.87  -2.67   0.94    -2.60     0.69       -4        4    2.38    2.69       100.0      100.00       True     0.0    0.00    21.0    80.0
+6   eadro_sn    ample  nsigma     full     key           zero  36   14.88   15.00  -0.12   -0.35  -3.24   2.55    -3.12     2.26       -6        2    2.19    2.31       100.0      100.00       True     0.0    0.00     5.0    80.0
+7   eadro_sn    ample  nsigma     full     key         nozero  36   19.69   19.81  -0.12   -0.35  -2.55   1.86    -2.26     1.74       -5        3    2.50    2.62       100.0      100.00       True     0.0    0.00     5.0    80.0
+8   eadro_sn  queue64    baro     full  target           zero  36   17.81   13.94   3.88   10.76  -0.42  21.94     1.74    22.05        1        6    5.62    1.75       100.0       83.33      False     0.0   20.00    21.0    80.0
+9   eadro_sn  queue64    baro     full  target         nozero  36   17.88   14.19   3.69   10.24  -1.06  21.54     1.04    21.53        1        6    5.50    1.81       100.0       83.33      False     0.0   20.00    21.0    80.0
+10  eadro_sn  queue64    baro     full     key           zero  36   18.31   13.94   4.38   12.15   1.04  23.26     2.95    23.26        1        7    5.81    1.44       100.0       83.33      False     0.0   20.00     5.0    80.0
+11  eadro_sn  queue64    baro     full     key         nozero  36   18.31   14.19   4.12   11.46   0.26  22.66     2.26    22.57        1        6    5.81    1.69       100.0       83.33      False     0.0   20.00     5.0    80.0
+12  eadro_sn  queue64  nsigma     full  target           zero  36   15.25   12.75   2.50    6.94  -1.12  15.01     0.52    15.28       -2        9    4.88    2.38       100.0       83.33      False     0.0   20.00    21.0    80.0
+13  eadro_sn  queue64  nsigma     full  target         nozero  36   19.50   15.94   3.56    9.90  -1.44  21.23     0.52    21.35        0        8    6.44    2.88       100.0       83.33      False     0.0   20.00    21.0    80.0
+14  eadro_sn  queue64  nsigma     full     key           zero  36   14.88   12.75   2.12    5.90  -2.59  14.40    -1.04    14.41       -2        5    4.56    2.44       100.0       83.33      False     0.0   20.00     5.0    80.0
+15  eadro_sn  queue64  nsigma     full     key         nozero  36   19.69   15.94   3.75   10.42  -1.05  21.88     0.69    21.88       -2        7    6.69    2.94       100.0       83.33      False     0.0   20.00     5.0    80.0
+16  eadro_tt    ample    baro     full  target           zero  81   27.62   30.06  -2.44   -3.01  -4.62  -1.40    -4.63    -1.54       -7        2    0.38    2.81       100.0      100.00       True     0.0    0.00    28.0   176.0
+17  eadro_tt    ample    baro     full  target         nozero  81   27.62   30.12  -2.50   -3.09  -4.69  -1.49    -4.71    -1.62       -7        2    0.38    2.88       100.0      100.00       True     0.0    0.00    28.0   176.0
+18  eadro_tt    ample    baro     full     key           zero  81   28.19   30.06  -1.88   -2.31  -3.62  -1.01    -3.63    -1.08       -5        0    0.75    2.62       100.0      100.00       True     0.0    0.00    11.0   176.0
+19  eadro_tt    ample    baro     full     key         nozero  81   28.31   30.12  -1.81   -2.24  -3.58  -0.90    -3.63    -1.00       -5        2    0.88    2.69       100.0      100.00       True     0.0    0.00    11.0   176.0
+20  eadro_tt    ample  nsigma     full  target           zero  81   29.50   29.38   0.12    0.15  -0.80   1.11    -0.77     1.08       -4        3    2.19    2.06       100.0      100.00       True     0.0    0.00    28.0   176.0
+21  eadro_tt    ample  nsigma     full  target         nozero  81   28.94   29.12  -0.19   -0.23  -0.70   0.23    -0.69     0.15       -2        2    0.62    0.81       100.0      100.00       True     0.0    0.00    28.0   176.0
+22  eadro_tt    ample  nsigma     full     key           zero  81   27.94   29.38  -1.44   -1.77  -2.80  -0.75    -2.78    -0.85       -4        2    0.81    2.25       100.0      100.00       True     0.0    0.00    11.0   176.0
+23  eadro_tt    ample  nsigma     full     key         nozero  81   28.62   29.12  -0.50   -0.62  -1.94   0.70    -2.08     0.46       -2        2    0.62    1.12       100.0      100.00       True     0.0    0.00    11.0   176.0
+24  eadro_tt  queue64    baro     full  target           zero  81   27.62   13.75  13.88   17.13  10.31  23.95    10.34    23.61       11       17   16.56    2.69       100.0       40.74      False     0.0   63.64    28.0   176.0
+25  eadro_tt  queue64    baro     full  target         nozero  81   27.62   13.94  13.69   16.90  10.07  23.72    10.11    23.46       11       17   16.56    2.88       100.0       40.74      False     0.0   63.64    28.0   176.0
+26  eadro_tt  queue64    baro     full     key           zero  81   28.19   13.75  14.44   17.82  10.87  24.77    10.96    24.54       12       16   17.19    2.75       100.0       40.74      False     0.0   63.64    11.0   176.0
+27  eadro_tt  queue64    baro     full     key         nozero  81   28.31   13.94  14.38   17.75  10.78  24.71    10.80    24.46       11       16   17.31    2.94       100.0       40.74      False     0.0   63.64    11.0   176.0
+28  eadro_tt  queue64  nsigma     full  target           zero  81   29.50   13.94  15.56   19.21  12.58  25.85    12.58    25.46       13       19   18.44    2.88       100.0       40.74      False     0.0   63.64    28.0   176.0
+29  eadro_tt  queue64  nsigma     full  target         nozero  81   28.94   11.62  17.31   21.37  14.48  28.27    14.51    27.93       16       19   17.94    0.62       100.0       40.74      False     0.0   63.64    28.0   176.0
+30  eadro_tt  queue64  nsigma     full     key           zero  81   27.94   13.94  14.00   17.28  10.60  23.97    10.57    23.53       11       16   16.88    2.88       100.0       40.74      False     0.0   63.64    11.0   176.0
+31  eadro_tt  queue64  nsigma     full     key         nozero  81   28.62   11.62  17.00   20.99  14.31  27.67    14.43    27.31       15       20   17.62    0.62       100.0       40.74      False     0.0   63.64    11.0   176.0
+32       re2    ample    baro     full  target           zero  90   39.62   39.81  -0.19   -0.21  -1.01   0.59    -0.90     0.42       -3        2    2.56    2.75       100.0      100.00       True     0.0    0.00    51.0   368.0
+33       re2    ample    baro     full  target         nozero  90   40.31   40.62  -0.31   -0.35  -1.00   0.31    -0.90     0.14       -3        2    2.00    2.31       100.0      100.00       True     0.0    0.00    51.0   368.0
+34       re2    ample    baro     full     key           zero  90   40.06   39.81   0.25    0.28  -1.03   1.59    -0.76     1.46       -4        5    3.06    2.81       100.0      100.00       True     0.0    0.00    23.0   368.0
+35       re2    ample    baro     full     key         nozero  90   40.75   40.62   0.12    0.14  -1.54   1.81    -1.25     1.53       -4        4    2.69    2.56       100.0      100.00       True     0.0    0.00    23.0   368.0
+36       re2    ample    baro  short60  target           zero  90   60.31   60.12   0.19    0.21  -0.86   1.28    -0.62     1.18       -4        6    3.25    3.06       100.0      100.00       True     0.0    0.00    51.0   368.0
+37       re2    ample    baro  short60  target         nozero  90   59.62   59.69  -0.06   -0.07  -1.08   0.94    -0.83     0.83       -3        5    3.12    3.19       100.0      100.00       True     0.0    0.00    51.0   368.0
+38       re2    ample    baro  short60     key           zero  90   59.06   60.12  -1.06   -1.18  -2.22  -0.14    -2.15    -0.42       -6        3    2.38    3.44       100.0      100.00       True     0.0    0.00    23.0   368.0
+39       re2    ample    baro  short60     key         nozero  90   59.19   59.69  -0.50   -0.56  -1.67   0.55    -1.60     0.28       -5        3    2.25    2.75       100.0      100.00       True     0.0    0.00    23.0   368.0
+40       re2    ample  nsigma     full  target           zero  90   65.81   67.25  -1.44   -1.60  -3.30   0.10    -3.12    -0.21       -8        3    2.56    4.00       100.0      100.00       True     0.0    0.00    51.0   368.0
+41       re2    ample  nsigma     full  target         nozero  90   71.69   71.38   0.31    0.35  -0.23   0.93    -0.07     0.90       -1        2    1.00    0.69       100.0      100.00       True     0.0    0.00    51.0   368.0
+42       re2    ample  nsigma     full     key           zero  90   65.69   67.25  -1.56   -1.74  -4.63   1.16    -4.03     0.83      -12        3    2.94    4.50       100.0      100.00       True     0.0    0.00    23.0   368.0
+43       re2    ample  nsigma     full     key         nozero  90   71.69   71.38   0.31    0.35  -0.37   1.06    -0.21     0.97       -2        2    0.88    0.56       100.0      100.00       True     0.0    0.00    23.0   368.0
+44       re2    ample  nsigma  short60  target           zero  90   63.25   63.50  -0.25   -0.28  -1.30   0.74    -1.11     0.62       -7        7    4.69    4.94       100.0      100.00       True     0.0    0.00    51.0   368.0
+45       re2    ample  nsigma  short60  target         nozero  90   70.12   69.56   0.56    0.62  -0.26   1.51    -0.07     1.39       -4        6    3.50    2.94       100.0      100.00       True     0.0    0.00    51.0   368.0
+46       re2    ample  nsigma  short60     key           zero  90   62.31   63.50  -1.19   -1.32  -3.24   0.60    -2.99     0.28       -9        7    3.62    4.81       100.0      100.00       True     0.0    0.00    23.0   368.0
+47       re2    ample  nsigma  short60     key         nozero  90   70.00   69.56   0.44    0.49  -0.61   1.58    -0.35     1.46       -3        4    2.94    2.50       100.0      100.00       True     0.0    0.00    23.0   368.0
+48       re2  queue64    baro     full  target           zero  90   39.62   22.81  16.81   18.68   8.90  28.46    10.35    26.94       14       21   19.00    2.19       100.0       73.33      False     0.0   60.35    51.0   368.0
+49       re2  queue64    baro     full  target         nozero  90   40.31   23.06  17.25   19.17   9.85  28.49    11.18    27.08       15       20   18.81    1.56       100.0       73.33      False     0.0   60.35    51.0   368.0
+50       re2  queue64    baro     full     key           zero  90   40.06   22.81  17.25   19.17   9.58  28.76    11.04    27.22       13       22   19.69    2.44       100.0       73.33      False     0.0   60.35    23.0   368.0
+51       re2  queue64    baro     full     key         nozero  90   40.75   23.06  17.69   19.65  10.02  29.29    11.46    27.71       14       23   19.44    1.75       100.0       73.33      False     0.0   60.35    23.0   368.0
+52       re2  queue64    baro  short60  target           zero  90   60.31   39.38  20.94   23.26  13.95  32.58    14.79    30.56       17       26   24.62    3.69       100.0       73.33      False     0.0   60.35    51.0   368.0
+53       re2  queue64    baro  short60  target         nozero  90   59.62   38.94  20.69   22.99  13.68  32.30    14.51    30.28       18       25   24.50    3.81       100.0       73.33      False     0.0   60.35    51.0   368.0
+54       re2  queue64    baro  short60     key           zero  90   59.06   39.38  19.69   21.88  12.63  31.12    13.54    29.17       15       24   23.62    3.94       100.0       73.33      False     0.0   60.35    23.0   368.0
+55       re2  queue64    baro  short60     key         nozero  90   59.19   38.94  20.25   22.50  13.25  31.75    14.17    29.79       16       25   23.50    3.25       100.0       73.33      False     0.0   60.35    23.0   368.0
+56       re2  queue64  nsigma     full  target           zero  90   65.81   56.44   9.38   10.42   1.51  19.32     2.71    17.71        3       14   12.19    2.81       100.0       73.33      False     0.0   60.35    51.0   368.0
+57       re2  queue64  nsigma     full  target         nozero  90   71.69   56.00  15.69   17.43   6.77  28.09     7.92    25.90       14       17   17.00    1.31       100.0       73.33      False     0.0   60.35    51.0   368.0
+58       re2  queue64  nsigma     full     key           zero  90   65.69   56.44   9.25   10.28   1.39  19.17     2.57    17.57        4       14   12.19    2.94       100.0       73.33      False     0.0   60.35    23.0   368.0
+59       re2  queue64  nsigma     full     key         nozero  90   71.69   56.00  15.69   17.43   6.74  28.12     7.99    25.97       14       17   16.81    1.12       100.0       73.33      False     0.0   60.35    23.0   368.0
+60       re2  queue64  nsigma  short60  target           zero  90   63.25   52.75  10.50   11.67   1.25  22.08     2.43    20.07        4       17   14.38    3.88       100.0       73.33      False     0.0   60.35    51.0   368.0
+61       re2  queue64  nsigma  short60  target         nozero  90   70.12   52.12  18.00   20.00   9.63  30.37    10.90    28.54       14       23   20.50    2.50       100.0       73.33      False     0.0   60.35    51.0   368.0
+62       re2  queue64  nsigma  short60     key           zero  90   62.31   52.75   9.56   10.62   0.18  21.07     1.32    19.10        5       17   13.25    3.69       100.0       73.33      False     0.0   60.35    23.0   368.0
+63       re2  queue64  nsigma  short60     key         nozero  90   70.00   52.12  17.88   19.86   9.58  30.15    10.76    28.33       14       21   19.94    2.06       100.0       73.33      False     0.0   60.35    23.0   368.0
+      cohort receiver  method  horizon       A  primary                  outcome        outcome_bootstrap
+21       re2    ample  nsigma     full  target     True  NO PRACTICAL DIFFERENCE  NO PRACTICAL DIFFERENCE
+29       re2  queue64  nsigma     full  target     True              UNSUPPORTED              UNSUPPORTED
+3   eadro_sn    ample  nsigma     full  target     True  NO PRACTICAL DIFFERENCE  NO PRACTICAL DIFFERENCE
+7   eadro_sn  queue64  nsigma     full  target     True              UNSUPPORTED              UNSUPPORTED
+16       re2    ample    baro     full     key    False  NO PRACTICAL DIFFERENCE  NO PRACTICAL DIFFERENCE
+17       re2    ample    baro     full  target    False  NO PRACTICAL DIFFERENCE  NO PRACTICAL DIFFERENCE
+18       re2    ample    baro  short60     key    False  NO PRACTICAL DIFFERENCE  NO PRACTICAL DIFFERENCE
+19       re2    ample    baro  short60  target    False  NO PRACTICAL DIFFERENCE  NO PRACTICAL DIFFERENCE
+20       re2    ample  nsigma     full     key    False  NO PRACTICAL DIFFERENCE  NO PRACTICAL DIFFERENCE
+22       re2    ample  nsigma  short60     key    False  NO PRACTICAL DIFFERENCE  NO PRACTICAL DIFFERENCE
+23       re2    ample  nsigma  short60  target    False  NO PRACTICAL DIFFERENCE  NO PRACTICAL DIFFERENCE
+24       re2  queue64    baro     full     key    False              UNSUPPORTED              UNSUPPORTED
+25       re2  queue64    baro     full  target    False              UNSUPPORTED              UNSUPPORTED
+26       re2  queue64    baro  short60     key    False              UNSUPPORTED              UNSUPPORTED
+27       re2  queue64    baro  short60  target    False              UNSUPPORTED              UNSUPPORTED
+28       re2  queue64  nsigma     full     key    False              UNSUPPORTED              UNSUPPORTED
+30       re2  queue64  nsigma  short60     key    False              UNSUPPORTED              UNSUPPORTED
+31       re2  queue64  nsigma  short60  target    False              UNSUPPORTED              UNSUPPORTED
+8   eadro_tt    ample    baro     full     key    False  NO PRACTICAL DIFFERENCE  NO PRACTICAL DIFFERENCE
+9   eadro_tt    ample    baro     full  target    False  NO PRACTICAL DIFFERENCE  NO PRACTICAL DIFFERENCE
+10  eadro_tt    ample  nsigma     full     key    False  NO PRACTICAL DIFFERENCE  NO PRACTICAL DIFFERENCE
+11  eadro_tt    ample  nsigma     full  target    False  NO PRACTICAL DIFFERENCE  NO PRACTICAL DIFFERENCE
+12  eadro_tt  queue64    baro     full     key    False              UNSUPPORTED              UNSUPPORTED
+13  eadro_tt  queue64    baro     full  target    False              UNSUPPORTED              UNSUPPORTED
+14  eadro_tt  queue64  nsigma     full     key    False              UNSUPPORTED              UNSUPPORTED
+15  eadro_tt  queue64  nsigma     full  target    False              UNSUPPORTED              UNSUPPORTED
+0   eadro_sn    ample    baro     full     key    False  NO PRACTICAL DIFFERENCE  NO PRACTICAL DIFFERENCE
+1   eadro_sn    ample    baro     full  target    False  NO PRACTICAL DIFFERENCE  NO PRACTICAL DIFFERENCE
+2   eadro_sn    ample  nsigma     full     key    False  NO PRACTICAL DIFFERENCE  NO PRACTICAL DIFFERENCE
+4   eadro_sn  queue64    baro     full     key    False              UNSUPPORTED              UNSUPPORTED
+5   eadro_sn  queue64    baro     full  target    False              UNSUPPORTED              UNSUPPORTED
+6   eadro_sn  queue64  nsigma     full     key    False              UNSUPPORTED              UNSUPPORTED

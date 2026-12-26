@@ -1,0 +1,34 @@
+{
+  "found_cases": 120,
+  "valid_cases": 120,
+  "invalid_cases": 0,
+  "fault_counts": {
+    "cpu": 30,
+    "gpu": 30,
+    "memory": 30,
+    "network": 30
+  },
+  "target_counts": {
+    "ray-replicas-0": 40,
+    "ray-replicas-1": 40,
+    "ray-replicas-2": 40
+  },
+  "valid_target_fault_counts": {
+    "ray-replicas-0|cpu": 10,
+    "ray-replicas-0|gpu": 10,
+    "ray-replicas-0|memory": 10,
+    "ray-replicas-0|network": 10,
+    "ray-replicas-1|cpu": 10,
+    "ray-replicas-1|gpu": 10,
+    "ray-replicas-1|memory": 10,
+    "ray-replicas-1|network": 10,
+    "ray-replicas-2|cpu": 10,
+    "ray-replicas-2|gpu": 10,
+    "ray-replicas-2|memory": 10,
+    "ray-replicas-2|network": 10
+  },
+  "reason_counts": {},
+  "path_traversal_entries_skipped_metadata_only": 0,
+  "selected_member_count": 360,
+  "archive_sha256": "ef0534a102964b5cd75dd446a2c3e2398c9dd80fa98d083b0cee70804336097d"
+}

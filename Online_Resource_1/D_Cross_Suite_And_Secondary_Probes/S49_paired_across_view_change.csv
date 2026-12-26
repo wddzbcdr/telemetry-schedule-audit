@@ -1,0 +1,17 @@
+system,method,burst,other_view,N,interaction_small,interaction_other,case_equal,case_greater,case_less,difference_count
+ss,nsigma,burst4p1,medium,80,-1,7,60,14,6,8
+ss,nsigma,burst4p1,shared,80,-1,4,55,14,11,5
+ss,nsigma,burst4p2,medium,80,9,4,61,7,12,-5
+ss,nsigma,burst4p2,shared,80,9,5,62,8,10,-4
+ss,baro,burst4p1,medium,80,0,-15,56,5,19,-15
+ss,baro,burst4p1,shared,80,0,0,80,0,0,0
+ss,baro,burst4p2,medium,80,0,-8,62,5,13,-8
+ss,baro,burst4p2,shared,80,0,0,80,0,0,0
+tt,nsigma,burst4p1,medium,42,12,4,28,3,11,-8
+tt,nsigma,burst4p1,shared,42,12,7,29,4,9,-5
+tt,nsigma,burst4p2,medium,42,13,0,25,3,14,-13
+tt,nsigma,burst4p2,shared,42,13,8,22,8,12,-5
+tt,baro,burst4p1,medium,42,0,-3,39,0,3,-3
+tt,baro,burst4p1,shared,42,0,-1,41,0,1,-1
+tt,baro,burst4p2,medium,42,0,-1,39,1,2,-1
+tt,baro,burst4p2,shared,42,0,-2,40,0,2,-2

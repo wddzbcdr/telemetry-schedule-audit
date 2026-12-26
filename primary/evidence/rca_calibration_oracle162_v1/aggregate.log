@@ -1,0 +1,50 @@
+{"cases": 162, "conditions": 3888, "failed": 0, "root_unranked": 0, "case_horizons": 324, "root_common_absent_case_horizons": 0, "empty_common_case_horizons": 0, "full_A_B_exact_checks": 324, "scalar_max_identity_mismatches": 0, "vector_score_mismatches": 7, "vector_rank_nonexact_conditions": 103, "vector_service_nonexact_conditions": 8, "vector_fit_mismatch_case_normal_sets": 0}
+     cohort horizon  cases  empty  root_common  median_common_keys  median_source_keys  global_retained_fraction  mean_target_keys  all_target_keys  included_target_keys
+  cpu_delay    full     72      0           72                59.0                76.0                  0.833021          6.458333              587                   465
+  cpu_delay short60     72      0           72                54.0                76.0                  0.761959          6.319444              587                   455
+disk_socket    full     90      0           90                60.0                76.0                  0.831468          6.711111              745                   604
+disk_socket short60     90      0           90                55.0                76.0                  0.761973          6.577778              745                   592
+horizon    policy                 mode  AC1      MRR  root_rankable  post_max_equal_full_fraction  target_post_max_equal_full_fraction
+   full burst16p1      oracle_full_pre  143 0.925480            162                      0.562087                             0.493920
+   full burst16p1 policy_canonical_pre  147 0.942446            162                      0.562087                             0.493920
+   full burst16p1    policy_nozero_pre  142 0.922737            162                      0.562087                             0.493920
+   full burst16p8      oracle_full_pre  144 0.928652            162                      0.569478                             0.508887
+   full burst16p8 policy_canonical_pre  147 0.946869            162                      0.569478                             0.508887
+   full burst16p8    policy_nozero_pre  143 0.924897            162                      0.569478                             0.508887
+   full      full      oracle_full_pre  140 0.914609            162                      1.000000                             1.000000
+   full      full policy_canonical_pre  140 0.914609            162                      1.000000                             1.000000
+   full      full    policy_nozero_pre  141 0.917695            162                      1.000000                             1.000000
+   full      rr16      oracle_full_pre  143 0.925051            162                      0.575304                             0.501403
+   full      rr16 policy_canonical_pre  132 0.897178            162                      0.575304                             0.501403
+   full      rr16    policy_nozero_pre  143 0.924383            162                      0.575304                             0.501403
+short60 burst16p1      oracle_full_pre  143 0.929071            162                      0.527635                             0.347660
+short60 burst16p1 policy_canonical_pre  148 0.950309            162                      0.527635                             0.347660
+short60 burst16p1    policy_nozero_pre  143 0.932158            162                      0.527635                             0.347660
+short60 burst16p8      oracle_full_pre  147 0.946193            162                      0.559782                             0.527221
+short60 burst16p8 policy_canonical_pre  152 0.966564            162                      0.559782                             0.527221
+short60 burst16p8    policy_nozero_pre  146 0.943621            162                      0.559782                             0.527221
+short60      full      oracle_full_pre  151 0.959568            162                      1.000000                             1.000000
+short60      full policy_canonical_pre  151 0.959568            162                      1.000000                             1.000000
+short60      full    policy_nozero_pre  151 0.959568            162                      1.000000                             1.000000
+short60      rr16      oracle_full_pre  149 0.951852            162                      0.507550                             0.424069
+short60      rr16 policy_canonical_pre  142 0.934671            162                      0.507550                             0.424069
+short60      rr16    policy_nozero_pre  149 0.952881            162                      0.507550                             0.424069
+scope horizon                 mode        comparison   n  delta_AC1  delta_MRR  rr_lost  rr_gained  rr_root_rank_worse  rr_root_rank_better
+  all    full      oracle_full_pre      rr16_vs_full 162          3   0.010442        0          3                   0                    5
+  all    full      oracle_full_pre rr16_vs_burst16p1 162          0  -0.000429        1          1                   2                    2
+  all    full      oracle_full_pre rr16_vs_burst16p8 162         -1  -0.003601        2          1                   3                    1
+  all    full policy_canonical_pre      rr16_vs_full 162         -8  -0.017431       16          8                  18                   17
+  all    full policy_canonical_pre rr16_vs_burst16p1 162        -15  -0.045267       16          1                  18                    4
+  all    full policy_canonical_pre rr16_vs_burst16p8 162        -15  -0.049691       17          2                  19                    2
+  all    full    policy_nozero_pre      rr16_vs_full 162          2   0.006687        0          2                   1                    3
+  all    full    policy_nozero_pre rr16_vs_burst16p1 162          1   0.001646        2          3                   4                    4
+  all    full    policy_nozero_pre rr16_vs_burst16p8 162          0  -0.000514        2          2                   3                    2
+  all short60      oracle_full_pre      rr16_vs_full 162         -2  -0.007716        3          1                   4                    1
+  all short60      oracle_full_pre rr16_vs_burst16p1 162          6   0.022781        0          6                   1                    9
+  all short60      oracle_full_pre rr16_vs_burst16p8 162          2   0.005658        1          3                   2                    3
+  all short60 policy_canonical_pre      rr16_vs_full 162         -9  -0.024897       14          5                  15                    8
+  all short60 policy_canonical_pre rr16_vs_burst16p1 162         -6  -0.015638       12          6                  13                    8
+  all short60 policy_canonical_pre rr16_vs_burst16p8 162        -10  -0.031893       13          3                  14                    3
+  all short60    policy_nozero_pre      rr16_vs_full 162         -2  -0.006687        3          1                   4                    2
+  all short60    policy_nozero_pre rr16_vs_burst16p1 162          6   0.020723        1          7                   2                    8
+  all short60    policy_nozero_pre rr16_vs_burst16p8 162          3   0.009259        1          4                   3                    5

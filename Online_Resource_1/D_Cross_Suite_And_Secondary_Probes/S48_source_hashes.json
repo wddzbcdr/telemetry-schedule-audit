@@ -1,0 +1,22 @@
+[
+  {
+    "source": "ss-small.tar.bz2",
+    "bytes": 12619292,
+    "sha256": "70bbd3f95529b1cd7a6cef3324f2eb73e9621e4af48bee5f207887a77189de36"
+  },
+  {
+    "source": "ss-medium.tar.bz2",
+    "bytes": 8091042,
+    "sha256": "f722de849ac245e532c6b1e8eb06a307f3ea33bb896d1e83b212f54b83a34d20"
+  },
+  {
+    "source": "tt-small.tar.bz2",
+    "bytes": 16338766,
+    "sha256": "10fd0253ac2cfacb594fac3e53aa30dce95a098f23337d59993cb63e24c8e228"
+  },
+  {
+    "source": "tt-medium.tar.bz2",
+    "bytes": 25377939,
+    "sha256": "8fac3de745858cf24bc77d888b53272f9549eaa2e2a0e49e95895b3d3e304a80"
+  }
+]

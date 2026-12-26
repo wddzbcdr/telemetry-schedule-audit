@@ -1,0 +1,67 @@
+{
+  "window": "cpu_delay_full",
+  "policy_A": "balanced16",
+  "policy_B": "rr16",
+  "case_count": 72,
+  "variants": [
+    {
+      "variant": "cold",
+      "n": 72,
+      "A_correct": 68,
+      "B_correct": 54,
+      "A_minus_B_correct": 14,
+      "A_minus_B_MRR": 0.09791666666666667,
+      "A_only_correct": 14,
+      "B_only_correct": 0,
+      "both_correct": 54,
+      "neither_correct": 4,
+      "same_exact_rank": 56,
+      "A_absent": 0,
+      "B_absent": 0,
+      "A_failed": 0,
+      "B_failed": 0,
+      "mean_eligible_A": 141.93055555555554,
+      "mean_eligible_B": 141.93055555555554,
+      "plan_A": 999702,
+      "plan_B": 999702,
+      "actual_A": 995890,
+      "actual_B": 995860
+    },
+    {
+      "variant": "warm",
+      "n": 72,
+      "A_correct": 64,
+      "B_correct": 65,
+      "A_minus_B_correct": -1,
+      "A_minus_B_MRR": -0.011111111111111112,
+      "A_only_correct": 1,
+      "B_only_correct": 2,
+      "both_correct": 63,
+      "neither_correct": 6,
+      "same_exact_rank": 67,
+      "A_absent": 0,
+      "B_absent": 0,
+      "A_failed": 0,
+      "B_failed": 0,
+      "mean_eligible_A": 141.93055555555554,
+      "mean_eligible_B": 141.93055555555554,
+      "plan_A": 999702,
+      "plan_B": 999702,
+      "actual_A": 995890,
+      "actual_B": 995860
+    }
+  ],
+  "contrast_vs_reference": [
+    {
+      "reference": "cold",
+      "variant": "warm",
+      "reference_delta": 14,
+      "delta": -1,
+      "direction_changes": true,
+      "absolute_gap_attenuates": true,
+      "paired_case_outcomes_or_ranks_changed": 21
+    }
+  ],
+  "declared_decision": "representation_sensitive",
+  "scope_note": "Equal acquisition counts within each policy across variants verified. Equal opportunity COUNT is not equal key multiset or cost; caller must verify source/mask identity using acquisition evidence separately. Sensitivity is descriptive, no p-value or preferred deployable policy. Absent/failed/empty ranks contribute zero reciprocal rank. The audit rejects missing cases, duplicate/label mismatches and changed actual counts within a policy. No causal inference. No equivalence if input scope is different."
+}

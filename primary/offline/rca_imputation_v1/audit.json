@@ -1,0 +1,13 @@
+{
+  "cases": 90,
+  "conditions": 7560,
+  "failed": 0,
+  "empty": 0,
+  "raw_metric_condition_rows": 1290912,
+  "canonical_conditions": 2520,
+  "canonical_vector_mismatches": 0,
+  "canonical_scalar_mismatches": 0,
+  "complete_metric_comparisons": 116176,
+  "complete_score_or_inclusion_mismatch": 0,
+  "canonical_nonexact_case_keys": []
+}

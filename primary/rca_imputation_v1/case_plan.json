@@ -1,0 +1,722 @@
+[
+  {
+    "case": "re2ob_checkoutservice_disk_1",
+    "system": "ob",
+    "root_cause_service": "checkoutservice",
+    "fault": "disk",
+    "rep": 1,
+    "inject_index_unix_s": 1705373910
+  },
+  {
+    "case": "re2ob_checkoutservice_disk_2",
+    "system": "ob",
+    "root_cause_service": "checkoutservice",
+    "fault": "disk",
+    "rep": 2,
+    "inject_index_unix_s": 1705765528
+  },
+  {
+    "case": "re2ob_checkoutservice_disk_3",
+    "system": "ob",
+    "root_cause_service": "checkoutservice",
+    "fault": "disk",
+    "rep": 3,
+    "inject_index_unix_s": 1705767825
+  },
+  {
+    "case": "re2ob_currencyservice_disk_1",
+    "system": "ob",
+    "root_cause_service": "currencyservice",
+    "fault": "disk",
+    "rep": 1,
+    "inject_index_unix_s": 1705386669
+  },
+  {
+    "case": "re2ob_currencyservice_disk_2",
+    "system": "ob",
+    "root_cause_service": "currencyservice",
+    "fault": "disk",
+    "rep": 2,
+    "inject_index_unix_s": 1705692434
+  },
+  {
+    "case": "re2ob_currencyservice_disk_3",
+    "system": "ob",
+    "root_cause_service": "currencyservice",
+    "fault": "disk",
+    "rep": 3,
+    "inject_index_unix_s": 1705694833
+  },
+  {
+    "case": "re2ob_emailservice_disk_1",
+    "system": "ob",
+    "root_cause_service": "emailservice",
+    "fault": "disk",
+    "rep": 1,
+    "inject_index_unix_s": 1705370095
+  },
+  {
+    "case": "re2ob_emailservice_disk_2",
+    "system": "ob",
+    "root_cause_service": "emailservice",
+    "fault": "disk",
+    "rep": 2,
+    "inject_index_unix_s": 1705602964
+  },
+  {
+    "case": "re2ob_emailservice_disk_3",
+    "system": "ob",
+    "root_cause_service": "emailservice",
+    "fault": "disk",
+    "rep": 3,
+    "inject_index_unix_s": 1705719294
+  },
+  {
+    "case": "re2ob_productcatalogservice_disk_1",
+    "system": "ob",
+    "root_cause_service": "productcatalogservice",
+    "fault": "disk",
+    "rep": 1,
+    "inject_index_unix_s": 1705360699
+  },
+  {
+    "case": "re2ob_productcatalogservice_disk_2",
+    "system": "ob",
+    "root_cause_service": "productcatalogservice",
+    "fault": "disk",
+    "rep": 2,
+    "inject_index_unix_s": 1705496111
+  },
+  {
+    "case": "re2ob_productcatalogservice_disk_3",
+    "system": "ob",
+    "root_cause_service": "productcatalogservice",
+    "fault": "disk",
+    "rep": 3,
+    "inject_index_unix_s": 1708472972
+  },
+  {
+    "case": "re2ob_recommendationservice_disk_1",
+    "system": "ob",
+    "root_cause_service": "recommendationservice",
+    "fault": "disk",
+    "rep": 1,
+    "inject_index_unix_s": 1705366522
+  },
+  {
+    "case": "re2ob_recommendationservice_disk_2",
+    "system": "ob",
+    "root_cause_service": "recommendationservice",
+    "fault": "disk",
+    "rep": 2,
+    "inject_index_unix_s": 1705535461
+  },
+  {
+    "case": "re2ob_recommendationservice_disk_3",
+    "system": "ob",
+    "root_cause_service": "recommendationservice",
+    "fault": "disk",
+    "rep": 3,
+    "inject_index_unix_s": 1705537934
+  },
+  {
+    "case": "re2ob_checkoutservice_socket_1",
+    "system": "ob",
+    "root_cause_service": "checkoutservice",
+    "fault": "socket",
+    "rep": 1,
+    "inject_index_unix_s": 1705656313
+  },
+  {
+    "case": "re2ob_checkoutservice_socket_2",
+    "system": "ob",
+    "root_cause_service": "checkoutservice",
+    "fault": "socket",
+    "rep": 2,
+    "inject_index_unix_s": 1705660355
+  },
+  {
+    "case": "re2ob_checkoutservice_socket_3",
+    "system": "ob",
+    "root_cause_service": "checkoutservice",
+    "fault": "socket",
+    "rep": 3,
+    "inject_index_unix_s": 1705664091
+  },
+  {
+    "case": "re2ob_currencyservice_socket_1",
+    "system": "ob",
+    "root_cause_service": "currencyservice",
+    "fault": "socket",
+    "rep": 1,
+    "inject_index_unix_s": 1705479661
+  },
+  {
+    "case": "re2ob_currencyservice_socket_2",
+    "system": "ob",
+    "root_cause_service": "currencyservice",
+    "fault": "socket",
+    "rep": 2,
+    "inject_index_unix_s": 1705697241
+  },
+  {
+    "case": "re2ob_currencyservice_socket_3",
+    "system": "ob",
+    "root_cause_service": "currencyservice",
+    "fault": "socket",
+    "rep": 3,
+    "inject_index_unix_s": 1705699619
+  },
+  {
+    "case": "re2ob_emailservice_socket_1",
+    "system": "ob",
+    "root_cause_service": "emailservice",
+    "fault": "socket",
+    "rep": 1,
+    "inject_index_unix_s": 1705726260
+  },
+  {
+    "case": "re2ob_emailservice_socket_2",
+    "system": "ob",
+    "root_cause_service": "emailservice",
+    "fault": "socket",
+    "rep": 2,
+    "inject_index_unix_s": 1705728625
+  },
+  {
+    "case": "re2ob_emailservice_socket_3",
+    "system": "ob",
+    "root_cause_service": "emailservice",
+    "fault": "socket",
+    "rep": 3,
+    "inject_index_unix_s": 1705730978
+  },
+  {
+    "case": "re2ob_productcatalogservice_socket_1",
+    "system": "ob",
+    "root_cause_service": "productcatalogservice",
+    "fault": "socket",
+    "rep": 1,
+    "inject_index_unix_s": 1705392233
+  },
+  {
+    "case": "re2ob_productcatalogservice_socket_2",
+    "system": "ob",
+    "root_cause_service": "productcatalogservice",
+    "fault": "socket",
+    "rep": 2,
+    "inject_index_unix_s": 1705509677
+  },
+  {
+    "case": "re2ob_productcatalogservice_socket_3",
+    "system": "ob",
+    "root_cause_service": "productcatalogservice",
+    "fault": "socket",
+    "rep": 3,
+    "inject_index_unix_s": 1705512067
+  },
+  {
+    "case": "re2ob_recommendationservice_socket_1",
+    "system": "ob",
+    "root_cause_service": "recommendationservice",
+    "fault": "socket",
+    "rep": 1,
+    "inject_index_unix_s": 1705398242
+  },
+  {
+    "case": "re2ob_recommendationservice_socket_2",
+    "system": "ob",
+    "root_cause_service": "recommendationservice",
+    "fault": "socket",
+    "rep": 2,
+    "inject_index_unix_s": 1705540396
+  },
+  {
+    "case": "re2ob_recommendationservice_socket_3",
+    "system": "ob",
+    "root_cause_service": "recommendationservice",
+    "fault": "socket",
+    "rep": 3,
+    "inject_index_unix_s": 1705542843
+  },
+  {
+    "case": "re2ss_carts_disk_1",
+    "system": "ss",
+    "root_cause_service": "carts",
+    "fault": "disk",
+    "rep": 1,
+    "inject_index_unix_s": 1705817948
+  },
+  {
+    "case": "re2ss_carts_disk_2",
+    "system": "ss",
+    "root_cause_service": "carts",
+    "fault": "disk",
+    "rep": 2,
+    "inject_index_unix_s": 1705683324
+  },
+  {
+    "case": "re2ss_carts_disk_3",
+    "system": "ss",
+    "root_cause_service": "carts",
+    "fault": "disk",
+    "rep": 3,
+    "inject_index_unix_s": 1705720322
+  },
+  {
+    "case": "re2ss_catalogue_disk_1",
+    "system": "ss",
+    "root_cause_service": "catalogue",
+    "fault": "disk",
+    "rep": 1,
+    "inject_index_unix_s": 1705636944
+  },
+  {
+    "case": "re2ss_catalogue_disk_2",
+    "system": "ss",
+    "root_cause_service": "catalogue",
+    "fault": "disk",
+    "rep": 2,
+    "inject_index_unix_s": 1705704008
+  },
+  {
+    "case": "re2ss_catalogue_disk_3",
+    "system": "ss",
+    "root_cause_service": "catalogue",
+    "fault": "disk",
+    "rep": 3,
+    "inject_index_unix_s": 1705705477
+  },
+  {
+    "case": "re2ss_orders_disk_1",
+    "system": "ss",
+    "root_cause_service": "orders",
+    "fault": "disk",
+    "rep": 1,
+    "inject_index_unix_s": 1705822351
+  },
+  {
+    "case": "re2ss_orders_disk_2",
+    "system": "ss",
+    "root_cause_service": "orders",
+    "fault": "disk",
+    "rep": 2,
+    "inject_index_unix_s": 1705823480
+  },
+  {
+    "case": "re2ss_orders_disk_3",
+    "system": "ss",
+    "root_cause_service": "orders",
+    "fault": "disk",
+    "rep": 3,
+    "inject_index_unix_s": 1705848483
+  },
+  {
+    "case": "re2ss_payment_disk_1",
+    "system": "ss",
+    "root_cause_service": "payment",
+    "fault": "disk",
+    "rep": 1,
+    "inject_index_unix_s": 1705647420
+  },
+  {
+    "case": "re2ss_payment_disk_2",
+    "system": "ss",
+    "root_cause_service": "payment",
+    "fault": "disk",
+    "rep": 2,
+    "inject_index_unix_s": 1705760513
+  },
+  {
+    "case": "re2ss_payment_disk_3",
+    "system": "ss",
+    "root_cause_service": "payment",
+    "fault": "disk",
+    "rep": 3,
+    "inject_index_unix_s": 1705762102
+  },
+  {
+    "case": "re2ss_user_disk_1",
+    "system": "ss",
+    "root_cause_service": "user",
+    "fault": "disk",
+    "rep": 1,
+    "inject_index_unix_s": 1705653041
+  },
+  {
+    "case": "re2ss_user_disk_2",
+    "system": "ss",
+    "root_cause_service": "user",
+    "fault": "disk",
+    "rep": 2,
+    "inject_index_unix_s": 1705785441
+  },
+  {
+    "case": "re2ss_user_disk_3",
+    "system": "ss",
+    "root_cause_service": "user",
+    "fault": "disk",
+    "rep": 3,
+    "inject_index_unix_s": 1705787036
+  },
+  {
+    "case": "re2ss_carts_socket_1",
+    "system": "ss",
+    "root_cause_service": "carts",
+    "fault": "socket",
+    "rep": 1,
+    "inject_index_unix_s": 1705632937
+  },
+  {
+    "case": "re2ss_carts_socket_2",
+    "system": "ss",
+    "root_cause_service": "carts",
+    "fault": "socket",
+    "rep": 2,
+    "inject_index_unix_s": 1705721929
+  },
+  {
+    "case": "re2ss_carts_socket_3",
+    "system": "ss",
+    "root_cause_service": "carts",
+    "fault": "socket",
+    "rep": 3,
+    "inject_index_unix_s": 1705723534
+  },
+  {
+    "case": "re2ss_catalogue_socket_1",
+    "system": "ss",
+    "root_cause_service": "catalogue",
+    "fault": "socket",
+    "rep": 1,
+    "inject_index_unix_s": 1705638535
+  },
+  {
+    "case": "re2ss_catalogue_socket_2",
+    "system": "ss",
+    "root_cause_service": "catalogue",
+    "fault": "socket",
+    "rep": 2,
+    "inject_index_unix_s": 1705706946
+  },
+  {
+    "case": "re2ss_catalogue_socket_3",
+    "system": "ss",
+    "root_cause_service": "catalogue",
+    "fault": "socket",
+    "rep": 3,
+    "inject_index_unix_s": 1705708414
+  },
+  {
+    "case": "re2ss_orders_socket_1",
+    "system": "ss",
+    "root_cause_service": "orders",
+    "fault": "socket",
+    "rep": 1,
+    "inject_index_unix_s": 1705643392
+  },
+  {
+    "case": "re2ss_orders_socket_2",
+    "system": "ss",
+    "root_cause_service": "orders",
+    "fault": "socket",
+    "rep": 2,
+    "inject_index_unix_s": 1705740236
+  },
+  {
+    "case": "re2ss_orders_socket_3",
+    "system": "ss",
+    "root_cause_service": "orders",
+    "fault": "socket",
+    "rep": 3,
+    "inject_index_unix_s": 1705741830
+  },
+  {
+    "case": "re2ss_payment_socket_1",
+    "system": "ss",
+    "root_cause_service": "payment",
+    "fault": "socket",
+    "rep": 1,
+    "inject_index_unix_s": 1705649020
+  },
+  {
+    "case": "re2ss_payment_socket_2",
+    "system": "ss",
+    "root_cause_service": "payment",
+    "fault": "socket",
+    "rep": 2,
+    "inject_index_unix_s": 1705763692
+  },
+  {
+    "case": "re2ss_payment_socket_3",
+    "system": "ss",
+    "root_cause_service": "payment",
+    "fault": "socket",
+    "rep": 3,
+    "inject_index_unix_s": 1705765284
+  },
+  {
+    "case": "re2ss_user_socket_1",
+    "system": "ss",
+    "root_cause_service": "user",
+    "fault": "socket",
+    "rep": 1,
+    "inject_index_unix_s": 1705654636
+  },
+  {
+    "case": "re2ss_user_socket_2",
+    "system": "ss",
+    "root_cause_service": "user",
+    "fault": "socket",
+    "rep": 2,
+    "inject_index_unix_s": 1705788652
+  },
+  {
+    "case": "re2ss_user_socket_3",
+    "system": "ss",
+    "root_cause_service": "user",
+    "fault": "socket",
+    "rep": 3,
+    "inject_index_unix_s": 1705790633
+  },
+  {
+    "case": "re2tt_ts-auth-service_disk_1",
+    "system": "tt",
+    "root_cause_service": "ts-auth-service",
+    "fault": "disk",
+    "rep": 1,
+    "inject_index_unix_s": 1705980016
+  },
+  {
+    "case": "re2tt_ts-auth-service_disk_2",
+    "system": "tt",
+    "root_cause_service": "ts-auth-service",
+    "fault": "disk",
+    "rep": 2,
+    "inject_index_unix_s": 1706031906
+  },
+  {
+    "case": "re2tt_ts-auth-service_disk_3",
+    "system": "tt",
+    "root_cause_service": "ts-auth-service",
+    "fault": "disk",
+    "rep": 3,
+    "inject_index_unix_s": 1706033453
+  },
+  {
+    "case": "re2tt_ts-order-service_disk_1",
+    "system": "tt",
+    "root_cause_service": "ts-order-service",
+    "fault": "disk",
+    "rep": 1,
+    "inject_index_unix_s": 1705985281
+  },
+  {
+    "case": "re2tt_ts-order-service_disk_2",
+    "system": "tt",
+    "root_cause_service": "ts-order-service",
+    "fault": "disk",
+    "rep": 2,
+    "inject_index_unix_s": 1706059803
+  },
+  {
+    "case": "re2tt_ts-order-service_disk_3",
+    "system": "tt",
+    "root_cause_service": "ts-order-service",
+    "fault": "disk",
+    "rep": 3,
+    "inject_index_unix_s": 1706061352
+  },
+  {
+    "case": "re2tt_ts-route-service_disk_1",
+    "system": "tt",
+    "root_cause_service": "ts-route-service",
+    "fault": "disk",
+    "rep": 1,
+    "inject_index_unix_s": 1705990546
+  },
+  {
+    "case": "re2tt_ts-route-service_disk_2",
+    "system": "tt",
+    "root_cause_service": "ts-route-service",
+    "fault": "disk",
+    "rep": 2,
+    "inject_index_unix_s": 1706085230
+  },
+  {
+    "case": "re2tt_ts-route-service_disk_3",
+    "system": "tt",
+    "root_cause_service": "ts-route-service",
+    "fault": "disk",
+    "rep": 3,
+    "inject_index_unix_s": 1706183080
+  },
+  {
+    "case": "re2tt_ts-train-service_disk_1",
+    "system": "tt",
+    "root_cause_service": "ts-train-service",
+    "fault": "disk",
+    "rep": 1,
+    "inject_index_unix_s": 1706009807
+  },
+  {
+    "case": "re2tt_ts-train-service_disk_2",
+    "system": "tt",
+    "root_cause_service": "ts-train-service",
+    "fault": "disk",
+    "rep": 2,
+    "inject_index_unix_s": 1706114212
+  },
+  {
+    "case": "re2tt_ts-train-service_disk_3",
+    "system": "tt",
+    "root_cause_service": "ts-train-service",
+    "fault": "disk",
+    "rep": 3,
+    "inject_index_unix_s": 1706115759
+  },
+  {
+    "case": "re2tt_ts-travel-service_disk_1",
+    "system": "tt",
+    "root_cause_service": "ts-travel-service",
+    "fault": "disk",
+    "rep": 1,
+    "inject_index_unix_s": 1706012083
+  },
+  {
+    "case": "re2tt_ts-travel-service_disk_2",
+    "system": "tt",
+    "root_cause_service": "ts-travel-service",
+    "fault": "disk",
+    "rep": 2,
+    "inject_index_unix_s": 1706143230
+  },
+  {
+    "case": "re2tt_ts-travel-service_disk_3",
+    "system": "tt",
+    "root_cause_service": "ts-travel-service",
+    "fault": "disk",
+    "rep": 3,
+    "inject_index_unix_s": 1706144777
+  },
+  {
+    "case": "re2tt_ts-auth-service_socket_1",
+    "system": "tt",
+    "root_cause_service": "ts-auth-service",
+    "fault": "socket",
+    "rep": 1,
+    "inject_index_unix_s": 1705981508
+  },
+  {
+    "case": "re2tt_ts-auth-service_socket_2",
+    "system": "tt",
+    "root_cause_service": "ts-auth-service",
+    "fault": "socket",
+    "rep": 2,
+    "inject_index_unix_s": 1708748796
+  },
+  {
+    "case": "re2tt_ts-auth-service_socket_3",
+    "system": "tt",
+    "root_cause_service": "ts-auth-service",
+    "fault": "socket",
+    "rep": 3,
+    "inject_index_unix_s": 1706036545
+  },
+  {
+    "case": "re2tt_ts-order-service_socket_1",
+    "system": "tt",
+    "root_cause_service": "ts-order-service",
+    "fault": "socket",
+    "rep": 1,
+    "inject_index_unix_s": 1705986772
+  },
+  {
+    "case": "re2tt_ts-order-service_socket_2",
+    "system": "tt",
+    "root_cause_service": "ts-order-service",
+    "fault": "socket",
+    "rep": 2,
+    "inject_index_unix_s": 1706062900
+  },
+  {
+    "case": "re2tt_ts-order-service_socket_3",
+    "system": "tt",
+    "root_cause_service": "ts-order-service",
+    "fault": "socket",
+    "rep": 3,
+    "inject_index_unix_s": 1708751883
+  },
+  {
+    "case": "re2tt_ts-route-service_socket_1",
+    "system": "tt",
+    "root_cause_service": "ts-route-service",
+    "fault": "socket",
+    "rep": 1,
+    "inject_index_unix_s": 1705992046
+  },
+  {
+    "case": "re2tt_ts-route-service_socket_2",
+    "system": "tt",
+    "root_cause_service": "ts-route-service",
+    "fault": "socket",
+    "rep": 2,
+    "inject_index_unix_s": 1706088233
+  },
+  {
+    "case": "re2tt_ts-route-service_socket_3",
+    "system": "tt",
+    "root_cause_service": "ts-route-service",
+    "fault": "socket",
+    "rep": 3,
+    "inject_index_unix_s": 1706089779
+  },
+  {
+    "case": "re2tt_ts-train-service_socket_1",
+    "system": "tt",
+    "root_cause_service": "ts-train-service",
+    "fault": "socket",
+    "rep": 1,
+    "inject_index_unix_s": 1705997317
+  },
+  {
+    "case": "re2tt_ts-train-service_socket_2",
+    "system": "tt",
+    "root_cause_service": "ts-train-service",
+    "fault": "socket",
+    "rep": 2,
+    "inject_index_unix_s": 1706117304
+  },
+  {
+    "case": "re2tt_ts-train-service_socket_3",
+    "system": "tt",
+    "root_cause_service": "ts-train-service",
+    "fault": "socket",
+    "rep": 3,
+    "inject_index_unix_s": 1706121899
+  },
+  {
+    "case": "re2tt_ts-travel-service_socket_1",
+    "system": "tt",
+    "root_cause_service": "ts-travel-service",
+    "fault": "socket",
+    "rep": 1,
+    "inject_index_unix_s": 1706146324
+  },
+  {
+    "case": "re2tt_ts-travel-service_socket_2",
+    "system": "tt",
+    "root_cause_service": "ts-travel-service",
+    "fault": "socket",
+    "rep": 2,
+    "inject_index_unix_s": 1706148724
+  },
+  {
+    "case": "re2tt_ts-travel-service_socket_3",
+    "system": "tt",
+    "root_cause_service": "ts-travel-service",
+    "fault": "socket",
+    "rep": 3,
+    "inject_index_unix_s": 1706150271
+  }
+]

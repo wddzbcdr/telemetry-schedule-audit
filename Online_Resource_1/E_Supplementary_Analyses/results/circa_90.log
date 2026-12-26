@@ -1,0 +1,281 @@
+re2ob_checkoutservice_disk_1 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 3.09
+re2ob_checkoutservice_disk_2 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 2.93
+re2ob_checkoutservice_disk_1 full canonical valid None  18.16
+re2ob_checkoutservice_disk_2 full canonical valid None  17.41
+re2ob_checkoutservice_disk_2 rr16 canonical valid None  23.70
+re2ob_checkoutservice_disk_1 rr16 canonical valid None  25.13
+re2ob_checkoutservice_disk_3 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 3.04
+re2ob_currencyservice_disk_1 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 2.59
+re2ob_currencyservice_disk_1 full canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 4.20
+re2ob_checkoutservice_disk_3 full canonical valid None  16.88
+re2ob_currencyservice_disk_2 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 3.49
+re2ob_checkoutservice_disk_3 rr16 canonical valid None  26.02
+re2ob_currencyservice_disk_1 rr16 canonical valid None  28.87
+re2ob_currencyservice_disk_3 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 3.74
+re2ob_currencyservice_disk_3 full canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 3.59
+re2ob_currencyservice_disk_2 rr16 canonical valid None  28.85
+re2ob_emailservice_disk_1 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 3.70
+re2ob_currencyservice_disk_2 full canonical valid None  23.17
+re2ob_currencyservice_disk_3 rr16 canonical valid None  31.53
+re2ob_emailservice_disk_2 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 3.68
+re2ob_emailservice_disk_1 full canonical valid None  19.97
+re2ob_emailservice_disk_1 rr16 canonical valid None  27.77
+re2ob_emailservice_disk_3 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 3.78
+re2ob_emailservice_disk_2 rr16 canonical valid None  28.51
+re2ob_emailservice_disk_2 full canonical valid None  22.69
+re2ob_productcatalogservice_disk_1 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 3.23
+re2ob_productcatalogservice_disk_1 full canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 3.69
+re2ob_emailservice_disk_3 rr16 canonical valid None  28.10
+re2ob_emailservice_disk_3 full canonical valid None  21.88
+re2ob_productcatalogservice_disk_2 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 3.37
+re2ob_productcatalogservice_disk_2 full canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 3.08
+re2ob_productcatalogservice_disk_1 rr16 canonical valid None  22.98
+re2ob_productcatalogservice_disk_3 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 2.99
+re2ob_productcatalogservice_disk_3 full canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 4.09
+re2ob_recommendationservice_disk_1 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 3.53
+re2ob_recommendationservice_disk_1 full canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 2.63
+re2ob_productcatalogservice_disk_2 rr16 canonical valid None  24.96
+re2ob_recommendationservice_disk_2 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 3.54
+re2ob_productcatalogservice_disk_3 rr16 canonical valid None  29.11
+re2ob_recommendationservice_disk_1 rr16 canonical valid None  25.75
+re2ob_recommendationservice_disk_3 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 5.04
+re2ob_recommendationservice_disk_2 rr16 canonical valid None  24.55
+re2ob_recommendationservice_disk_2 full canonical valid None  17.82
+re2ob_checkoutservice_socket_1 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 3.53
+re2ob_checkoutservice_socket_1 full canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 4.29
+re2ob_recommendationservice_disk_3 full canonical valid None  22.69
+re2ob_checkoutservice_socket_2 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 3.74
+re2ob_recommendationservice_disk_3 rr16 canonical valid None  32.31
+re2ob_checkoutservice_socket_2 full canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 3.63
+re2ob_checkoutservice_socket_3 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 3.34
+re2ob_checkoutservice_socket_3 full canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 3.49
+re2ob_checkoutservice_socket_2 rr16 canonical valid None  27.58
+re2ob_currencyservice_socket_1 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 3.34
+re2ob_checkoutservice_socket_1 rr16 canonical valid None  42.11
+re2ob_currencyservice_socket_1 full canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 3.54
+re2ob_currencyservice_socket_2 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 3.43
+re2ob_checkoutservice_socket_3 rr16 canonical valid None  27.75
+re2ob_currencyservice_socket_1 rr16 canonical valid None  29.55
+re2ob_currencyservice_socket_2 full canonical valid None  19.47
+re2ob_currencyservice_socket_3 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 3.45
+re2ob_currencyservice_socket_3 full canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 2.79
+re2ob_currencyservice_socket_2 rr16 canonical valid None  28.32
+re2ob_emailservice_socket_1 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 2.79
+re2ob_currencyservice_socket_3 rr16 canonical valid None  24.92
+re2ob_emailservice_socket_2 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 2.73
+re2ob_emailservice_socket_1 full canonical valid None  17.56
+re2ob_emailservice_socket_1 rr16 canonical valid None  26.03
+re2ob_emailservice_socket_2 rr16 canonical valid None  24.63
+re2ob_emailservice_socket_3 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 3.54
+re2ob_emailservice_socket_2 full canonical valid None  18.14
+re2ob_productcatalogservice_socket_1 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 3.13
+re2ob_productcatalogservice_socket_1 full canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 3.89
+re2ob_emailservice_socket_3 rr16 canonical valid None  25.91
+re2ob_emailservice_socket_3 full canonical valid None  18.87
+re2ob_productcatalogservice_socket_2 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 3.49
+re2ob_productcatalogservice_socket_2 full canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 4.55
+re2ob_productcatalogservice_socket_1 rr16 canonical valid None  24.48
+re2ob_productcatalogservice_socket_3 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 3.53
+re2ob_productcatalogservice_socket_3 full canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 3.14
+re2ob_recommendationservice_socket_1 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 2.83
+re2ob_productcatalogservice_socket_2 rr16 canonical valid None  28.64
+re2ob_productcatalogservice_socket_3 rr16 canonical valid None  22.83
+re2ob_recommendationservice_socket_2 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 3.99
+re2ob_recommendationservice_socket_2 full canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 3.34
+re2ob_recommendationservice_socket_1 full canonical valid None  22.53
+re2ob_recommendationservice_socket_1 rr16 canonical valid None  27.40
+re2ob_recommendationservice_socket_3 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 4.04
+re2ss_carts_disk_1 rr16 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 3.74
+re2ob_recommendationservice_socket_2 rr16 canonical valid None  27.17
+re2ss_carts_disk_1 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 3.25
+re2ss_carts_disk_2 rr16 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 3.08
+re2ss_carts_disk_2 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 3.50
+re2ob_recommendationservice_socket_3 rr16 canonical valid None  26.85
+re2ob_recommendationservice_socket_3 full canonical valid None  24.93
+re2ss_carts_disk_3 rr16 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 3.64
+re2ss_carts_disk_3 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 3.64
+re2ss_catalogue_disk_1 rr16 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 2.99
+re2ss_carts_disk_1 full canonical valid None  23.74
+re2ss_catalogue_disk_1 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 3.33
+re2ss_carts_disk_2 full canonical valid None  22.19
+re2ss_catalogue_disk_1 full canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 6.24
+re2ss_catalogue_disk_2 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 3.84
+re2ss_catalogue_disk_3 rr16 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 2.88
+re2ss_catalogue_disk_3 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 3.43
+re2ss_carts_disk_3 full canonical valid None  23.08
+re2ss_catalogue_disk_2 full canonical valid None  30.63
+re2ss_catalogue_disk_2 rr16 canonical valid None  39.32
+re2ss_catalogue_disk_3 full canonical valid None  29.53
+re2ss_orders_disk_2 rr16 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 4.09
+re2ss_orders_disk_2 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 4.14
+re2ss_orders_disk_1 rr16 canonical valid None  45.80
+re2ss_orders_disk_3 rr16 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 4.04
+re2ss_orders_disk_3 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 3.32
+re2ss_orders_disk_3 full canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 3.43
+re2ss_payment_disk_1 rr16 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 2.93
+re2ss_orders_disk_1 burst16p1 canonical valid None  40.72
+re2ss_orders_disk_2 full canonical valid None  24.64
+re2ss_payment_disk_1 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 3.43
+re2ss_payment_disk_2 rr16 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 3.44
+re2ss_payment_disk_2 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 2.78
+re2ss_payment_disk_1 full canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 4.19
+re2ss_payment_disk_2 full canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 3.33
+re2ss_payment_disk_3 rr16 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 3.24
+re2ss_payment_disk_3 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 3.55
+re2ss_orders_disk_1 full canonical valid None  46.76
+re2ss_user_disk_1 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 3.18
+re2ss_user_disk_1 rr16 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 4.39
+re2ss_user_disk_2 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 2.98
+re2ss_user_disk_2 full canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 4.74
+re2ss_payment_disk_3 full canonical valid None  26.19
+re2ss_user_disk_3 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 3.98
+re2ss_user_disk_3 full canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 4.29
+re2ss_user_disk_2 rr16 canonical valid None  33.18
+re2ss_carts_socket_1 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 3.34
+re2ss_user_disk_3 rr16 canonical valid None  30.32
+re2ss_user_disk_1 full canonical valid None  42.97
+re2ss_carts_socket_2 rr16 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 3.34
+re2ss_carts_socket_2 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 2.18
+re2ss_carts_socket_3 rr16 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 2.58
+re2ss_carts_socket_3 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 2.42
+re2ss_carts_socket_3 full canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 2.03
+re2ss_catalogue_socket_1 rr16 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 1.92
+re2ss_catalogue_socket_1 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 2.07
+re2ss_carts_socket_2 full canonical valid None  13.62
+re2ss_carts_socket_1 full canonical valid None  20.42
+re2ss_catalogue_socket_1 full canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 2.02
+re2ss_catalogue_socket_2 rr16 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 2.47
+re2ss_catalogue_socket_2 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 2.02
+re2ss_catalogue_socket_3 rr16 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 2.67
+re2ss_catalogue_socket_3 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 2.37
+re2ss_carts_socket_1 rr16 canonical valid None  31.80
+re2ss_orders_socket_1 rr16 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 2.47
+re2ss_orders_socket_1 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 2.48
+re2ss_orders_socket_2 rr16 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 2.43
+re2ss_orders_socket_2 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 2.58
+re2ss_catalogue_socket_2 full canonical valid None  12.77
+re2ss_orders_socket_3 rr16 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 3.68
+re2ss_orders_socket_3 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 2.57
+re2ss_catalogue_socket_3 full canonical valid None  16.83
+re2ss_payment_socket_1 rr16 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 2.67
+re2ss_orders_socket_2 full canonical valid None  12.30
+re2ss_payment_socket_1 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 2.32
+re2ss_payment_socket_2 rr16 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 2.32
+re2ss_orders_socket_1 full canonical valid None  21.75
+re2ss_payment_socket_2 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 2.08
+re2ss_payment_socket_2 full canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 2.58
+re2ss_payment_socket_3 rr16 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 2.47
+re2ss_orders_socket_3 full canonical valid None  14.32
+re2ss_payment_socket_3 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 2.32
+re2ss_user_socket_1 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 2.27
+re2ss_user_socket_1 rr16 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 2.52
+re2ss_user_socket_1 full canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 2.32
+re2ss_payment_socket_1 full canonical valid None  15.52
+re2ss_user_socket_2 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 2.63
+re2ss_user_socket_3 rr16 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 2.73
+re2ss_payment_socket_3 full canonical valid None  12.46
+re2ss_user_socket_3 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 2.62
+re2ss_user_socket_2 full canonical valid None  17.09
+re2ss_user_socket_3 full canonical valid None  13.87
+re2ss_user_socket_2 rr16 canonical valid None  24.21
+re2tt_ts-auth-service_disk_1 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 13.68
+re2tt_ts-auth-service_disk_2 rr16 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 12.67
+re2tt_ts-auth-service_disk_1 rr16 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 34.56
+re2tt_ts-auth-service_disk_3 rr16 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 13.93
+re2tt_ts-auth-service_disk_2 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 37.26
+re2tt_ts-auth-service_disk_3 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 35.19
+re2tt_ts-order-service_disk_1 rr16 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 20.75
+re2tt_ts-order-service_disk_1 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 11.72
+re2tt_ts-auth-service_disk_1 full canonical timeout None  300.02
+re2tt_ts-auth-service_disk_2 full canonical timeout None  300.02
+re2tt_ts-order-service_disk_2 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 14.93
+re2tt_ts-order-service_disk_2 rr16 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 29.19
+re2tt_ts-auth-service_disk_3 full canonical timeout None  300.04
+re2tt_ts-order-service_disk_3 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 14.97
+re2tt_ts-order-service_disk_3 rr16 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 40.70
+re2tt_ts-order-service_disk_2 full canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 55.83
+re2tt_ts-route-service_disk_1 rr16 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 16.24
+re2tt_ts-route-service_disk_1 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 10.50
+re2tt_ts-order-service_disk_3 full canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 36.44
+re2tt_ts-order-service_disk_1 full canonical timeout None  300.02
+re2tt_ts-route-service_disk_2 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 10.00
+re2tt_ts-route-service_disk_2 rr16 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 30.93
+re2tt_ts-route-service_disk_3 rr16 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 21.25
+re2tt_ts-route-service_disk_3 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 10.50
+re2tt_ts-train-service_disk_1 rr16 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 13.47
+re2tt_ts-train-service_disk_1 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 14.72
+re2tt_ts-route-service_disk_1 full canonical timeout None  300.03
+re2tt_ts-route-service_disk_2 full canonical timeout None  300.03
+re2tt_ts-train-service_disk_2 rr16 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 38.42
+re2tt_ts-route-service_disk_3 full canonical timeout None  300.02
+re2tt_ts-train-service_disk_2 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 38.75
+re2tt_ts-train-service_disk_1 full canonical timeout None  300.02
+re2tt_ts-train-service_disk_3 rr16 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 36.40
+re2tt_ts-train-service_disk_2 full canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 44.24
+re2tt_ts-train-service_disk_3 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 39.92
+re2tt_ts-travel-service_disk_1 rr16 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 13.41
+re2tt_ts-travel-service_disk_1 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 16.06
+re2tt_ts-travel-service_disk_2 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 34.86
+re2tt_ts-travel-service_disk_2 rr16 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 47.30
+re2tt_ts-travel-service_disk_3 rr16 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 31.19
+re2tt_ts-travel-service_disk_2 full canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 48.16
+re2tt_ts-travel-service_disk_3 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 32.60
+re2tt_ts-travel-service_disk_3 full canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 36.27
+re2tt_ts-auth-service_socket_1 rr16 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 20.79
+re2tt_ts-auth-service_socket_1 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 13.96
+re2tt_ts-auth-service_socket_2 rr16 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 13.32
+re2tt_ts-auth-service_socket_2 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 13.77
+re2tt_ts-auth-service_socket_2 full canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 53.67
+re2tt_ts-auth-service_socket_3 rr16 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 10.46
+re2tt_ts-auth-service_socket_3 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 38.85
+re2tt_ts-train-service_disk_3 full canonical timeout None  300.02
+re2tt_ts-travel-service_disk_1 full canonical timeout None  300.02
+re2tt_ts-order-service_socket_1 rr16 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 20.60
+re2tt_ts-order-service_socket_1 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 9.86
+re2tt_ts-order-service_socket_2 rr16 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 17.39
+re2tt_ts-order-service_socket_2 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 12.36
+re2tt_ts-order-service_socket_1 full canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 70.93
+re2tt_ts-order-service_socket_3 rr16 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 40.69
+re2tt_ts-auth-service_socket_1 full canonical timeout None  300.03
+re2tt_ts-order-service_socket_3 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 38.30
+re2tt_ts-route-service_socket_1 rr16 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 17.38
+re2tt_ts-route-service_socket_1 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 10.00
+re2tt_ts-auth-service_socket_3 full canonical timeout None  300.03
+re2tt_ts-route-service_socket_1 full canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 97.78
+re2tt_ts-route-service_socket_2 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 11.60
+re2tt_ts-route-service_socket_2 rr16 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 32.12
+re2tt_ts-order-service_socket_2 full canonical timeout None  300.02
+re2tt_ts-route-service_socket_3 rr16 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 42.32
+re2tt_ts-route-service_socket_3 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 13.86
+re2tt_ts-train-service_socket_1 rr16 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 18.98
+re2tt_ts-train-service_socket_1 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 13.89
+re2tt_ts-order-service_socket_3 full canonical timeout None  300.02
+re2tt_ts-train-service_socket_2 rr16 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 18.24
+re2tt_ts-train-service_socket_2 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 29.20
+re2tt_ts-train-service_socket_2 full canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 74.20
+re2tt_ts-train-service_socket_3 rr16 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 12.92
+re2tt_ts-train-service_socket_3 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 13.73
+re2tt_ts-route-service_socket_2 full canonical timeout None  300.03
+re2tt_ts-travel-service_socket_1 rr16 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 10.51
+re2tt_ts-travel-service_socket_1 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 12.86
+re2tt_ts-route-service_socket_3 full canonical timeout None  300.02
+re2tt_ts-travel-service_socket_2 rr16 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 39.98
+re2tt_ts-train-service_socket_1 full canonical timeout None  300.03
+re2tt_ts-travel-service_socket_2 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 10.26
+re2tt_ts-travel-service_socket_3 rr16 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 14.63
+re2tt_ts-travel-service_socket_3 burst16p1 canonical error ValueError Data correlation matrix is singular. Cannot run fisherz test. Please check your data. 40.45
+re2tt_ts-train-service_socket_3 full canonical timeout None  300.03
+re2tt_ts-travel-service_socket_1 full canonical timeout None  300.04
+re2tt_ts-travel-service_socket_2 full canonical timeout None  300.03
+re2tt_ts-travel-service_socket_3 full canonical timeout None  300.03
+status            error  timeout  valid
+policy    system                       
+burst16p1 ob         30        0      0
+          ss         29        0      1
+          tt         30        0      0
+full      ob         15        0     15
+          ss         10        0     20
+          tt          9       21      0
+rr16      ob          0        0     30
+          ss         24        0      6
+          tt         30        0      0

@@ -1,0 +1,11 @@
+{
+  "cases": 120,
+  "conditions": 10080,
+  "metric_condition_rows": 302400,
+  "failed": 0,
+  "empty": 1868,
+  "absent_root": 3832,
+  "canonical_conditions": 3360,
+  "canonical_exact": 3360,
+  "canonical_mismatch": 0
+}

@@ -1,0 +1,61 @@
+{
+  "cases": 90,
+  "conditions": 7560,
+  "failed": 0,
+  "empty": 0,
+  "raw_metric_condition_rows": 1290912,
+  "canonical_conditions": 2520,
+  "canonical_vector_mismatches": 0,
+  "canonical_scalar_mismatches": 0,
+  "complete_metric_comparisons": 116176,
+  "complete_score_or_inclusion_mismatch": 0,
+  "canonical_nonexact_case_keys": []
+}
+all full burst16p1 canonical 83 0.9525 143.8 0
+all full burst16p1 carry_nozero 79 0.9244 142.1 0
+all full burst16p1 observed_only 78 0.9183 142.1 0
+all full burst16p8 canonical 82 0.9497 143.8 0
+all full burst16p8 carry_nozero 79 0.9226 142.1 0
+all full burst16p8 observed_only 79 0.9207 142.1 0
+all full full canonical 76 0.9059 142.2 0
+all full full carry_nozero 76 0.9059 142.2 0
+all full full observed_only 76 0.9059 142.2 0
+all full rr16 canonical 75 0.909 143.7 0
+all full rr16 carry_nozero 78 0.9161 142.2 0
+all full rr16 observed_only 77 0.9106 142.1 0
+all short60 burst16p1 canonical 86 0.9778 135.3 0
+all short60 burst16p1 carry_nozero 82 0.9481 134.7 0
+all short60 burst16p1 observed_only 82 0.95 132.9 0
+all short60 burst16p8 canonical 86 0.9778 135.6 0
+all short60 burst16p8 carry_nozero 82 0.9519 135.0 0
+all short60 burst16p8 observed_only 82 0.9509 132.8 0
+all short60 full canonical 83 0.9574 135.3 0
+all short60 full carry_nozero 83 0.9574 135.3 0
+all short60 full observed_only 83 0.9574 135.3 0
+all short60 rr16 canonical 84 0.9667 134.8 0
+all short60 rr16 carry_nozero 84 0.962 134.3 0
+all short60 rr16 observed_only 84 0.9639 132.0 0
+tt_socket full burst16p1 canonical 13 0.9333 314.4 0
+tt_socket full burst16p1 carry_nozero 10 0.8022 311.8 0
+tt_socket full burst16p1 observed_only 10 0.8022 311.7 0
+tt_socket full burst16p8 canonical 12 0.9 314.2 0
+tt_socket full burst16p8 carry_nozero 10 0.7911 311.5 0
+tt_socket full burst16p8 observed_only 10 0.7911 311.3 0
+tt_socket full full canonical 10 0.7911 311.9 0
+tt_socket full full carry_nozero 10 0.7911 311.9 0
+tt_socket full full observed_only 10 0.7911 311.7 0
+tt_socket full rr16 canonical 8 0.7556 314.2 0
+tt_socket full rr16 carry_nozero 11 0.8244 311.7 0
+tt_socket full rr16 observed_only 10 0.7911 311.6 0
+tt_socket short60 burst16p1 canonical 14 0.9667 296.3 0
+tt_socket short60 burst16p1 carry_nozero 13 0.9222 295.9 0
+tt_socket short60 burst16p1 observed_only 13 0.9222 292.1 0
+tt_socket short60 burst16p8 canonical 14 0.9667 296.5 0
+tt_socket short60 burst16p8 carry_nozero 13 0.9222 296.0 0
+tt_socket short60 burst16p8 observed_only 13 0.9167 291.7 0
+tt_socket short60 full canonical 13 0.9222 296.5 0
+tt_socket short60 full carry_nozero 13 0.9222 296.5 0
+tt_socket short60 full observed_only 13 0.9222 296.3 0
+tt_socket short60 rr16 canonical 11 0.8667 294.9 0
+tt_socket short60 rr16 carry_nozero 13 0.9167 294.5 0
+tt_socket short60 rr16 observed_only 13 0.9167 289.8 0

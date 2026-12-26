@@ -1,0 +1,19 @@
+12 full600 full AC1 12 MRR 1.0
+12 full600 rr16 AC1 12 MRR 1.0
+12 full600 burst16p1 AC1 12 MRR 1.0
+12 full600 burst16p8 AC1 12 MRR 1.0
+12 short60 full AC1 10 MRR 0.91666667
+12 short60 rr16 AC1 4 MRR 0.5520202
+12 short60 burst16p1 AC1 1 MRR 0.36375661
+12 short60 burst16p8 AC1 5 MRR 0.58472222
+paired RR vs full 12 retain/gain 4 0
+72 full600 full AC1 63 MRR 0.91875
+72 full600 rr16 AC1 63 MRR 0.92037037
+72 full600 burst16p1 AC1 63 MRR 0.92106481
+72 full600 burst16p8 AC1 63 MRR 0.91805556
+72 short60 full AC1 41 MRR 0.7222076
+72 short60 rr16 AC1 13 MRR 0.41199091
+72 short60 burst16p1 AC1 20 MRR 0.46023181
+72 short60 burst16p8 AC1 18 MRR 0.47544333
+paired RR vs full 72 retain/gain 10 3
+PASS: 672 source-derived rank records and known windows; no new ranker execution.

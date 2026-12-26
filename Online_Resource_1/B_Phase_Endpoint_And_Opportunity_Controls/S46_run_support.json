@@ -1,0 +1,101 @@
+[
+  {
+    "run": "smoke",
+    "missed_client_slots": 0,
+    "protocol_complete": true,
+    "support": {
+      "gateway": {
+        "requests": 32,
+        "intervened": 0,
+        "outside_grid": 0,
+        "total_cpu_ms": 61.82723799999998,
+        "actual_fault_first_start": null,
+        "actual_fault_last_start": null
+      },
+      "leaf": {
+        "requests": 32,
+        "intervened": 0,
+        "outside_grid": 0,
+        "total_cpu_ms": 17.381123000000056,
+        "actual_fault_first_start": null,
+        "actual_fault_last_start": null
+      },
+      "middle": {
+        "requests": 32,
+        "intervened": 0,
+        "outside_grid": 0,
+        "total_cpu_ms": 44.06890999999996,
+        "actual_fault_first_start": null,
+        "actual_fault_last_start": null
+      }
+    },
+    "finite": 96,
+    "missing": 0
+  },
+  {
+    "run": "middle_delay",
+    "missed_client_slots": 0,
+    "protocol_complete": true,
+    "support": {
+      "gateway": {
+        "requests": 256,
+        "intervened": 0,
+        "outside_grid": 0,
+        "total_cpu_ms": 411.1118909999999,
+        "actual_fault_first_start": null,
+        "actual_fault_last_start": null
+      },
+      "leaf": {
+        "requests": 256,
+        "intervened": 0,
+        "outside_grid": 0,
+        "total_cpu_ms": 110.00975300000016,
+        "actual_fault_first_start": null,
+        "actual_fault_last_start": null
+      },
+      "middle": {
+        "requests": 256,
+        "intervened": 128,
+        "outside_grid": 0,
+        "total_cpu_ms": 470.19943999999947,
+        "actual_fault_first_start": 12.002470129000358,
+        "actual_fault_last_start": 27.876614700000573
+      }
+    },
+    "finite": 768,
+    "missing": 0
+  },
+  {
+    "run": "leaf_delay",
+    "missed_client_slots": 3,
+    "protocol_complete": false,
+    "support": {
+      "gateway": {
+        "requests": 253,
+        "intervened": 0,
+        "outside_grid": 0,
+        "total_cpu_ms": 518.6135070000007,
+        "actual_fault_first_start": null,
+        "actual_fault_last_start": null
+      },
+      "leaf": {
+        "requests": 253,
+        "intervened": 126,
+        "outside_grid": 0,
+        "total_cpu_ms": 161.37493699999993,
+        "actual_fault_first_start": 12.005260273001113,
+        "actual_fault_last_start": 27.886264319000475
+      },
+      "middle": {
+        "requests": 253,
+        "intervened": 0,
+        "outside_grid": 0,
+        "total_cpu_ms": 475.6310290000005,
+        "actual_fault_first_start": null,
+        "actual_fault_last_start": null
+      }
+    },
+    "finite": 768,
+    "missing": 0
+  }
+]

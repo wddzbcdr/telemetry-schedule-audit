@@ -1,0 +1,14 @@
+checkpoints/re2ob_checkoutservice_disk_1.json: OK
+checkpoints/re2ob_checkoutservice_disk_2.json: OK
+checkpoints/re2ob_checkoutservice_disk_3.json: OK
+checkpoints/re2ob_currencyservice_disk_1.json: OK
+checkpoints/re2ob_currencyservice_disk_2.json: OK
+checkpoints/re2ob_currencyservice_disk_3.json: OK
+checkpoints/re2ob_emailservice_disk_1.json: OK
+checkpoints/re2ob_emailservice_disk_2.json: OK
+checkpoints/re2ob_emailservice_disk_3.json: OK
+checkpoints/re2ob_productcatalogservice_disk_1.json: OK
+checkpoints/re2ob_productcatalogservice_disk_2.json: OK
+checkpoints/re2ob_productcatalogservice_disk_3.json: OK
+checkpoints/re2ob_recommendationservice_disk_1.json: OK
+checkpoints/re2ob_recommendationservice_disk_2.json: OK

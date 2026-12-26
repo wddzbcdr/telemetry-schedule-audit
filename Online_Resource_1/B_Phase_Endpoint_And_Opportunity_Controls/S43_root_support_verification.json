@@ -1,0 +1,26 @@
+{
+  "checks": {
+    "zero_offset_cross_campaign_exact_metric_ranks": 5760,
+    "post_support_check": 1440
+  },
+  "summary": [
+    {
+      "horizon": "full",
+      "policy_case": 720,
+      "post_target_unusable": 0,
+      "root_absent_any": 0,
+      "root_absent_all": 0,
+      "root_absent_with_post_eligible": 0,
+      "all_common_root_absent": 0
+    },
+    {
+      "horizon": "short60",
+      "policy_case": 720,
+      "post_target_unusable": 88,
+      "root_absent_any": 88,
+      "root_absent_all": 88,
+      "root_absent_with_post_eligible": 0,
+      "all_common_root_absent": 238
+    }
+  ]
+}

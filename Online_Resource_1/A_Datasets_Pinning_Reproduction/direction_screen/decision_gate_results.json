@@ -1,0 +1,568 @@
+[
+  {
+    "label": "RE2 disk_socket: rr16 versus burst16p1 full",
+    "n": 90,
+    "paired_counts": {
+      "cold/canonical": [
+        77,
+        83
+      ],
+      "cold/carry_nozero": [
+        78,
+        79
+      ],
+      "warm/canonical": [
+        77,
+        78
+      ],
+      "warm/carry_nozero": [
+        77,
+        78
+      ]
+    },
+    "delta_counts": {
+      "cold/canonical": -6,
+      "cold/carry_nozero": -1,
+      "warm/canonical": -1,
+      "warm/carry_nozero": -1
+    },
+    "delta_percentage_point_range": [
+      -6.666666666666667,
+      -1.1111111111111112
+    ],
+    "decision": "B consistently ahead within tested arms"
+  },
+  {
+    "label": "RE2 disk_socket: rr16 versus burst16p1 short60",
+    "n": 90,
+    "paired_counts": {
+      "cold/canonical": [
+        84,
+        87
+      ],
+      "cold/carry_nozero": [
+        85,
+        84
+      ],
+      "warm/canonical": [
+        84,
+        83
+      ],
+      "warm/carry_nozero": [
+        84,
+        83
+      ]
+    },
+    "delta_counts": {
+      "cold/canonical": -3,
+      "cold/carry_nozero": 1,
+      "warm/canonical": 1,
+      "warm/carry_nozero": 1
+    },
+    "delta_percentage_point_range": [
+      -3.3333333333333335,
+      1.1111111111111112
+    ],
+    "decision": "sign reversal: no unconditioned preference"
+  },
+  {
+    "label": "RE2 cpu_delay: rr16 versus burst16p1 full",
+    "n": 72,
+    "paired_counts": {
+      "cold/canonical": [
+        54,
+        65
+      ],
+      "cold/carry_nozero": [
+        65,
+        64
+      ],
+      "warm/canonical": [
+        65,
+        64
+      ],
+      "warm/carry_nozero": [
+        65,
+        64
+      ]
+    },
+    "delta_counts": {
+      "cold/canonical": -11,
+      "cold/carry_nozero": 1,
+      "warm/canonical": 1,
+      "warm/carry_nozero": 1
+    },
+    "delta_percentage_point_range": [
+      -15.277777777777779,
+      1.3888888888888888
+    ],
+    "decision": "sign reversal: no unconditioned preference"
+  },
+  {
+    "label": "RE2 cpu_delay: rr16 versus burst16p1 short60",
+    "n": 72,
+    "paired_counts": {
+      "cold/canonical": [
+        56,
+        65
+      ],
+      "cold/carry_nozero": [
+        66,
+        62
+      ],
+      "warm/canonical": [
+        66,
+        62
+      ],
+      "warm/carry_nozero": [
+        66,
+        61
+      ]
+    },
+    "delta_counts": {
+      "cold/canonical": -9,
+      "cold/carry_nozero": 4,
+      "warm/canonical": 4,
+      "warm/carry_nozero": 5
+    },
+    "delta_percentage_point_range": [
+      -12.5,
+      6.944444444444445
+    ],
+    "decision": "sign reversal: no unconditioned preference"
+  },
+  {
+    "label": "RE2 all: balanced16 versus rr16 full",
+    "n": 72,
+    "paired_counts": {
+      "cold/canonical": [
+        68,
+        54
+      ],
+      "cold/carry_nozero": [
+        63,
+        65
+      ],
+      "warm/canonical": [
+        64,
+        65
+      ],
+      "warm/carry_nozero": [
+        63,
+        65
+      ]
+    },
+    "delta_counts": {
+      "cold/canonical": 14,
+      "cold/carry_nozero": -2,
+      "warm/canonical": -1,
+      "warm/carry_nozero": -2
+    },
+    "delta_percentage_point_range": [
+      -2.7777777777777777,
+      19.444444444444443
+    ],
+    "decision": "sign reversal: no unconditioned preference"
+  },
+  {
+    "label": "RE2 all: balanced16 versus rr16 short60",
+    "n": 72,
+    "paired_counts": {
+      "cold/canonical": [
+        68,
+        56
+      ],
+      "cold/carry_nozero": [
+        66,
+        66
+      ],
+      "warm/canonical": [
+        66,
+        66
+      ],
+      "warm/carry_nozero": [
+        66,
+        66
+      ]
+    },
+    "delta_counts": {
+      "cold/canonical": 12,
+      "cold/carry_nozero": 0,
+      "warm/canonical": 0,
+      "warm/carry_nozero": 0
+    },
+    "delta_percentage_point_range": [
+      0.0,
+      16.666666666666668
+    ],
+    "decision": "tie in at least one arm: no unconditioned strict preference"
+  },
+  {
+    "label": "RE1 nsigma full rr16__burst16p1 (carry)",
+    "n": 375,
+    "paired_counts": {
+      "canonical": [
+        277,
+        299
+      ],
+      "nozero": [
+        266,
+        265
+      ]
+    },
+    "delta_counts": {
+      "canonical": -22,
+      "nozero": 1
+    },
+    "delta_percentage_point_range": [
+      -5.866666666666666,
+      0.26666666666666666
+    ],
+    "decision": "sign reversal: no unconditioned preference"
+  },
+  {
+    "label": "RE1 nsigma full rr16__burst16p1 (fixed actual)",
+    "n": 375,
+    "paired_counts": {
+      "fixed_actual_canonical": [
+        277,
+        299
+      ],
+      "fixed_actual_nozero": [
+        266,
+        265
+      ]
+    },
+    "delta_counts": {
+      "fixed_actual_canonical": -22,
+      "fixed_actual_nozero": 1
+    },
+    "delta_percentage_point_range": [
+      -5.866666666666666,
+      0.26666666666666666
+    ],
+    "decision": "sign reversal: no unconditioned preference"
+  },
+  {
+    "label": "RE1 nsigma full rr16__burst16p8 (carry)",
+    "n": 375,
+    "paired_counts": {
+      "canonical": [
+        277,
+        309
+      ],
+      "nozero": [
+        266,
+        268
+      ]
+    },
+    "delta_counts": {
+      "canonical": -32,
+      "nozero": -2
+    },
+    "delta_percentage_point_range": [
+      -8.533333333333333,
+      -0.5333333333333333
+    ],
+    "decision": "B consistently ahead within tested arms"
+  },
+  {
+    "label": "RE1 nsigma full rr16__burst16p8 (fixed actual)",
+    "n": 375,
+    "paired_counts": {
+      "fixed_actual_canonical": [
+        277,
+        309
+      ],
+      "fixed_actual_nozero": [
+        266,
+        268
+      ]
+    },
+    "delta_counts": {
+      "fixed_actual_canonical": -32,
+      "fixed_actual_nozero": -2
+    },
+    "delta_percentage_point_range": [
+      -8.533333333333333,
+      -0.5333333333333333
+    ],
+    "decision": "B consistently ahead within tested arms"
+  },
+  {
+    "label": "RE1 nsigma short60 rr16__burst16p1 (carry)",
+    "n": 375,
+    "paired_counts": {
+      "canonical": [
+        290,
+        317
+      ],
+      "nozero": [
+        294,
+        303
+      ]
+    },
+    "delta_counts": {
+      "canonical": -27,
+      "nozero": -9
+    },
+    "delta_percentage_point_range": [
+      -7.2,
+      -2.4
+    ],
+    "decision": "B consistently ahead within tested arms"
+  },
+  {
+    "label": "RE1 nsigma short60 rr16__burst16p1 (fixed actual)",
+    "n": 375,
+    "paired_counts": {
+      "fixed_actual_canonical": [
+        290,
+        317
+      ],
+      "fixed_actual_nozero": [
+        294,
+        303
+      ]
+    },
+    "delta_counts": {
+      "fixed_actual_canonical": -27,
+      "fixed_actual_nozero": -9
+    },
+    "delta_percentage_point_range": [
+      -7.2,
+      -2.4
+    ],
+    "decision": "B consistently ahead within tested arms"
+  },
+  {
+    "label": "RE1 nsigma short60 rr16__burst16p8 (carry)",
+    "n": 375,
+    "paired_counts": {
+      "canonical": [
+        290,
+        326
+      ],
+      "nozero": [
+        294,
+        310
+      ]
+    },
+    "delta_counts": {
+      "canonical": -36,
+      "nozero": -16
+    },
+    "delta_percentage_point_range": [
+      -9.6,
+      -4.266666666666667
+    ],
+    "decision": "B consistently ahead within tested arms"
+  },
+  {
+    "label": "RE1 nsigma short60 rr16__burst16p8 (fixed actual)",
+    "n": 375,
+    "paired_counts": {
+      "fixed_actual_canonical": [
+        290,
+        326
+      ],
+      "fixed_actual_nozero": [
+        294,
+        310
+      ]
+    },
+    "delta_counts": {
+      "fixed_actual_canonical": -36,
+      "fixed_actual_nozero": -16
+    },
+    "delta_percentage_point_range": [
+      -9.6,
+      -4.266666666666667
+    ],
+    "decision": "B consistently ahead within tested arms"
+  },
+  {
+    "label": "RE1 baro full rr16__burst16p1 (carry)",
+    "n": 375,
+    "paired_counts": {
+      "canonical": [
+        268,
+        268
+      ],
+      "nozero": [
+        273,
+        267
+      ]
+    },
+    "delta_counts": {
+      "canonical": 0,
+      "nozero": 6
+    },
+    "delta_percentage_point_range": [
+      0.0,
+      1.6
+    ],
+    "decision": "tie in at least one arm: no unconditioned strict preference"
+  },
+  {
+    "label": "RE1 baro full rr16__burst16p1 (fixed actual)",
+    "n": 375,
+    "paired_counts": {
+      "fixed_actual_canonical": [
+        270,
+        268
+      ],
+      "fixed_actual_nozero": [
+        275,
+        267
+      ]
+    },
+    "delta_counts": {
+      "fixed_actual_canonical": 2,
+      "fixed_actual_nozero": 8
+    },
+    "delta_percentage_point_range": [
+      0.5333333333333333,
+      2.1333333333333333
+    ],
+    "decision": "A consistently ahead within tested arms"
+  },
+  {
+    "label": "RE1 baro full rr16__burst16p8 (carry)",
+    "n": 375,
+    "paired_counts": {
+      "canonical": [
+        268,
+        271
+      ],
+      "nozero": [
+        273,
+        270
+      ]
+    },
+    "delta_counts": {
+      "canonical": -3,
+      "nozero": 3
+    },
+    "delta_percentage_point_range": [
+      -0.8,
+      0.8
+    ],
+    "decision": "sign reversal: no unconditioned preference"
+  },
+  {
+    "label": "RE1 baro full rr16__burst16p8 (fixed actual)",
+    "n": 375,
+    "paired_counts": {
+      "fixed_actual_canonical": [
+        270,
+        271
+      ],
+      "fixed_actual_nozero": [
+        275,
+        270
+      ]
+    },
+    "delta_counts": {
+      "fixed_actual_canonical": -1,
+      "fixed_actual_nozero": 5
+    },
+    "delta_percentage_point_range": [
+      -0.26666666666666666,
+      1.3333333333333333
+    ],
+    "decision": "sign reversal: no unconditioned preference"
+  },
+  {
+    "label": "RE1 baro short60 rr16__burst16p1 (carry)",
+    "n": 375,
+    "paired_counts": {
+      "canonical": [
+        304,
+        298
+      ],
+      "nozero": [
+        305,
+        297
+      ]
+    },
+    "delta_counts": {
+      "canonical": 6,
+      "nozero": 8
+    },
+    "delta_percentage_point_range": [
+      1.6,
+      2.1333333333333333
+    ],
+    "decision": "A consistently ahead within tested arms"
+  },
+  {
+    "label": "RE1 baro short60 rr16__burst16p1 (fixed actual)",
+    "n": 375,
+    "paired_counts": {
+      "fixed_actual_canonical": [
+        306,
+        299
+      ],
+      "fixed_actual_nozero": [
+        307,
+        298
+      ]
+    },
+    "delta_counts": {
+      "fixed_actual_canonical": 7,
+      "fixed_actual_nozero": 9
+    },
+    "delta_percentage_point_range": [
+      1.8666666666666667,
+      2.4
+    ],
+    "decision": "A consistently ahead within tested arms"
+  },
+  {
+    "label": "RE1 baro short60 rr16__burst16p8 (carry)",
+    "n": 375,
+    "paired_counts": {
+      "canonical": [
+        304,
+        298
+      ],
+      "nozero": [
+        305,
+        295
+      ]
+    },
+    "delta_counts": {
+      "canonical": 6,
+      "nozero": 10
+    },
+    "delta_percentage_point_range": [
+      1.6,
+      2.6666666666666665
+    ],
+    "decision": "A consistently ahead within tested arms"
+  },
+  {
+    "label": "RE1 baro short60 rr16__burst16p8 (fixed actual)",
+    "n": 375,
+    "paired_counts": {
+      "fixed_actual_canonical": [
+        306,
+        298
+      ],
+      "fixed_actual_nozero": [
+        307,
+        296
+      ]
+    },
+    "delta_counts": {
+      "fixed_actual_canonical": 8,
+      "fixed_actual_nozero": 11
+    },
+    "delta_percentage_point_range": [
+      2.1333333333333333,
+      2.933333333333333
+    ],
+    "decision": "A consistently ahead within tested arms"
+  }
+]

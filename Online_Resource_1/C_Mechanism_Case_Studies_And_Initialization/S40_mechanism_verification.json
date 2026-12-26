@@ -1,0 +1,48 @@
+{
+  "first_post_marker_metric_condition_checks": 845,
+  "eligible_post_marker_first_keys": 0,
+  "violations": [],
+  "short_beyond_horizon_sourced_cells": 102960,
+  "short_card_crop_numeric_changed_cells": 0,
+  "identical_short_card_rank_vectors": 720,
+  "totals": {
+    "full": {
+      "card_full_backfilled_prefix_cells": 912431,
+      "card_full_normal_from_post_marker_cells": 121680,
+      "keys_first_at_or_after_marker_full": 169,
+      "keys_first_at_or_beyond_horizon": 0,
+      "card_full_backfilled_from_beyond_horizon_cells": 0,
+      "card_crop_normal_from_post_marker_cells": 121680,
+      "card_crop_changed_vs_full_cells": 0
+    },
+    "short60": {
+      "card_full_backfilled_prefix_cells": 867381,
+      "card_full_normal_from_post_marker_cells": 121680,
+      "keys_first_at_or_after_marker_full": 169,
+      "keys_first_at_or_beyond_horizon": 132,
+      "card_full_backfilled_from_beyond_horizon_cells": 102960,
+      "card_crop_normal_from_post_marker_cells": 26640,
+      "card_crop_changed_vs_full_cells": 0
+    }
+  },
+  "positive_case_policy_rows": {
+    "full": {
+      "card_full_backfilled_prefix_cells": 622,
+      "card_full_normal_from_post_marker_cells": 117,
+      "keys_first_at_or_after_marker_full": 117,
+      "keys_first_at_or_beyond_horizon": 0,
+      "card_full_backfilled_from_beyond_horizon_cells": 0,
+      "card_crop_normal_from_post_marker_cells": 117,
+      "card_crop_changed_vs_full_cells": 0
+    },
+    "short60": {
+      "card_full_backfilled_prefix_cells": 622,
+      "card_full_normal_from_post_marker_cells": 117,
+      "keys_first_at_or_after_marker_full": 117,
+      "keys_first_at_or_beyond_horizon": 80,
+      "card_full_backfilled_from_beyond_horizon_cells": 80,
+      "card_crop_normal_from_post_marker_cells": 37,
+      "card_crop_changed_vs_full_cells": 0
+    }
+  }
+}

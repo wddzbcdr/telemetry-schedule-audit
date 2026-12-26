@@ -1,0 +1,50 @@
+[
+  {
+    "stage": "rca_rank_heldout90_v1",
+    "private_archive_name": "rcaeval-heldout90-ranked-budget-study-v1.zip",
+    "sha256": "cf46298e46f72d950debe775244cf2b90687f774a5d56835b31a6df7af79ce92",
+    "size_bytes": 891797
+  },
+  {
+    "stage": "rca_order_v1",
+    "private_archive_name": "rca-order-heldout72-v1.zip",
+    "sha256": "a771fea648642909bcdfa7dc6050d3807da420690bb41bcf07a868df47f53461",
+    "size_bytes": 1361896
+  },
+  {
+    "stage": "rca_order72_rerun_v1",
+    "private_archive_name": "rca-order72-full-rerun-v1.zip",
+    "sha256": "28276ec62497a3b6851847328ff5571050fc00d00065b1a99def889f4e887987",
+    "size_bytes": 1361247
+  },
+  {
+    "stage": "rca_imputation_v1",
+    "private_archive_name": "rca-imputation-sensitivity-90-v1.zip",
+    "sha256": "bee0dbac1cef954c7be20debd172640b78fda5ca4c42c0d053fbc0e7399db4a7",
+    "size_bytes": 31785712
+  },
+  {
+    "stage": "rca_order_imputation_v1",
+    "private_archive_name": "rca-order-imputation-sensitivity-72-v1.zip",
+    "sha256": "235b8059ec966d8e6bf3b80a0c44696263584ed2b7e22e4c3e72827b0c377342",
+    "size_bytes": 22479892
+  },
+  {
+    "stage": "rca_phase_sweep90_v1",
+    "private_archive_name": "rcaeval-full-phase-sweep90-v1.zip",
+    "sha256": "cd0d0a052971626c9f1a95fd307c264209114aac0dfa5cfd199521e676f646b8",
+    "size_bytes": 5914412
+  },
+  {
+    "stage": "rca_phase_complete90_v1",
+    "private_archive_name": "rcaeval-complete-block-phase-sweep90-v1.zip",
+    "sha256": "ee652ea42cb0a912a7b1d43bcdded8328d9d481c7526af65813dc0cfb3cefd1f",
+    "size_bytes": 6165906
+  },
+  {
+    "stage": "rca_calibration_oracle162_v1",
+    "private_archive_name": "rcaeval-calibration-oracle162-v1.zip",
+    "sha256": "b28f7cf44563e116f53686bea09bbccb6a13fe1f26848dff91774d57200b22fc",
+    "size_bytes": 13967777
+  }
+]

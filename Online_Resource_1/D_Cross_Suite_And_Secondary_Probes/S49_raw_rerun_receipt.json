@@ -1,0 +1,3296 @@
+[
+  {
+    "case": "pod-cpu-hog/carts-db/0",
+    "system": "ss",
+    "view": "small",
+    "original_npz_sha": "be10f4a9a794e2948e7168476dc6b7cde764fa98334a458dff2db2eb3c420fdc",
+    "rerun_npz_sha": "be10f4a9a794e2948e7168476dc6b7cde764fa98334a458dff2db2eb3c420fdc",
+    "bytes_exact": true,
+    "array_digest": "8d6caee47020aa3d1f709bb20cb0c0b6a57bdda5d03d831d3f89cae2994a7ec5"
+  },
+  {
+    "case": "pod-cpu-hog/carts-db/0",
+    "system": "ss",
+    "view": "medium",
+    "original_npz_sha": "efdcfe64fad4caabd33e97d2350fbc29c0b72f4ebce7a5dd57ddda0667194f7e",
+    "rerun_npz_sha": "efdcfe64fad4caabd33e97d2350fbc29c0b72f4ebce7a5dd57ddda0667194f7e",
+    "bytes_exact": true,
+    "array_digest": "11a03ee1642d1787031e0658662210d348e023785910baa972cb1ab7c6b8d063"
+  },
+  {
+    "case": "pod-cpu-hog/carts-db/0",
+    "system": "ss",
+    "view": "shared",
+    "original_npz_sha": "0bb675061c5a5f8e2d6c1d03ace845e7fda203198740b4bd071e71b9cce5484c",
+    "rerun_npz_sha": "0bb675061c5a5f8e2d6c1d03ace845e7fda203198740b4bd071e71b9cce5484c",
+    "bytes_exact": true,
+    "array_digest": "7355a145629f181d417fac92e68f8ce7a98370b724e0572212e92e2a9ea5c774"
+  },
+  {
+    "case": "pod-cpu-hog/carts-db/1",
+    "system": "ss",
+    "view": "small",
+    "original_npz_sha": "2c0a291b37b6dd0383ca04fe0d3382fa494e33125d2884787599be7e370ab4d1",
+    "rerun_npz_sha": "2c0a291b37b6dd0383ca04fe0d3382fa494e33125d2884787599be7e370ab4d1",
+    "bytes_exact": true,
+    "array_digest": "bc92c73bd0dbf4b213f0e70104eacd69bc6b1a2bed83d15c7e555e526c16764b"
+  },
+  {
+    "case": "pod-cpu-hog/carts-db/1",
+    "system": "ss",
+    "view": "medium",
+    "original_npz_sha": "ac459bc16d280a738c02dbd91d86e8abe08db6317c428cbaf63084dce8a87885",
+    "rerun_npz_sha": "ac459bc16d280a738c02dbd91d86e8abe08db6317c428cbaf63084dce8a87885",
+    "bytes_exact": true,
+    "array_digest": "79a633f499d2cf7b23c1131773e4be52f5e8b125ca08eb89cbed6b8041684f71"
+  },
+  {
+    "case": "pod-cpu-hog/carts-db/1",
+    "system": "ss",
+    "view": "shared",
+    "original_npz_sha": "cd50d237630cf1cbf44bd4567a4949a301a93079f182eba0d5bf19c50ac2634f",
+    "rerun_npz_sha": "cd50d237630cf1cbf44bd4567a4949a301a93079f182eba0d5bf19c50ac2634f",
+    "bytes_exact": true,
+    "array_digest": "cd67dc5df251275bba866f84bce3e2814662407c91d6c6ce52a83d9a68db57a3"
+  },
+  {
+    "case": "pod-cpu-hog/carts-db/2",
+    "system": "ss",
+    "view": "small",
+    "original_npz_sha": "76887b4b404b17e27ac1fd3817364b7b34b6606000f340982a480996b0432b50",
+    "rerun_npz_sha": "76887b4b404b17e27ac1fd3817364b7b34b6606000f340982a480996b0432b50",
+    "bytes_exact": true,
+    "array_digest": "3b1d62d9f39a2355336797da2e8629219e4b17a3ec2d07210b50aae4722de1ef"
+  },
+  {
+    "case": "pod-cpu-hog/carts-db/2",
+    "system": "ss",
+    "view": "medium",
+    "original_npz_sha": "ef14d5da80261ef398c8321e535367128a7a8146eb0f58b91237da8a6bcc9646",
+    "rerun_npz_sha": "ef14d5da80261ef398c8321e535367128a7a8146eb0f58b91237da8a6bcc9646",
+    "bytes_exact": true,
+    "array_digest": "accc8b2ce4481155671514b08961871caf8e1e2db51da7d235e0b0bed9c6fa92"
+  },
+  {
+    "case": "pod-cpu-hog/carts-db/2",
+    "system": "ss",
+    "view": "shared",
+    "original_npz_sha": "5a762aeb8c54ffba183a2e6fc0ebbc02fc97f49fa3f1a93f89e21f541983cdb0",
+    "rerun_npz_sha": "5a762aeb8c54ffba183a2e6fc0ebbc02fc97f49fa3f1a93f89e21f541983cdb0",
+    "bytes_exact": true,
+    "array_digest": "9221958fe0235e61924dd9be841ce3c960e77f05c0e2fa36b3cfa8c2d314dc24"
+  },
+  {
+    "case": "pod-cpu-hog/carts-db/3",
+    "system": "ss",
+    "view": "small",
+    "original_npz_sha": "3a8e25851a57ab1dbfc75c1e6b1b82b900b9897a46770b2f23c0e450a470d85e",
+    "rerun_npz_sha": "3a8e25851a57ab1dbfc75c1e6b1b82b900b9897a46770b2f23c0e450a470d85e",
+    "bytes_exact": true,
+    "array_digest": "c8de4e9f9e57d818c8f8f184727cc3600aae90128ec9d4c10ed3c29ef3bd760e"
+  },
+  {
+    "case": "pod-cpu-hog/carts-db/3",
+    "system": "ss",
+    "view": "medium",
+    "original_npz_sha": "0464f0d7b16545892933ca659042f87f9c42f638ad8bb86ee4405ec7f41d4b65",
+    "rerun_npz_sha": "0464f0d7b16545892933ca659042f87f9c42f638ad8bb86ee4405ec7f41d4b65",
+    "bytes_exact": true,
+    "array_digest": "107123bc99c81e0668ad1c1d7775378a3dbacccf67d46107335bb358ca64c4a6"
+  },
+  {
+    "case": "pod-cpu-hog/carts-db/3",
+    "system": "ss",
+    "view": "shared",
+    "original_npz_sha": "9b1e5f956a50b448ec6ec66320d19a5eaee3d4bb34da978fe3efa2384b5e28fd",
+    "rerun_npz_sha": "9b1e5f956a50b448ec6ec66320d19a5eaee3d4bb34da978fe3efa2384b5e28fd",
+    "bytes_exact": true,
+    "array_digest": "b7e0869b9a5dca94d8a7c9c1a402f1c6ef105db7dd322411692efcdd42545cd1"
+  },
+  {
+    "case": "pod-cpu-hog/carts-db/4",
+    "system": "ss",
+    "view": "small",
+    "original_npz_sha": "f119787d60d9b196798a508580713b92eea057d1a67f5ca9669fa6452f3bcdcd",
+    "rerun_npz_sha": "f119787d60d9b196798a508580713b92eea057d1a67f5ca9669fa6452f3bcdcd",
+    "bytes_exact": true,
+    "array_digest": "d93a87e5721a6440385818a7b12807bb5eb10d575e98a80083b882a9a6531648"
+  },
+  {
+    "case": "pod-cpu-hog/carts-db/4",
+    "system": "ss",
+    "view": "medium",
+    "original_npz_sha": "2d9d8a5119ab7f9834c7b92cd956166916eb36c7d0a649c43202dc6c11060754",
+    "rerun_npz_sha": "2d9d8a5119ab7f9834c7b92cd956166916eb36c7d0a649c43202dc6c11060754",
+    "bytes_exact": true,
+    "array_digest": "00993b4d9407c37d2b0ed8416fd6e632bfdec282ba68b69e5147b3f554ed1209"
+  },
+  {
+    "case": "pod-cpu-hog/carts-db/4",
+    "system": "ss",
+    "view": "shared",
+    "original_npz_sha": "514f1252e8e74855e32e8110915e2a4f997a5778398e6913a847f5b86ddbec76",
+    "rerun_npz_sha": "514f1252e8e74855e32e8110915e2a4f997a5778398e6913a847f5b86ddbec76",
+    "bytes_exact": true,
+    "array_digest": "f37b479b2712cb115cf9517b45c9961e136f5a7d2f1a27c0cbd9f4324cc5e7e8"
+  },
+  {
+    "case": "pod-cpu-hog/carts/0",
+    "system": "ss",
+    "view": "small",
+    "original_npz_sha": "4680a6b8a7506193a9a57770ed3c4792d61f131b8485373d2df43d526e0a90c4",
+    "rerun_npz_sha": "4680a6b8a7506193a9a57770ed3c4792d61f131b8485373d2df43d526e0a90c4",
+    "bytes_exact": true,
+    "array_digest": "4be3c628c3b3e4213896d81e67d359c168f7f189945258207d6fe51e02f1eb72"
+  },
+  {
+    "case": "pod-cpu-hog/carts/0",
+    "system": "ss",
+    "view": "medium",
+    "original_npz_sha": "00d0c2bc7390e2bc1fd704abcc6cf769890c8163ef9ba0d18d58e62058b42626",
+    "rerun_npz_sha": "00d0c2bc7390e2bc1fd704abcc6cf769890c8163ef9ba0d18d58e62058b42626",
+    "bytes_exact": true,
+    "array_digest": "a92c21a3906d30b7ab54fbbf4fc75b7f871dc31d4db0dc790d30ba922e995f4f"
+  },
+  {
+    "case": "pod-cpu-hog/carts/0",
+    "system": "ss",
+    "view": "shared",
+    "original_npz_sha": "6224ea865f3881e543d14c01afe1b68930143039fa082f81304e7007fa73293f",
+    "rerun_npz_sha": "6224ea865f3881e543d14c01afe1b68930143039fa082f81304e7007fa73293f",
+    "bytes_exact": true,
+    "array_digest": "28d459060031458c71a624b0e0d9184b7a62c1b3af4587218081e7816e4bcb25"
+  },
+  {
+    "case": "pod-cpu-hog/carts/1",
+    "system": "ss",
+    "view": "small",
+    "original_npz_sha": "3ae91dcd7c7127f3f8bb73b28fb9e9a4de94c64771f634099c1247e0790c3e2b",
+    "rerun_npz_sha": "3ae91dcd7c7127f3f8bb73b28fb9e9a4de94c64771f634099c1247e0790c3e2b",
+    "bytes_exact": true,
+    "array_digest": "067d592b0429fa12a92ae703ee714d58442ac9f7a100859b01b13fc5e299e003"
+  },
+  {
+    "case": "pod-cpu-hog/carts/1",
+    "system": "ss",
+    "view": "medium",
+    "original_npz_sha": "65ec63ce1b4cebe8c091adb480eab24e2927923dbf27909f5b9f1d2e2d00cf74",
+    "rerun_npz_sha": "65ec63ce1b4cebe8c091adb480eab24e2927923dbf27909f5b9f1d2e2d00cf74",
+    "bytes_exact": true,
+    "array_digest": "d5d118114079a968ac9123587e89d56cca60aa55fd0a13d2d4497f7afba5e4b6"
+  },
+  {
+    "case": "pod-cpu-hog/carts/1",
+    "system": "ss",
+    "view": "shared",
+    "original_npz_sha": "166f74260b2bc9f992b3b87e2c34a41c681f1c1b66b1d69c7b66b84d01377669",
+    "rerun_npz_sha": "166f74260b2bc9f992b3b87e2c34a41c681f1c1b66b1d69c7b66b84d01377669",
+    "bytes_exact": true,
+    "array_digest": "c7d10357d6d813169963357ce8af249c1c64a9023d1bf19182c8043eca50388d"
+  },
+  {
+    "case": "pod-cpu-hog/carts/2",
+    "system": "ss",
+    "view": "small",
+    "original_npz_sha": "446b1a4940c558fdc23ce647b9977f15e71635471440d9cf871ac557412c7bda",
+    "rerun_npz_sha": "446b1a4940c558fdc23ce647b9977f15e71635471440d9cf871ac557412c7bda",
+    "bytes_exact": true,
+    "array_digest": "78792f228b0c876b22e29bb7db8bb23810f439ff277bfbe8542c3d7a3945c533"
+  },
+  {
+    "case": "pod-cpu-hog/carts/2",
+    "system": "ss",
+    "view": "medium",
+    "original_npz_sha": "b4b37bff5b14d47a067e4ba8d5b59cd73975e48a3079c2833a3effe7415000c2",
+    "rerun_npz_sha": "b4b37bff5b14d47a067e4ba8d5b59cd73975e48a3079c2833a3effe7415000c2",
+    "bytes_exact": true,
+    "array_digest": "bbcf10708ce671c971e3230e3d7903b1940e3bc812a2c5c332070a0ccb4743b4"
+  },
+  {
+    "case": "pod-cpu-hog/carts/2",
+    "system": "ss",
+    "view": "shared",
+    "original_npz_sha": "c62c288a65b1f4128a16525e435f033d0af61b9ea52d130f65e911fd9eca53e5",
+    "rerun_npz_sha": "c62c288a65b1f4128a16525e435f033d0af61b9ea52d130f65e911fd9eca53e5",
+    "bytes_exact": true,
+    "array_digest": "7f951b715831674f73cb93449d436d9a42175dd382c08b6f3b0c47cb083c58f2"
+  },
+  {
+    "case": "pod-cpu-hog/carts/3",
+    "system": "ss",
+    "view": "small",
+    "original_npz_sha": "f96c5fcd5bd94791d6ee8f5e826e9c5dc4faf6dfb9e8e420c8729528bc93f51e",
+    "rerun_npz_sha": "f96c5fcd5bd94791d6ee8f5e826e9c5dc4faf6dfb9e8e420c8729528bc93f51e",
+    "bytes_exact": true,
+    "array_digest": "660e334a257c57bafca73afb0bfcd0d0c9e841411cb9d9386a58a0a28c9b4125"
+  },
+  {
+    "case": "pod-cpu-hog/carts/3",
+    "system": "ss",
+    "view": "medium",
+    "original_npz_sha": "f8b5d543184a1506fa9e1e43c109a6359eba04ac49f94c4a6176628b0b65b6fa",
+    "rerun_npz_sha": "f8b5d543184a1506fa9e1e43c109a6359eba04ac49f94c4a6176628b0b65b6fa",
+    "bytes_exact": true,
+    "array_digest": "e47f569f7d8f3d260273a4517fbf582b29776a8d620eb1e1a2fe65957503916c"
+  },
+  {
+    "case": "pod-cpu-hog/carts/3",
+    "system": "ss",
+    "view": "shared",
+    "original_npz_sha": "94ae5bd08f916c9ad2752adeb278217c9fe75758629fb7b41f4d0a694c31cb9d",
+    "rerun_npz_sha": "94ae5bd08f916c9ad2752adeb278217c9fe75758629fb7b41f4d0a694c31cb9d",
+    "bytes_exact": true,
+    "array_digest": "2a537733bed6e74ebc9b041bc02f9f697764a247f1993cc565fb004ae04bc556"
+  },
+  {
+    "case": "pod-cpu-hog/carts/4",
+    "system": "ss",
+    "view": "small",
+    "original_npz_sha": "a0ff5f766deccaa7d2daf25999669da96a5ec5013e3f1d9ddbb9604d27e534ef",
+    "rerun_npz_sha": "a0ff5f766deccaa7d2daf25999669da96a5ec5013e3f1d9ddbb9604d27e534ef",
+    "bytes_exact": true,
+    "array_digest": "53d87346ba656869b308b645a70c2b62e3c6144edb0c83d05c108c08f2a454de"
+  },
+  {
+    "case": "pod-cpu-hog/carts/4",
+    "system": "ss",
+    "view": "medium",
+    "original_npz_sha": "9a76cde0be581dda976c06f19cb6716c3f6c70a7530e3337b54b6b66755a2e74",
+    "rerun_npz_sha": "9a76cde0be581dda976c06f19cb6716c3f6c70a7530e3337b54b6b66755a2e74",
+    "bytes_exact": true,
+    "array_digest": "e5b5c1463a18039abc48574d5af9e71b9a03fc8c9cafd0523148b0cd206c6cf5"
+  },
+  {
+    "case": "pod-cpu-hog/carts/4",
+    "system": "ss",
+    "view": "shared",
+    "original_npz_sha": "682507bb6d7ebcb9481e8b1b3dbd845282a53179f158aa1839b27c226d981ed6",
+    "rerun_npz_sha": "682507bb6d7ebcb9481e8b1b3dbd845282a53179f158aa1839b27c226d981ed6",
+    "bytes_exact": true,
+    "array_digest": "f1cffdfe917df600e33b4a8f769e04e85bba899d33a1f0a3d3a5e71ffb9d7866"
+  },
+  {
+    "case": "pod-cpu-hog/catalogue-db/0",
+    "system": "ss",
+    "view": "small",
+    "original_npz_sha": "1e080de6d68644a2ecdbccc42e7b51f252db1f05a13c741f93d4ce6c5b43fd82",
+    "rerun_npz_sha": "1e080de6d68644a2ecdbccc42e7b51f252db1f05a13c741f93d4ce6c5b43fd82",
+    "bytes_exact": true,
+    "array_digest": "8a61ba4b2aeb3b4d2d69cf81beb97363f322fa2afd5d5e998bd04909e463bc67"
+  },
+  {
+    "case": "pod-cpu-hog/catalogue-db/0",
+    "system": "ss",
+    "view": "medium",
+    "original_npz_sha": "230ada33897363c3e10669a5c69b82b93231d83b0185f72ec773d306db2b6d69",
+    "rerun_npz_sha": "230ada33897363c3e10669a5c69b82b93231d83b0185f72ec773d306db2b6d69",
+    "bytes_exact": true,
+    "array_digest": "cbbc070e3bed169948722c096fb923d6c56a12dfd2efc90d2bbbf897dff07f01"
+  },
+  {
+    "case": "pod-cpu-hog/catalogue-db/0",
+    "system": "ss",
+    "view": "shared",
+    "original_npz_sha": "a20fa388c6cac87b0a00562feac2867cf6a82b847694d8cb1f64f0612b9cb7a1",
+    "rerun_npz_sha": "a20fa388c6cac87b0a00562feac2867cf6a82b847694d8cb1f64f0612b9cb7a1",
+    "bytes_exact": true,
+    "array_digest": "5cb260b7f3238a39ccba60728d816e4fa38cf2da1ad9e98ccc84219e5c01f5ae"
+  },
+  {
+    "case": "pod-cpu-hog/catalogue-db/1",
+    "system": "ss",
+    "view": "small",
+    "original_npz_sha": "7f8947c57f51ace733471c4aafcb9eafeba60fa819a4436901c3e846a50c3a02",
+    "rerun_npz_sha": "7f8947c57f51ace733471c4aafcb9eafeba60fa819a4436901c3e846a50c3a02",
+    "bytes_exact": true,
+    "array_digest": "16a5fe576b2a8fbaa2f449832aaa7e69e8bec4e9cf5648071f005521fd35bc66"
+  },
+  {
+    "case": "pod-cpu-hog/catalogue-db/1",
+    "system": "ss",
+    "view": "medium",
+    "original_npz_sha": "33ae8b81bfb3851e6d5eb31cc97250f8f3a4d820bb2df0e9b755689bcdc506e6",
+    "rerun_npz_sha": "33ae8b81bfb3851e6d5eb31cc97250f8f3a4d820bb2df0e9b755689bcdc506e6",
+    "bytes_exact": true,
+    "array_digest": "4524c76de4f58f7349f68724cd5e898862800acf7d1f3991d18100db64343e2d"
+  },
+  {
+    "case": "pod-cpu-hog/catalogue-db/1",
+    "system": "ss",
+    "view": "shared",
+    "original_npz_sha": "3c0bf9b05351fd59e142d93ab2725f2353178920d46aaa5a5ea9f5fb207460ca",
+    "rerun_npz_sha": "3c0bf9b05351fd59e142d93ab2725f2353178920d46aaa5a5ea9f5fb207460ca",
+    "bytes_exact": true,
+    "array_digest": "1a3701b01a953d3b7ae9e008db06390ee454efcd8ad887befa0f8c38e2a12627"
+  },
+  {
+    "case": "pod-cpu-hog/catalogue-db/2",
+    "system": "ss",
+    "view": "small",
+    "original_npz_sha": "46412178b26ee20d3916759f745a14f737ce67c8b9caa25dddbcd9631126e754",
+    "rerun_npz_sha": "46412178b26ee20d3916759f745a14f737ce67c8b9caa25dddbcd9631126e754",
+    "bytes_exact": true,
+    "array_digest": "5b92ba53d29d005fec618b7994a5fc7d1cf324aa7d42546875e3dd1f51d9782a"
+  },
+  {
+    "case": "pod-cpu-hog/catalogue-db/2",
+    "system": "ss",
+    "view": "medium",
+    "original_npz_sha": "407676fb854e33f8726c0d6dd241124d0457403299874ad2977367d04069453b",
+    "rerun_npz_sha": "407676fb854e33f8726c0d6dd241124d0457403299874ad2977367d04069453b",
+    "bytes_exact": true,
+    "array_digest": "6e6acf85f633d910d79ece71dedc508d630539135c190c52d38d8c978b287dd5"
+  },
+  {
+    "case": "pod-cpu-hog/catalogue-db/2",
+    "system": "ss",
+    "view": "shared",
+    "original_npz_sha": "153d854ed8342a95f297c5da09dbafa083814aa89abb511c72aaa82df10ead7a",
+    "rerun_npz_sha": "153d854ed8342a95f297c5da09dbafa083814aa89abb511c72aaa82df10ead7a",
+    "bytes_exact": true,
+    "array_digest": "88cc1c386633f6a03a3d9975a6da9bee47123efc30b018819606e88902ccdf85"
+  },
+  {
+    "case": "pod-cpu-hog/catalogue-db/3",
+    "system": "ss",
+    "view": "small",
+    "original_npz_sha": "4309c7d48345ae40d03ad05f2171814f9e7cef3b0abf40a90b69dc23f320f8d9",
+    "rerun_npz_sha": "4309c7d48345ae40d03ad05f2171814f9e7cef3b0abf40a90b69dc23f320f8d9",
+    "bytes_exact": true,
+    "array_digest": "8552bbfd3cb32d73b1c9971257b3ea93c3e5876e0921e5be61a58aa957e36085"
+  },
+  {
+    "case": "pod-cpu-hog/catalogue-db/3",
+    "system": "ss",
+    "view": "medium",
+    "original_npz_sha": "68f35963a208999187d8181d47a93fdc720b62e4e806be50429cbfa46fe7e003",
+    "rerun_npz_sha": "68f35963a208999187d8181d47a93fdc720b62e4e806be50429cbfa46fe7e003",
+    "bytes_exact": true,
+    "array_digest": "a603aac6bc22385131b25b85760762a8ba2e647b3a91a45902e087889d0b58f3"
+  },
+  {
+    "case": "pod-cpu-hog/catalogue-db/3",
+    "system": "ss",
+    "view": "shared",
+    "original_npz_sha": "28838ec540e7b8f41da67a7128bda45569a46241a438ac476d424e300a0817d2",
+    "rerun_npz_sha": "28838ec540e7b8f41da67a7128bda45569a46241a438ac476d424e300a0817d2",
+    "bytes_exact": true,
+    "array_digest": "49bca918cd57e1cfcc31cd9c01cfc645b616d5a723a1adda2b5b5749fbfee6e1"
+  },
+  {
+    "case": "pod-cpu-hog/catalogue-db/4",
+    "system": "ss",
+    "view": "small",
+    "original_npz_sha": "5f65e4833312dec798d5f93f4245de83c57171ad04ac8b0c1ed0ea6fb3d29ac7",
+    "rerun_npz_sha": "5f65e4833312dec798d5f93f4245de83c57171ad04ac8b0c1ed0ea6fb3d29ac7",
+    "bytes_exact": true,
+    "array_digest": "0d25087c000e6203d765a71905c1c6d22c54f5009aa728f490a12b1c86ede518"
+  },
+  {
+    "case": "pod-cpu-hog/catalogue-db/4",
+    "system": "ss",
+    "view": "medium",
+    "original_npz_sha": "187911cc71f43f942c8cdf2af52084ae5134384b923c10d24427e61fcba4bbe0",
+    "rerun_npz_sha": "187911cc71f43f942c8cdf2af52084ae5134384b923c10d24427e61fcba4bbe0",
+    "bytes_exact": true,
+    "array_digest": "7952ab48e5e397c2041f92a6d2ee52aed7c22130705d31eaf93beb7b14aded11"
+  },
+  {
+    "case": "pod-cpu-hog/catalogue-db/4",
+    "system": "ss",
+    "view": "shared",
+    "original_npz_sha": "ce4a6008c9273a0414ccea77a8862e60da3203aae323138e7916171a43607390",
+    "rerun_npz_sha": "ce4a6008c9273a0414ccea77a8862e60da3203aae323138e7916171a43607390",
+    "bytes_exact": true,
+    "array_digest": "e58ac8a9d6b8571177476baf1eea2c7628435246faf4358c26506144b1a23c63"
+  },
+  {
+    "case": "pod-cpu-hog/catalogue/0",
+    "system": "ss",
+    "view": "small",
+    "original_npz_sha": "98921d5ff0ac5b9f74073efbe28af7b5eada28cc9b6063bc5ea20d978f0c941d",
+    "rerun_npz_sha": "98921d5ff0ac5b9f74073efbe28af7b5eada28cc9b6063bc5ea20d978f0c941d",
+    "bytes_exact": true,
+    "array_digest": "2798b7fccb770400fdd8ffbe1e38b33daf20e8409ee2ef5c2351f9513ba41672"
+  },
+  {
+    "case": "pod-cpu-hog/catalogue/0",
+    "system": "ss",
+    "view": "medium",
+    "original_npz_sha": "f94fdeb220d7ad94f9b1c08f906094f254dfc309f14f152f3b14c4856cea6f63",
+    "rerun_npz_sha": "f94fdeb220d7ad94f9b1c08f906094f254dfc309f14f152f3b14c4856cea6f63",
+    "bytes_exact": true,
+    "array_digest": "2fafa3cb929fa9dcd3cffb10c5bb6b3d9a8c85a2401172c2302ebb48931752c7"
+  },
+  {
+    "case": "pod-cpu-hog/catalogue/0",
+    "system": "ss",
+    "view": "shared",
+    "original_npz_sha": "0bfe80a3314c9c542f543d50cb87b0bf38324419af5537614112bf8f6b73259d",
+    "rerun_npz_sha": "0bfe80a3314c9c542f543d50cb87b0bf38324419af5537614112bf8f6b73259d",
+    "bytes_exact": true,
+    "array_digest": "5848c7fc84b8d8ddba016c5d04792284713c6f6fb73ec56864fc2bed89fce005"
+  },
+  {
+    "case": "pod-cpu-hog/catalogue/1",
+    "system": "ss",
+    "view": "small",
+    "original_npz_sha": "29b3d6a909dfb67c078cd08f0e6fd1c31a5d03f3ab7ef99ac9c038572c896a46",
+    "rerun_npz_sha": "29b3d6a909dfb67c078cd08f0e6fd1c31a5d03f3ab7ef99ac9c038572c896a46",
+    "bytes_exact": true,
+    "array_digest": "777fd9e179203cd08eada7fb27b5d5f153bc42a1c354e3cac86f4f7664baa0c2"
+  },
+  {
+    "case": "pod-cpu-hog/catalogue/1",
+    "system": "ss",
+    "view": "medium",
+    "original_npz_sha": "1023b23257efd224267c216acd833bf3f34717466219640a624a4d5619c2e011",
+    "rerun_npz_sha": "1023b23257efd224267c216acd833bf3f34717466219640a624a4d5619c2e011",
+    "bytes_exact": true,
+    "array_digest": "01591ee105cb3f59fcffd8f46bbb480372ebd0f7371cc093f35c3d0c6ea58001"
+  },
+  {
+    "case": "pod-cpu-hog/catalogue/1",
+    "system": "ss",
+    "view": "shared",
+    "original_npz_sha": "45eb42ea6c30c844a097be9f288ac844e6a06af7f820de0d589f43c2d5d4a5a9",
+    "rerun_npz_sha": "45eb42ea6c30c844a097be9f288ac844e6a06af7f820de0d589f43c2d5d4a5a9",
+    "bytes_exact": true,
+    "array_digest": "2e99d66d83632f761836ddb9151088976240bd62ed058290adb5920c09589cc2"
+  },
+  {
+    "case": "pod-cpu-hog/catalogue/2",
+    "system": "ss",
+    "view": "small",
+    "original_npz_sha": "58b43d835e15c8e29d44c17c22e722aa371b4e43786711ea34b67039f9e0a811",
+    "rerun_npz_sha": "58b43d835e15c8e29d44c17c22e722aa371b4e43786711ea34b67039f9e0a811",
+    "bytes_exact": true,
+    "array_digest": "8d36008a0317ee8299a76d2be1f7d84addb27905f81fe4c81d8c31013349f30f"
+  },
+  {
+    "case": "pod-cpu-hog/catalogue/2",
+    "system": "ss",
+    "view": "medium",
+    "original_npz_sha": "71ee914b9c617e18574cabe2732ba9e89a43c0abbbdf5c8e5f15ad953257e1d4",
+    "rerun_npz_sha": "71ee914b9c617e18574cabe2732ba9e89a43c0abbbdf5c8e5f15ad953257e1d4",
+    "bytes_exact": true,
+    "array_digest": "458cbb5696121d14164db5c707114be4dc1e6616adc5f21261fc80f0ba0c5742"
+  },
+  {
+    "case": "pod-cpu-hog/catalogue/2",
+    "system": "ss",
+    "view": "shared",
+    "original_npz_sha": "360288a7832072e5d937a885b887477a0593c928fe956c021ec1fd7c8e85d6c9",
+    "rerun_npz_sha": "360288a7832072e5d937a885b887477a0593c928fe956c021ec1fd7c8e85d6c9",
+    "bytes_exact": true,
+    "array_digest": "647158261e99784b2ec3148655fec449ab5243fb46f493c2542a454a58725022"
+  },
+  {
+    "case": "pod-cpu-hog/catalogue/3",
+    "system": "ss",
+    "view": "small",
+    "original_npz_sha": "3cb1876f55e6deb54d76d2e1acf9b6af48871116d1b31cb9f8d91004236b47a2",
+    "rerun_npz_sha": "3cb1876f55e6deb54d76d2e1acf9b6af48871116d1b31cb9f8d91004236b47a2",
+    "bytes_exact": true,
+    "array_digest": "4d367f7f56aafd58542a22b3cc0d64a25a1f2d86ef7efd05fa08b4ae10aa5f7d"
+  },
+  {
+    "case": "pod-cpu-hog/catalogue/3",
+    "system": "ss",
+    "view": "medium",
+    "original_npz_sha": "4800aee14b2dbf7cdae7bfbac3fcb8bd61ef894d36d43ba144f5856de407c9cd",
+    "rerun_npz_sha": "4800aee14b2dbf7cdae7bfbac3fcb8bd61ef894d36d43ba144f5856de407c9cd",
+    "bytes_exact": true,
+    "array_digest": "cb509f2b8b4d68d9f549dcce8648ca552347b15c3d87aef4355f4e094816dc05"
+  },
+  {
+    "case": "pod-cpu-hog/catalogue/3",
+    "system": "ss",
+    "view": "shared",
+    "original_npz_sha": "c31107cb35124a1776026c53b284a361958a2d7d3293a1e7ef2de5dd33311e7f",
+    "rerun_npz_sha": "c31107cb35124a1776026c53b284a361958a2d7d3293a1e7ef2de5dd33311e7f",
+    "bytes_exact": true,
+    "array_digest": "09b35c30b9a2fc166922fbf7a87de3347d3be682ef7e0bd780ce746701a7d580"
+  },
+  {
+    "case": "pod-cpu-hog/catalogue/4",
+    "system": "ss",
+    "view": "small",
+    "original_npz_sha": "b1bf1dbc2413634f16edb0c3dddb1a88d3b807d7c76d4c9aaaf7cbcd69990327",
+    "rerun_npz_sha": "b1bf1dbc2413634f16edb0c3dddb1a88d3b807d7c76d4c9aaaf7cbcd69990327",
+    "bytes_exact": true,
+    "array_digest": "89936a1cebdf92dab8ceeb0ee40dc654a88b01e742b8788dbf3398f3759dab91"
+  },
+  {
+    "case": "pod-cpu-hog/catalogue/4",
+    "system": "ss",
+    "view": "medium",
+    "original_npz_sha": "8916c5120230c674f992659714e00806f3b81c89a5d57c77ab23fba7c116c5ae",
+    "rerun_npz_sha": "8916c5120230c674f992659714e00806f3b81c89a5d57c77ab23fba7c116c5ae",
+    "bytes_exact": true,
+    "array_digest": "256967b8de703e0c1c336ea647d7364d2f1486f2da37da2d97c5dca602f89fea"
+  },
+  {
+    "case": "pod-cpu-hog/catalogue/4",
+    "system": "ss",
+    "view": "shared",
+    "original_npz_sha": "ce62b0fae817ea8779665d024bb75c03c791d1f72d4cc907f1b6cdde833d1e9a",
+    "rerun_npz_sha": "ce62b0fae817ea8779665d024bb75c03c791d1f72d4cc907f1b6cdde833d1e9a",
+    "bytes_exact": true,
+    "array_digest": "becc0d16996bb6f71c55b8eebbbd71aadc2dd9ec102d4d44e7e094d95049f338"
+  },
+  {
+    "case": "pod-cpu-hog/orders-db/0",
+    "system": "ss",
+    "view": "small",
+    "original_npz_sha": "8dd8dbe4716b6b535a759f990516aa669b36da0e257169580b495f77ef1d23dd",
+    "rerun_npz_sha": "8dd8dbe4716b6b535a759f990516aa669b36da0e257169580b495f77ef1d23dd",
+    "bytes_exact": true,
+    "array_digest": "f325b310258facb856ea70d97bfb81cacbc2af15c080abb0904bfce65e0fcfab"
+  },
+  {
+    "case": "pod-cpu-hog/orders-db/0",
+    "system": "ss",
+    "view": "medium",
+    "original_npz_sha": "7543a1ecee76d9ab709ae793a2dc035b0943b08c3f38dfc65d3ce832c7d54d10",
+    "rerun_npz_sha": "7543a1ecee76d9ab709ae793a2dc035b0943b08c3f38dfc65d3ce832c7d54d10",
+    "bytes_exact": true,
+    "array_digest": "d6b5de58a727c34af2ab0295b276116a1cca748c222201f72638b4319bee6a66"
+  },
+  {
+    "case": "pod-cpu-hog/orders-db/0",
+    "system": "ss",
+    "view": "shared",
+    "original_npz_sha": "6e9b0e40de9e2c46e432903a53a94c4b23795e897a2e546565f7d9dd6da5c232",
+    "rerun_npz_sha": "6e9b0e40de9e2c46e432903a53a94c4b23795e897a2e546565f7d9dd6da5c232",
+    "bytes_exact": true,
+    "array_digest": "cda45c3113eaa643e24d9e86f20dc56bbdc93c7dd343d395d0fb6934a1af3a59"
+  },
+  {
+    "case": "pod-cpu-hog/orders-db/1",
+    "system": "ss",
+    "view": "small",
+    "original_npz_sha": "f972b3e6eeb6326dd432fc60ae35f3367d456fdc6344b0eecaeb8810d70e6c21",
+    "rerun_npz_sha": "f972b3e6eeb6326dd432fc60ae35f3367d456fdc6344b0eecaeb8810d70e6c21",
+    "bytes_exact": true,
+    "array_digest": "2a37c2578be90c0aa80941d2ca46dc3acb58e42781d6b353abde7c44a55951cf"
+  },
+  {
+    "case": "pod-cpu-hog/orders-db/1",
+    "system": "ss",
+    "view": "medium",
+    "original_npz_sha": "8f0960afb83c08e4278c92d738fbaffa5aacdd8893079d308d187d516b0ce80f",
+    "rerun_npz_sha": "8f0960afb83c08e4278c92d738fbaffa5aacdd8893079d308d187d516b0ce80f",
+    "bytes_exact": true,
+    "array_digest": "4329a9c6940c6cfce01361a3ceffe041c3a14c8e73d756dfb5ae44550f1f85c0"
+  },
+  {
+    "case": "pod-cpu-hog/orders-db/1",
+    "system": "ss",
+    "view": "shared",
+    "original_npz_sha": "c56408ca06ca33c1a34c5b772f1f6b12dcb16c05aa74c36dfcebbcde8fc9d1c6",
+    "rerun_npz_sha": "c56408ca06ca33c1a34c5b772f1f6b12dcb16c05aa74c36dfcebbcde8fc9d1c6",
+    "bytes_exact": true,
+    "array_digest": "a1dba1bef72c152819dad4569ae26b706eef7082183b6cda3a8fae22a2032a52"
+  },
+  {
+    "case": "pod-cpu-hog/orders-db/2",
+    "system": "ss",
+    "view": "small",
+    "original_npz_sha": "47387b8fa43027018e45dada6622160f95757002708be0f4d4e0d55e45c0958d",
+    "rerun_npz_sha": "47387b8fa43027018e45dada6622160f95757002708be0f4d4e0d55e45c0958d",
+    "bytes_exact": true,
+    "array_digest": "d9f84138d7764df21d4c0e20cf7b14c5036f0598b614a747a244df13815da909"
+  },
+  {
+    "case": "pod-cpu-hog/orders-db/2",
+    "system": "ss",
+    "view": "medium",
+    "original_npz_sha": "07b0760a54a18068780a5acc640d1f998f8ba0485e4acee32a170964c68d1041",
+    "rerun_npz_sha": "07b0760a54a18068780a5acc640d1f998f8ba0485e4acee32a170964c68d1041",
+    "bytes_exact": true,
+    "array_digest": "e03efff95c9502de100a4908970056a94107257a036332b3562e7311583bfa36"
+  },
+  {
+    "case": "pod-cpu-hog/orders-db/2",
+    "system": "ss",
+    "view": "shared",
+    "original_npz_sha": "08095e605e40f53271b18bfe2333eeb3d3b685f52b645505bbdb161b931262ff",
+    "rerun_npz_sha": "08095e605e40f53271b18bfe2333eeb3d3b685f52b645505bbdb161b931262ff",
+    "bytes_exact": true,
+    "array_digest": "737c4ee8172d11ec6961b42c74f551f4abc8f1d5d3ea6cd13891e91373ad97d8"
+  },
+  {
+    "case": "pod-cpu-hog/orders-db/3",
+    "system": "ss",
+    "view": "small",
+    "original_npz_sha": "d58232b09f66526367d9a483bf85f528a10aa88be8333c68d186e571d8f8ee75",
+    "rerun_npz_sha": "d58232b09f66526367d9a483bf85f528a10aa88be8333c68d186e571d8f8ee75",
+    "bytes_exact": true,
+    "array_digest": "668a9884148872b96f10ddcfee84394e1d3abf247068382509b34547dcec9045"
+  },
+  {
+    "case": "pod-cpu-hog/orders-db/3",
+    "system": "ss",
+    "view": "medium",
+    "original_npz_sha": "019e430e0905203e0438b57f8db01ddd7d4c3e6ed9a539bef730e995845cd624",
+    "rerun_npz_sha": "019e430e0905203e0438b57f8db01ddd7d4c3e6ed9a539bef730e995845cd624",
+    "bytes_exact": true,
+    "array_digest": "9db0c5f5938b54c0d08ec9cd26df9d961463b516521c5a61a0c58a75ff3a6ca4"
+  },
+  {
+    "case": "pod-cpu-hog/orders-db/3",
+    "system": "ss",
+    "view": "shared",
+    "original_npz_sha": "a925e9d549f76ce8b4feaeaf3a08e2f9d4ba236acc4cafd97b3cf6291481b7ef",
+    "rerun_npz_sha": "a925e9d549f76ce8b4feaeaf3a08e2f9d4ba236acc4cafd97b3cf6291481b7ef",
+    "bytes_exact": true,
+    "array_digest": "907c28032f43680d5f77a2c348bb9d2d65e90ee3921693e7f913f0a08d3e0f87"
+  },
+  {
+    "case": "pod-cpu-hog/orders-db/4",
+    "system": "ss",
+    "view": "small",
+    "original_npz_sha": "2e7bef955da0390b5cfd0f902fd66b91b48d5b64945e13a28c9221199d84d69f",
+    "rerun_npz_sha": "2e7bef955da0390b5cfd0f902fd66b91b48d5b64945e13a28c9221199d84d69f",
+    "bytes_exact": true,
+    "array_digest": "d1ab37819a68a83dade1f16a515de2e063a796aeb7843a3a3765d1235e547372"
+  },
+  {
+    "case": "pod-cpu-hog/orders-db/4",
+    "system": "ss",
+    "view": "medium",
+    "original_npz_sha": "bbec7641a2ab6003abfd950d2d8ef3acd8c540bea83a75998b811db758a75081",
+    "rerun_npz_sha": "bbec7641a2ab6003abfd950d2d8ef3acd8c540bea83a75998b811db758a75081",
+    "bytes_exact": true,
+    "array_digest": "1b41618fe6c40e2b5f555da190fadc71913c8973fbde52428530e3bc08b7e346"
+  },
+  {
+    "case": "pod-cpu-hog/orders-db/4",
+    "system": "ss",
+    "view": "shared",
+    "original_npz_sha": "12c22f64eadd0450d66f196da9275c29a16b5e64b44283635837014e8389d35f",
+    "rerun_npz_sha": "12c22f64eadd0450d66f196da9275c29a16b5e64b44283635837014e8389d35f",
+    "bytes_exact": true,
+    "array_digest": "24c244921c91c6272b059c846ad08a2f08257b8bb2a0f3569e11df4e400c3fd7"
+  },
+  {
+    "case": "pod-cpu-hog/orders/0",
+    "system": "ss",
+    "view": "small",
+    "original_npz_sha": "add6f2d7b2fc02fe9f8dc38b5cf6a36a16661b1f236f4127c4a31487e2a2cd5e",
+    "rerun_npz_sha": "add6f2d7b2fc02fe9f8dc38b5cf6a36a16661b1f236f4127c4a31487e2a2cd5e",
+    "bytes_exact": true,
+    "array_digest": "e32b466f70ab811cd0e00ad1a6b645033b0e4676ca1512fd6063079a06a1dbec"
+  },
+  {
+    "case": "pod-cpu-hog/orders/0",
+    "system": "ss",
+    "view": "medium",
+    "original_npz_sha": "84a18cd65e9caa0f774b311f80af0c3a2992dc723d78123859d2b5be4ee91cc0",
+    "rerun_npz_sha": "84a18cd65e9caa0f774b311f80af0c3a2992dc723d78123859d2b5be4ee91cc0",
+    "bytes_exact": true,
+    "array_digest": "dc84a585c6cd984d1644eece894c8626b595196c9293f1e29a35415d01c61c66"
+  },
+  {
+    "case": "pod-cpu-hog/orders/0",
+    "system": "ss",
+    "view": "shared",
+    "original_npz_sha": "284f01cdc59c25c40a542aecef9f0f42fb84ee5bb170c906d92b7364243a7a0b",
+    "rerun_npz_sha": "284f01cdc59c25c40a542aecef9f0f42fb84ee5bb170c906d92b7364243a7a0b",
+    "bytes_exact": true,
+    "array_digest": "c5e233b247fb71e243a554959fa1ffb5352624e9b10516fdcb13ccbc2e49be6c"
+  },
+  {
+    "case": "pod-cpu-hog/orders/1",
+    "system": "ss",
+    "view": "small",
+    "original_npz_sha": "ad5a0251a0d0b5ea5755d6004393a2bc3a6fcf60d7fc67c3a92db9f3bced1e3b",
+    "rerun_npz_sha": "ad5a0251a0d0b5ea5755d6004393a2bc3a6fcf60d7fc67c3a92db9f3bced1e3b",
+    "bytes_exact": true,
+    "array_digest": "4e957c609358156e28a8c8a0c8e3cc109b28d69b0d8f0cd257b0eb11775aa8f5"
+  },
+  {
+    "case": "pod-cpu-hog/orders/1",
+    "system": "ss",
+    "view": "medium",
+    "original_npz_sha": "f76c0a7241c0bbdff4836f1fff61f94e3fbfe5728962e2870a7afc504eb0f6e7",
+    "rerun_npz_sha": "f76c0a7241c0bbdff4836f1fff61f94e3fbfe5728962e2870a7afc504eb0f6e7",
+    "bytes_exact": true,
+    "array_digest": "f7937dce0abbc1df9db5ca1dad06a96863444fcbc7dee0bbc43403b56075d9a7"
+  },
+  {
+    "case": "pod-cpu-hog/orders/1",
+    "system": "ss",
+    "view": "shared",
+    "original_npz_sha": "6d508bd802c8b8274da9dea2533449e38e3d04303eb4b5becddff978a4e59752",
+    "rerun_npz_sha": "6d508bd802c8b8274da9dea2533449e38e3d04303eb4b5becddff978a4e59752",
+    "bytes_exact": true,
+    "array_digest": "d524109aa2551faafd566f2f47bd8878d2940d3dfed36c6d7aa52f95124c73d7"
+  },
+  {
+    "case": "pod-cpu-hog/orders/2",
+    "system": "ss",
+    "view": "small",
+    "original_npz_sha": "e8c31afa8ac81156145a50a72199bc139f002c8d0f73290a6757bee4ffc90fa6",
+    "rerun_npz_sha": "e8c31afa8ac81156145a50a72199bc139f002c8d0f73290a6757bee4ffc90fa6",
+    "bytes_exact": true,
+    "array_digest": "22f79068ce11dde0d3eb9ecc1227a38b9807b857cb54dfe4883d0e4d648320da"
+  },
+  {
+    "case": "pod-cpu-hog/orders/2",
+    "system": "ss",
+    "view": "medium",
+    "original_npz_sha": "afd6596fc995a8ff6a1f4d31a6f6f528aa88e102f91da9b517053c74afe3d099",
+    "rerun_npz_sha": "afd6596fc995a8ff6a1f4d31a6f6f528aa88e102f91da9b517053c74afe3d099",
+    "bytes_exact": true,
+    "array_digest": "3dde4d25cd8579d10adc7da2e7cb58c3f27a01a2122b21a350b0168b14c7c32b"
+  },
+  {
+    "case": "pod-cpu-hog/orders/2",
+    "system": "ss",
+    "view": "shared",
+    "original_npz_sha": "76437738e2e1daa897182278b81d40bac8c481aa150f3f3ad313c27235281ddd",
+    "rerun_npz_sha": "76437738e2e1daa897182278b81d40bac8c481aa150f3f3ad313c27235281ddd",
+    "bytes_exact": true,
+    "array_digest": "c2cb7dd6c55f9da7b89f07354007e9a2440265621bf866b4ded03afc83f72d42"
+  },
+  {
+    "case": "pod-cpu-hog/orders/3",
+    "system": "ss",
+    "view": "small",
+    "original_npz_sha": "efaaf40104ba1ad944d818f144703038cfc4371d5f9207b3d8327b65692bb605",
+    "rerun_npz_sha": "efaaf40104ba1ad944d818f144703038cfc4371d5f9207b3d8327b65692bb605",
+    "bytes_exact": true,
+    "array_digest": "0fde75e5f4fba26b88a823883742cdb34e3e0d104f6021dcf62a51c59eddb1ad"
+  },
+  {
+    "case": "pod-cpu-hog/orders/3",
+    "system": "ss",
+    "view": "medium",
+    "original_npz_sha": "72bbf67bd1aa5b6628dcb88bf7ccb348d1276db21ef67288f11f1cc81210f3a5",
+    "rerun_npz_sha": "72bbf67bd1aa5b6628dcb88bf7ccb348d1276db21ef67288f11f1cc81210f3a5",
+    "bytes_exact": true,
+    "array_digest": "fb1b65f2a68ad9492fe9f70f910cb8b8e9895f383ef92ed1991d4bfc7b5659c9"
+  },
+  {
+    "case": "pod-cpu-hog/orders/3",
+    "system": "ss",
+    "view": "shared",
+    "original_npz_sha": "11051f4c0ab6f2faf8a2a6c3a87c4d15ebdb6d1e40781efeedc130ac8e42dfe5",
+    "rerun_npz_sha": "11051f4c0ab6f2faf8a2a6c3a87c4d15ebdb6d1e40781efeedc130ac8e42dfe5",
+    "bytes_exact": true,
+    "array_digest": "fc0014ef5ba1325b7dd84bf93c28587cd781ac1d3d08e6eee0d43bb7337c5e85"
+  },
+  {
+    "case": "pod-cpu-hog/orders/4",
+    "system": "ss",
+    "view": "small",
+    "original_npz_sha": "42d047a8d2c45c89f0868b7975d7ed868251119f8629e88b589972f3ab28dbf7",
+    "rerun_npz_sha": "42d047a8d2c45c89f0868b7975d7ed868251119f8629e88b589972f3ab28dbf7",
+    "bytes_exact": true,
+    "array_digest": "78051254aaa829e439c7c9bc99ea85486708b7d3219e7e1ea04d0be2bc5550c8"
+  },
+  {
+    "case": "pod-cpu-hog/orders/4",
+    "system": "ss",
+    "view": "medium",
+    "original_npz_sha": "41eaf0077ce7833271aa3ad0ed700e92ccda21d559a64779a891d8209acb48a5",
+    "rerun_npz_sha": "41eaf0077ce7833271aa3ad0ed700e92ccda21d559a64779a891d8209acb48a5",
+    "bytes_exact": true,
+    "array_digest": "474dcfa52f99b9aea230ee5667acd39d8db1324c4421caa328656d1f83223c2f"
+  },
+  {
+    "case": "pod-cpu-hog/orders/4",
+    "system": "ss",
+    "view": "shared",
+    "original_npz_sha": "5d113288e01d218e14f1dfe51d116fb989ff28323c528c9fe36af85ef1cbd321",
+    "rerun_npz_sha": "5d113288e01d218e14f1dfe51d116fb989ff28323c528c9fe36af85ef1cbd321",
+    "bytes_exact": true,
+    "array_digest": "dff7540e8ea0b7ea24a403e83c0d102317eecc03bfe1a22eb8d1f7a973f0627e"
+  },
+  {
+    "case": "pod-cpu-hog/user-db/0",
+    "system": "ss",
+    "view": "small",
+    "original_npz_sha": "ec8b9c6dfcc83ec3b1b7659475a54c3237e8834b47916487e11b9220c2340c16",
+    "rerun_npz_sha": "ec8b9c6dfcc83ec3b1b7659475a54c3237e8834b47916487e11b9220c2340c16",
+    "bytes_exact": true,
+    "array_digest": "f2bc37e45e870b8ebe1d6960ba219a18369f9284213a3a8ef4d68b5587692044"
+  },
+  {
+    "case": "pod-cpu-hog/user-db/0",
+    "system": "ss",
+    "view": "medium",
+    "original_npz_sha": "744fd4a69142ae9f7d36d212042ced9785b8d5b147640ee4fc570dba589c61d5",
+    "rerun_npz_sha": "744fd4a69142ae9f7d36d212042ced9785b8d5b147640ee4fc570dba589c61d5",
+    "bytes_exact": true,
+    "array_digest": "c975c50c0d1d848ed9a06ef095e63aea2465f0409bb57f13f61008da574e66fc"
+  },
+  {
+    "case": "pod-cpu-hog/user-db/0",
+    "system": "ss",
+    "view": "shared",
+    "original_npz_sha": "a3de68ae24c44c812d7a5987b6433f6bdbb7fc5defda8f29fc971a99e15212ac",
+    "rerun_npz_sha": "a3de68ae24c44c812d7a5987b6433f6bdbb7fc5defda8f29fc971a99e15212ac",
+    "bytes_exact": true,
+    "array_digest": "181f318f69c11461a354fb5eeac6d7d6a144378929953be6d5143df9b6bbf826"
+  },
+  {
+    "case": "pod-cpu-hog/user-db/1",
+    "system": "ss",
+    "view": "small",
+    "original_npz_sha": "e1e3c593f526015df9491786727d91212135970567eb75f7ec13e9f66052e636",
+    "rerun_npz_sha": "e1e3c593f526015df9491786727d91212135970567eb75f7ec13e9f66052e636",
+    "bytes_exact": true,
+    "array_digest": "b98a1c2239d04151a55f513548b447e8bbb624b563e45081434bb6727e15fea4"
+  },
+  {
+    "case": "pod-cpu-hog/user-db/1",
+    "system": "ss",
+    "view": "medium",
+    "original_npz_sha": "9868c81b5749c9bca0c6ea43323dbe1f66616391aadc39ea8e4f4ca71211ed5f",
+    "rerun_npz_sha": "9868c81b5749c9bca0c6ea43323dbe1f66616391aadc39ea8e4f4ca71211ed5f",
+    "bytes_exact": true,
+    "array_digest": "846e4211b378024438f5968248c02c7aa6ed1c5de2276e91670d35a5eaf93a1a"
+  },
+  {
+    "case": "pod-cpu-hog/user-db/1",
+    "system": "ss",
+    "view": "shared",
+    "original_npz_sha": "33acfbe39ecc200a8fea1be7824a2877d61a3c25ca9092adf5e8755dedec5a6c",
+    "rerun_npz_sha": "33acfbe39ecc200a8fea1be7824a2877d61a3c25ca9092adf5e8755dedec5a6c",
+    "bytes_exact": true,
+    "array_digest": "28c2fd4f10dbe112b0168bcd640d683222d6c305e8e98b4fb2deae0e1e6cfe83"
+  },
+  {
+    "case": "pod-cpu-hog/user-db/2",
+    "system": "ss",
+    "view": "small",
+    "original_npz_sha": "49bd6b09764cb4f49a8d538b92c3e474b01799e53d1808ffcd337ed928642615",
+    "rerun_npz_sha": "49bd6b09764cb4f49a8d538b92c3e474b01799e53d1808ffcd337ed928642615",
+    "bytes_exact": true,
+    "array_digest": "721856976e2a86885ce84bee854e6f1d6509414ca12afcfbc2b91332aeacb66b"
+  },
+  {
+    "case": "pod-cpu-hog/user-db/2",
+    "system": "ss",
+    "view": "medium",
+    "original_npz_sha": "26b2105e3efb23731f783b52b9d7dde02fc60d8e15cde1efdd6e6f6cfbad466b",
+    "rerun_npz_sha": "26b2105e3efb23731f783b52b9d7dde02fc60d8e15cde1efdd6e6f6cfbad466b",
+    "bytes_exact": true,
+    "array_digest": "a387229f79cf39fbcdfa7e2fba06b7ac155a2fd3aea424a1b8d2cfff37e06f64"
+  },
+  {
+    "case": "pod-cpu-hog/user-db/2",
+    "system": "ss",
+    "view": "shared",
+    "original_npz_sha": "e40867ee236ebe4a0d7a3876ff3691dcb765db8734e45f353a46f213e571ad8f",
+    "rerun_npz_sha": "e40867ee236ebe4a0d7a3876ff3691dcb765db8734e45f353a46f213e571ad8f",
+    "bytes_exact": true,
+    "array_digest": "eac735452ea398d9d5d3c95a5035013109592977b9d99947d0c91e4b59daac13"
+  },
+  {
+    "case": "pod-cpu-hog/user-db/3",
+    "system": "ss",
+    "view": "small",
+    "original_npz_sha": "5fffa43650f23af5ffccf29fc064644575c0502a247fb81b9fdaebb31ea95a3a",
+    "rerun_npz_sha": "5fffa43650f23af5ffccf29fc064644575c0502a247fb81b9fdaebb31ea95a3a",
+    "bytes_exact": true,
+    "array_digest": "4e9c7d6489d58e40ef4525d24950a1364b3e530367d02e09cb1a91ee5ba93cd9"
+  },
+  {
+    "case": "pod-cpu-hog/user-db/3",
+    "system": "ss",
+    "view": "medium",
+    "original_npz_sha": "4811ee14b5ba532f0cf74360be6569a1c88eb6bd30fa37f9767befce8344f2b0",
+    "rerun_npz_sha": "4811ee14b5ba532f0cf74360be6569a1c88eb6bd30fa37f9767befce8344f2b0",
+    "bytes_exact": true,
+    "array_digest": "9c07413cca22106cdd90c718d501ac9aebc341e2c0b6df5c9aabbe84b9bed43b"
+  },
+  {
+    "case": "pod-cpu-hog/user-db/3",
+    "system": "ss",
+    "view": "shared",
+    "original_npz_sha": "5f88b0cdc0480b8d92ff20af623e867639ed59412b331c17b6b9152b8c33fd09",
+    "rerun_npz_sha": "5f88b0cdc0480b8d92ff20af623e867639ed59412b331c17b6b9152b8c33fd09",
+    "bytes_exact": true,
+    "array_digest": "b2e9bd637228c27d815e422cb1784ca7734db792828c22820e3a3d5bcbb06c8a"
+  },
+  {
+    "case": "pod-cpu-hog/user-db/4",
+    "system": "ss",
+    "view": "small",
+    "original_npz_sha": "d0714f2d6a7f53ffdce4723f4d11db2d0be9830682bc619594375bbf08b4ac29",
+    "rerun_npz_sha": "d0714f2d6a7f53ffdce4723f4d11db2d0be9830682bc619594375bbf08b4ac29",
+    "bytes_exact": true,
+    "array_digest": "ca74e8e77d1f12b5eff289e7ff53f6d817c5a20facbf0cd79fa0d63241b970b0"
+  },
+  {
+    "case": "pod-cpu-hog/user-db/4",
+    "system": "ss",
+    "view": "medium",
+    "original_npz_sha": "24d56ba86f064fe8ef4d39bb18bc55c5faa546b54fa751e509a3bfef22ec1c3f",
+    "rerun_npz_sha": "24d56ba86f064fe8ef4d39bb18bc55c5faa546b54fa751e509a3bfef22ec1c3f",
+    "bytes_exact": true,
+    "array_digest": "06464ea4470f4b68c62b6b658921d13cf7e4dadc41690e0d40d3e58a57c45a13"
+  },
+  {
+    "case": "pod-cpu-hog/user-db/4",
+    "system": "ss",
+    "view": "shared",
+    "original_npz_sha": "495e1ef1594dd9b1682c1f280dd53fccb66d465e39a213ad6a54a178ff31e6ec",
+    "rerun_npz_sha": "495e1ef1594dd9b1682c1f280dd53fccb66d465e39a213ad6a54a178ff31e6ec",
+    "bytes_exact": true,
+    "array_digest": "5c4d0e2d6d8953832f01d8754018b439359837ae393fbfa1decb83f110a37609"
+  },
+  {
+    "case": "pod-cpu-hog/user/0",
+    "system": "ss",
+    "view": "small",
+    "original_npz_sha": "b5f6795907cbb87a1a5ce0a595d52a2fb1018ee17b8facebcb4e5009a6ca0685",
+    "rerun_npz_sha": "b5f6795907cbb87a1a5ce0a595d52a2fb1018ee17b8facebcb4e5009a6ca0685",
+    "bytes_exact": true,
+    "array_digest": "9e5c77b41256d8c2a64351bac5ccecd77aa70e313b05bfa0580d5e72698f94f0"
+  },
+  {
+    "case": "pod-cpu-hog/user/0",
+    "system": "ss",
+    "view": "medium",
+    "original_npz_sha": "22af147d820cb61ffce9b93bf48221f7e007d9adda0c695bdea2e7a47a4e995e",
+    "rerun_npz_sha": "22af147d820cb61ffce9b93bf48221f7e007d9adda0c695bdea2e7a47a4e995e",
+    "bytes_exact": true,
+    "array_digest": "e50c0a9a1a2b2653b1fcd2c562a24708b4b80dd17f4cef5472b4a2b593b083de"
+  },
+  {
+    "case": "pod-cpu-hog/user/0",
+    "system": "ss",
+    "view": "shared",
+    "original_npz_sha": "8a0d9e886f53f453ad9a25e1ca4a8b6617cfd9c2eb2cb65953498982de22245d",
+    "rerun_npz_sha": "8a0d9e886f53f453ad9a25e1ca4a8b6617cfd9c2eb2cb65953498982de22245d",
+    "bytes_exact": true,
+    "array_digest": "b88ed988c5ad45c45d95faa2b70f737577ca962985c8d2302b31ef3e840f7949"
+  },
+  {
+    "case": "pod-cpu-hog/user/1",
+    "system": "ss",
+    "view": "small",
+    "original_npz_sha": "cd893643b2f757d288c95f9a6d8836cf1ab66667e5af1136377d6e8d9b0ed57c",
+    "rerun_npz_sha": "cd893643b2f757d288c95f9a6d8836cf1ab66667e5af1136377d6e8d9b0ed57c",
+    "bytes_exact": true,
+    "array_digest": "31744cc792bd9569bc72850bd23ec0b1275bd6492b8e26dfd47da325ed92f5e1"
+  },
+  {
+    "case": "pod-cpu-hog/user/1",
+    "system": "ss",
+    "view": "medium",
+    "original_npz_sha": "c36e0428bd64d41d7746bc542c90c062bb05d0efc4b02ee9ad313dc0ebb8ec53",
+    "rerun_npz_sha": "c36e0428bd64d41d7746bc542c90c062bb05d0efc4b02ee9ad313dc0ebb8ec53",
+    "bytes_exact": true,
+    "array_digest": "d9e32e1fadd1b28f032f095a21491640df8841ca1fc2539e0a44d1a042822a9f"
+  },
+  {
+    "case": "pod-cpu-hog/user/1",
+    "system": "ss",
+    "view": "shared",
+    "original_npz_sha": "bf6f63ead72ea813c75262b413ff879d1896d85fdc5505bf3f9f79a50730bcf8",
+    "rerun_npz_sha": "bf6f63ead72ea813c75262b413ff879d1896d85fdc5505bf3f9f79a50730bcf8",
+    "bytes_exact": true,
+    "array_digest": "635ae29e7c3ecf9da1c53a8a7a4032b4f8a604b99e306eb22861dd73dde1ea2c"
+  },
+  {
+    "case": "pod-cpu-hog/user/2",
+    "system": "ss",
+    "view": "small",
+    "original_npz_sha": "fbe9781d638cd3f01872639ab8c2fcda106e4c29a67d1cfb8a76c6ecf078c310",
+    "rerun_npz_sha": "fbe9781d638cd3f01872639ab8c2fcda106e4c29a67d1cfb8a76c6ecf078c310",
+    "bytes_exact": true,
+    "array_digest": "2ade76717242cbebd3ce839842f919863c7726599153a47f0d18722c5cfcf9e3"
+  },
+  {
+    "case": "pod-cpu-hog/user/2",
+    "system": "ss",
+    "view": "medium",
+    "original_npz_sha": "3c38028f216f51157210d21739d6f13e15ff88c87f4108df625c4d4145376178",
+    "rerun_npz_sha": "3c38028f216f51157210d21739d6f13e15ff88c87f4108df625c4d4145376178",
+    "bytes_exact": true,
+    "array_digest": "ee068ad60aa634a980ed2423410eb52fbd66680aa30f109725c0205d9baafb46"
+  },
+  {
+    "case": "pod-cpu-hog/user/2",
+    "system": "ss",
+    "view": "shared",
+    "original_npz_sha": "6d10dfb85ce4c147dc18ecc74613051f622d7f49a5bb660610d678c3ee3f82ac",
+    "rerun_npz_sha": "6d10dfb85ce4c147dc18ecc74613051f622d7f49a5bb660610d678c3ee3f82ac",
+    "bytes_exact": true,
+    "array_digest": "77f044fe71ae849bf3d0230602d9a5f8737ac5dda5cfbbad15eec2417c61225d"
+  },
+  {
+    "case": "pod-cpu-hog/user/3",
+    "system": "ss",
+    "view": "small",
+    "original_npz_sha": "54f2972f3750f4b6caa4afe0f9e6be1bc1159377d241889925070eeded038627",
+    "rerun_npz_sha": "54f2972f3750f4b6caa4afe0f9e6be1bc1159377d241889925070eeded038627",
+    "bytes_exact": true,
+    "array_digest": "5667a0ea9518b985e2d8fe443ca5a09fc60c0599214d8108fd60c85d76dca18e"
+  },
+  {
+    "case": "pod-cpu-hog/user/3",
+    "system": "ss",
+    "view": "medium",
+    "original_npz_sha": "2f68e47d03d0789c62c1bfa17ada2b081e5f3322eccb55bdcd541a85980b31a5",
+    "rerun_npz_sha": "2f68e47d03d0789c62c1bfa17ada2b081e5f3322eccb55bdcd541a85980b31a5",
+    "bytes_exact": true,
+    "array_digest": "12ee197a32ef312f5659a3d54aa6cab376cedfbee46a3e569d452a0fde3049f6"
+  },
+  {
+    "case": "pod-cpu-hog/user/3",
+    "system": "ss",
+    "view": "shared",
+    "original_npz_sha": "65a5b0f21918a33a582ef0e955661f07dfcf95f4941c2960688b34f9870520f6",
+    "rerun_npz_sha": "65a5b0f21918a33a582ef0e955661f07dfcf95f4941c2960688b34f9870520f6",
+    "bytes_exact": true,
+    "array_digest": "5b372183701b05ea70887177c0ffe00d3d1a95af66d91eb19860993cdd4e5b3f"
+  },
+  {
+    "case": "pod-cpu-hog/user/4",
+    "system": "ss",
+    "view": "small",
+    "original_npz_sha": "7e04f6305ead7e38ac5e58777ae69a0420936c00bcc41dd3ddc7cbb3ef87a0e5",
+    "rerun_npz_sha": "7e04f6305ead7e38ac5e58777ae69a0420936c00bcc41dd3ddc7cbb3ef87a0e5",
+    "bytes_exact": true,
+    "array_digest": "c273bb0a7e1e1a18534cd9a2e2d1f694908c1931f74501219d87ebc919c8b9c7"
+  },
+  {
+    "case": "pod-cpu-hog/user/4",
+    "system": "ss",
+    "view": "medium",
+    "original_npz_sha": "361902009d624336fd1fd52ac4dea862f70d102cb8d702974e4fcea79be8feda",
+    "rerun_npz_sha": "361902009d624336fd1fd52ac4dea862f70d102cb8d702974e4fcea79be8feda",
+    "bytes_exact": true,
+    "array_digest": "f60c1069b7fc41c251e216ea81bd27b1eac95374afa452a8f9e400333f597c32"
+  },
+  {
+    "case": "pod-cpu-hog/user/4",
+    "system": "ss",
+    "view": "shared",
+    "original_npz_sha": "d32968f77c5f56e2ce1a5d376f08cb4206e5af5c044e25731d8ed21d65694bba",
+    "rerun_npz_sha": "d32968f77c5f56e2ce1a5d376f08cb4206e5af5c044e25731d8ed21d65694bba",
+    "bytes_exact": true,
+    "array_digest": "91f39f5a69bdf35605866f73fa7a7a8dcc83d4002272919dafeb015c06cbefe9"
+  },
+  {
+    "case": "pod-memory-hog/carts-db/0",
+    "system": "ss",
+    "view": "small",
+    "original_npz_sha": "bb11ffe3b5796ad600b6fe695208dd1ecf50737c1c94fa4967dc2a45a0ccb862",
+    "rerun_npz_sha": "bb11ffe3b5796ad600b6fe695208dd1ecf50737c1c94fa4967dc2a45a0ccb862",
+    "bytes_exact": true,
+    "array_digest": "3a25e7ea41dbe02c5275721c39113eda5eaf76577b4c8e6a164deb2f2764201b"
+  },
+  {
+    "case": "pod-memory-hog/carts-db/0",
+    "system": "ss",
+    "view": "medium",
+    "original_npz_sha": "86e15c7e34ffc3d32ce40baeb78dca6831f5d0804c0ecae693d745209d23d414",
+    "rerun_npz_sha": "86e15c7e34ffc3d32ce40baeb78dca6831f5d0804c0ecae693d745209d23d414",
+    "bytes_exact": true,
+    "array_digest": "6c3db99d42e1420dbb1ed0c63387521368ba032c431d51a8e86979251e2079e4"
+  },
+  {
+    "case": "pod-memory-hog/carts-db/0",
+    "system": "ss",
+    "view": "shared",
+    "original_npz_sha": "8b062d550bd5de67f2219eddb857e66f6a97b477d98fca983462bb2aa6688e45",
+    "rerun_npz_sha": "8b062d550bd5de67f2219eddb857e66f6a97b477d98fca983462bb2aa6688e45",
+    "bytes_exact": true,
+    "array_digest": "6b6f7b7a78aa8dcd9e3ec1e6963f8cafdf42fe2abe8a7bfe566b2af24236c8bd"
+  },
+  {
+    "case": "pod-memory-hog/carts-db/1",
+    "system": "ss",
+    "view": "small",
+    "original_npz_sha": "8e089a0364535fca5d24111fb00f0cb8d82ba4cf1f7496bca5760004c03ef9b0",
+    "rerun_npz_sha": "8e089a0364535fca5d24111fb00f0cb8d82ba4cf1f7496bca5760004c03ef9b0",
+    "bytes_exact": true,
+    "array_digest": "5fc70f393d25a0fbb276a355443d8dfa5faa147914df2c9d932d245b09466d8b"
+  },
+  {
+    "case": "pod-memory-hog/carts-db/1",
+    "system": "ss",
+    "view": "medium",
+    "original_npz_sha": "163028a48e18117bf2dbe28fa08c73001f5790f5328889541c5cc84f7cf24014",
+    "rerun_npz_sha": "163028a48e18117bf2dbe28fa08c73001f5790f5328889541c5cc84f7cf24014",
+    "bytes_exact": true,
+    "array_digest": "934ef6e7ebc19d7d396c52f1b36b85387c3f5b741947f6038d50cc8c30502699"
+  },
+  {
+    "case": "pod-memory-hog/carts-db/1",
+    "system": "ss",
+    "view": "shared",
+    "original_npz_sha": "e394e7ab56ef50fb01c5a9f2ee26873b8f5c7a90ef6389c7211a91b26609e2a0",
+    "rerun_npz_sha": "e394e7ab56ef50fb01c5a9f2ee26873b8f5c7a90ef6389c7211a91b26609e2a0",
+    "bytes_exact": true,
+    "array_digest": "555f77a0784dfcb76187f99a70ef9981b9aab6a39b51d64548f9acbc99c9bd4b"
+  },
+  {
+    "case": "pod-memory-hog/carts-db/2",
+    "system": "ss",
+    "view": "small",
+    "original_npz_sha": "8fe841fc300906a74c4e69a099d3ef6a498ddc90ada9d59b02d92eb544e2a5f3",
+    "rerun_npz_sha": "8fe841fc300906a74c4e69a099d3ef6a498ddc90ada9d59b02d92eb544e2a5f3",
+    "bytes_exact": true,
+    "array_digest": "48b8d9dffee6ef6cf448833217c51019f9a63b08dab02a236ba890d4e01037e9"
+  },
+  {
+    "case": "pod-memory-hog/carts-db/2",
+    "system": "ss",
+    "view": "medium",
+    "original_npz_sha": "f68d6fa2a63b7907ecceae1c173f5796f8cc60449c0244f0a20e308b4efc49e5",
+    "rerun_npz_sha": "f68d6fa2a63b7907ecceae1c173f5796f8cc60449c0244f0a20e308b4efc49e5",
+    "bytes_exact": true,
+    "array_digest": "41f7945702d1624964a1555eea1a661c0f3909117b55c1006b051db3057ff53f"
+  },
+  {
+    "case": "pod-memory-hog/carts-db/2",
+    "system": "ss",
+    "view": "shared",
+    "original_npz_sha": "d3d3c58fb81a7bf941e2e22d1d030c1bcd5e16447a6993756de2043ae66d58f9",
+    "rerun_npz_sha": "d3d3c58fb81a7bf941e2e22d1d030c1bcd5e16447a6993756de2043ae66d58f9",
+    "bytes_exact": true,
+    "array_digest": "672b14cc21167542a6b6968cc6b08ea977d7d25161dc374865d190febbb0ab6e"
+  },
+  {
+    "case": "pod-memory-hog/carts-db/3",
+    "system": "ss",
+    "view": "small",
+    "original_npz_sha": "1716c0815f901c95d1156d83319b66520a9a48950da8e77c6d67e04f0715be25",
+    "rerun_npz_sha": "1716c0815f901c95d1156d83319b66520a9a48950da8e77c6d67e04f0715be25",
+    "bytes_exact": true,
+    "array_digest": "e8970f778f4f69d8837e184daefa0685a21d0a18c1ffe8e14a9d4db039e1b057"
+  },
+  {
+    "case": "pod-memory-hog/carts-db/3",
+    "system": "ss",
+    "view": "medium",
+    "original_npz_sha": "e1b76821f5cdc3e29b8ea5e50a0b421e94dcc4482fe7c198038d378f55539764",
+    "rerun_npz_sha": "e1b76821f5cdc3e29b8ea5e50a0b421e94dcc4482fe7c198038d378f55539764",
+    "bytes_exact": true,
+    "array_digest": "8e8fc24261f692b9ae739759666a9f4bdb80c1e6586378667e8b294a169bf254"
+  },
+  {
+    "case": "pod-memory-hog/carts-db/3",
+    "system": "ss",
+    "view": "shared",
+    "original_npz_sha": "bcf14a9693b8da89a2d197de0876e9f7cc1c1c4b4f92dc3bd6e442c35c934133",
+    "rerun_npz_sha": "bcf14a9693b8da89a2d197de0876e9f7cc1c1c4b4f92dc3bd6e442c35c934133",
+    "bytes_exact": true,
+    "array_digest": "070213af496069d63097f8aa9d19b3d460aca3765ce211b27e1c6eb1049fa082"
+  },
+  {
+    "case": "pod-memory-hog/carts-db/4",
+    "system": "ss",
+    "view": "small",
+    "original_npz_sha": "d03bf7ea562714637e80786013d3032f82679588733430e09fdf1ae90e2ad4cd",
+    "rerun_npz_sha": "d03bf7ea562714637e80786013d3032f82679588733430e09fdf1ae90e2ad4cd",
+    "bytes_exact": true,
+    "array_digest": "6f04f8c34b152e7282f90d3f37b9dc225a1fa09f5f40d0fb56743879891fc805"
+  },
+  {
+    "case": "pod-memory-hog/carts-db/4",
+    "system": "ss",
+    "view": "medium",
+    "original_npz_sha": "61ba82c6a7cafab42fd4b9672edcc2cefdfb99b249b2e7924502e59722a98c71",
+    "rerun_npz_sha": "61ba82c6a7cafab42fd4b9672edcc2cefdfb99b249b2e7924502e59722a98c71",
+    "bytes_exact": true,
+    "array_digest": "130a6745388c1285781ac9e694f5ca998169a13828c18a6858709d1784263a8f"
+  },
+  {
+    "case": "pod-memory-hog/carts-db/4",
+    "system": "ss",
+    "view": "shared",
+    "original_npz_sha": "72bb5ccf7dfa0ad35ec5391da9955d6ca3186c93dac1fdc4fcdda50798dbc70f",
+    "rerun_npz_sha": "72bb5ccf7dfa0ad35ec5391da9955d6ca3186c93dac1fdc4fcdda50798dbc70f",
+    "bytes_exact": true,
+    "array_digest": "c4d283f809409f5512f7d7580b4ed8059057b410b59ecd2d2373116172c0953c"
+  },
+  {
+    "case": "pod-memory-hog/carts/0",
+    "system": "ss",
+    "view": "small",
+    "original_npz_sha": "89d31fba21215634a3ebb5d564467c71d1b850cf5c237faa0511dc65c755e9a4",
+    "rerun_npz_sha": "89d31fba21215634a3ebb5d564467c71d1b850cf5c237faa0511dc65c755e9a4",
+    "bytes_exact": true,
+    "array_digest": "8e07b7e8e861af85153d2f3508c531c79e6cdbb1a05ae30ecdfb4eb4142bf288"
+  },
+  {
+    "case": "pod-memory-hog/carts/0",
+    "system": "ss",
+    "view": "medium",
+    "original_npz_sha": "1834cba906fbc82893d95e08422b3345637948cc8fe3d846ee33d733f28c300b",
+    "rerun_npz_sha": "1834cba906fbc82893d95e08422b3345637948cc8fe3d846ee33d733f28c300b",
+    "bytes_exact": true,
+    "array_digest": "145430f3a4067d05b2b892d5d30652a5151f8d56f6f32f56775aae49b6e2760a"
+  },
+  {
+    "case": "pod-memory-hog/carts/0",
+    "system": "ss",
+    "view": "shared",
+    "original_npz_sha": "69efc4b886a0ca6ce4cb888f14ac60283c7b258c7ce9f20097f4a7abe08a365c",
+    "rerun_npz_sha": "69efc4b886a0ca6ce4cb888f14ac60283c7b258c7ce9f20097f4a7abe08a365c",
+    "bytes_exact": true,
+    "array_digest": "67994c4f4eddbb7c7883df674652edf2409625e213c8716d171e94424fd623d1"
+  },
+  {
+    "case": "pod-memory-hog/carts/1",
+    "system": "ss",
+    "view": "small",
+    "original_npz_sha": "31069afbd96d6d8f69d87aa2f92dc57314d16c9c20021011fc07a0e4de5bbc8f",
+    "rerun_npz_sha": "31069afbd96d6d8f69d87aa2f92dc57314d16c9c20021011fc07a0e4de5bbc8f",
+    "bytes_exact": true,
+    "array_digest": "df3993c6e58267e51d13233c98676868a78958f455259fabd66a0e4b69735ac2"
+  },
+  {
+    "case": "pod-memory-hog/carts/1",
+    "system": "ss",
+    "view": "medium",
+    "original_npz_sha": "1f6ee8755774495b3f2e4ecb83bc8d7354e38910b42eac6157a4c006738f9537",
+    "rerun_npz_sha": "1f6ee8755774495b3f2e4ecb83bc8d7354e38910b42eac6157a4c006738f9537",
+    "bytes_exact": true,
+    "array_digest": "8ec9fd3f0c67a219436bf9c0a37ec3f82e66bf29e439289bb2aea8b830a2ad1a"
+  },
+  {
+    "case": "pod-memory-hog/carts/1",
+    "system": "ss",
+    "view": "shared",
+    "original_npz_sha": "fa87420c1e1b94b1b1084d3ea521f018b9e080e2b07fa78e4f6d4a2d4c6bf3bb",
+    "rerun_npz_sha": "fa87420c1e1b94b1b1084d3ea521f018b9e080e2b07fa78e4f6d4a2d4c6bf3bb",
+    "bytes_exact": true,
+    "array_digest": "c8f0e8a07631f021084e3cbb94a994b2b96b5ab8b44852c8674fa090bf2932d5"
+  },
+  {
+    "case": "pod-memory-hog/carts/2",
+    "system": "ss",
+    "view": "small",
+    "original_npz_sha": "27fc859331cd4bfe0758639daea9ea42fe3b095b9daea6b2f7054143aac6a962",
+    "rerun_npz_sha": "27fc859331cd4bfe0758639daea9ea42fe3b095b9daea6b2f7054143aac6a962",
+    "bytes_exact": true,
+    "array_digest": "9c88f6ad755acb059937bc78d621d190dab02c97de9c08fc3ba956644663d746"
+  },
+  {
+    "case": "pod-memory-hog/carts/2",
+    "system": "ss",
+    "view": "medium",
+    "original_npz_sha": "b8d584717737407835271c6eb124da7ef7d4454c2f676a4bd5b7cf18f92ed26c",
+    "rerun_npz_sha": "b8d584717737407835271c6eb124da7ef7d4454c2f676a4bd5b7cf18f92ed26c",
+    "bytes_exact": true,
+    "array_digest": "77aec490fd1bcf3e6b9b53bd27a89ccb510bfbb6aa7bb7490d6f15e53e7411fb"
+  },
+  {
+    "case": "pod-memory-hog/carts/2",
+    "system": "ss",
+    "view": "shared",
+    "original_npz_sha": "699064bc8a5534d5f38f4bd919cae7acb4ae31d3211a34ff1d9869dc7ae65b0f",
+    "rerun_npz_sha": "699064bc8a5534d5f38f4bd919cae7acb4ae31d3211a34ff1d9869dc7ae65b0f",
+    "bytes_exact": true,
+    "array_digest": "5eab6e0fecc25d456b00ce998036b162d2d2dad1e31933b3bc13934d840f9623"
+  },
+  {
+    "case": "pod-memory-hog/carts/3",
+    "system": "ss",
+    "view": "small",
+    "original_npz_sha": "ab756f1e661d46890540eaa3c7ff4522af8536cc251fa93f3c694ddddbf229d0",
+    "rerun_npz_sha": "ab756f1e661d46890540eaa3c7ff4522af8536cc251fa93f3c694ddddbf229d0",
+    "bytes_exact": true,
+    "array_digest": "470d8791bab0a41557c1f3fe7214eac118f328ef9314782a3824db65e6130690"
+  },
+  {
+    "case": "pod-memory-hog/carts/3",
+    "system": "ss",
+    "view": "medium",
+    "original_npz_sha": "c882d513b0c4e3143c7249fe7b8c3d9741bddc4389ca4ced8e02e4b37c8573b0",
+    "rerun_npz_sha": "c882d513b0c4e3143c7249fe7b8c3d9741bddc4389ca4ced8e02e4b37c8573b0",
+    "bytes_exact": true,
+    "array_digest": "3c41cb2fa9b64e82f2a0be4bc4f190b190abea90e7da578109a021b006af76be"
+  },
+  {
+    "case": "pod-memory-hog/carts/3",
+    "system": "ss",
+    "view": "shared",
+    "original_npz_sha": "2cd9a08b5546d3ada1b61120d4f5dd7e8d06c2cb19144c50e0e72053114f5e46",
+    "rerun_npz_sha": "2cd9a08b5546d3ada1b61120d4f5dd7e8d06c2cb19144c50e0e72053114f5e46",
+    "bytes_exact": true,
+    "array_digest": "9411dd96db7f9b66471e17d19056f8329f885e9f2a0573dfa75b2480ffb23685"
+  },
+  {
+    "case": "pod-memory-hog/carts/4",
+    "system": "ss",
+    "view": "small",
+    "original_npz_sha": "15397ee0f912e70ca9e856ad419e84dbfcf214c0ea137f089c3ae8606ee89466",
+    "rerun_npz_sha": "15397ee0f912e70ca9e856ad419e84dbfcf214c0ea137f089c3ae8606ee89466",
+    "bytes_exact": true,
+    "array_digest": "fd8e3f5e2362fb84abb7594c5618259d53bc805f2b30264e2128a457e8ba9879"
+  },
+  {
+    "case": "pod-memory-hog/carts/4",
+    "system": "ss",
+    "view": "medium",
+    "original_npz_sha": "faf506a575487b751666629ff9437544bc0365109ca786e302cf164874403b46",
+    "rerun_npz_sha": "faf506a575487b751666629ff9437544bc0365109ca786e302cf164874403b46",
+    "bytes_exact": true,
+    "array_digest": "69950d415a58146f7ebc0cf8b57e8266128fda4fadae82e63a4e5c473df3ce80"
+  },
+  {
+    "case": "pod-memory-hog/carts/4",
+    "system": "ss",
+    "view": "shared",
+    "original_npz_sha": "7570a075097d047561943209af1b1ce3d0b1111aded46027f89e82c0f1d26c81",
+    "rerun_npz_sha": "7570a075097d047561943209af1b1ce3d0b1111aded46027f89e82c0f1d26c81",
+    "bytes_exact": true,
+    "array_digest": "7106c7199b4a6a525b5275981b27f58f38bb6131cdecccb38d4e069afaf2e917"
+  },
+  {
+    "case": "pod-memory-hog/catalogue-db/0",
+    "system": "ss",
+    "view": "small",
+    "original_npz_sha": "17c420c8ca44e0f3b07f821d95f99dd7fe618f0bbcc0d1bd503bed7ee1cc3a8a",
+    "rerun_npz_sha": "17c420c8ca44e0f3b07f821d95f99dd7fe618f0bbcc0d1bd503bed7ee1cc3a8a",
+    "bytes_exact": true,
+    "array_digest": "19aca59e344feddf199ce9dd447b171eb0792bdf48791a6463238a9f2b86c96a"
+  },
+  {
+    "case": "pod-memory-hog/catalogue-db/0",
+    "system": "ss",
+    "view": "medium",
+    "original_npz_sha": "f8a49292e3fcf01a77d1a7bb4d92d006409fe1855f149c3d666a58b85bfef6f1",
+    "rerun_npz_sha": "f8a49292e3fcf01a77d1a7bb4d92d006409fe1855f149c3d666a58b85bfef6f1",
+    "bytes_exact": true,
+    "array_digest": "298f1c9e36e29913283f3b5b06542c5aa79f3074d8c380e318c8521d880c4ec9"
+  },
+  {
+    "case": "pod-memory-hog/catalogue-db/0",
+    "system": "ss",
+    "view": "shared",
+    "original_npz_sha": "d0d1c3564a5375bb893a23c1ca7cf98008b13e1299531e42735ed7172484f965",
+    "rerun_npz_sha": "d0d1c3564a5375bb893a23c1ca7cf98008b13e1299531e42735ed7172484f965",
+    "bytes_exact": true,
+    "array_digest": "5e8a5ceaf212bd7dc41ed95ac83a020950d979b542ea49498208795ddb659d7d"
+  },
+  {
+    "case": "pod-memory-hog/catalogue-db/1",
+    "system": "ss",
+    "view": "small",
+    "original_npz_sha": "0ac198b4a4b0804b02a977a1df55556d3b56dd34bf1af63060374c26853e92af",
+    "rerun_npz_sha": "0ac198b4a4b0804b02a977a1df55556d3b56dd34bf1af63060374c26853e92af",
+    "bytes_exact": true,
+    "array_digest": "5c3013ba6109cf90562f0a60e8c1a1420eebc22f2f143f75c2e750569135b8a7"
+  },
+  {
+    "case": "pod-memory-hog/catalogue-db/1",
+    "system": "ss",
+    "view": "medium",
+    "original_npz_sha": "e54092113b89c93813e8d83b48a20e8703ea4b7286e44a173b2860eef85eae5f",
+    "rerun_npz_sha": "e54092113b89c93813e8d83b48a20e8703ea4b7286e44a173b2860eef85eae5f",
+    "bytes_exact": true,
+    "array_digest": "ba95ead667050bef99d0f0fce0d735b85b61b839b46fcd82bcf021c744fa5177"
+  },
+  {
+    "case": "pod-memory-hog/catalogue-db/1",
+    "system": "ss",
+    "view": "shared",
+    "original_npz_sha": "0fef4121afcbd2ce22cc8229b267552b7cb89c4f522c0c383f152789a79a2005",
+    "rerun_npz_sha": "0fef4121afcbd2ce22cc8229b267552b7cb89c4f522c0c383f152789a79a2005",
+    "bytes_exact": true,
+    "array_digest": "cd2aa62636b1f2152a157d4a60ff874fcd5e7f8fd996df70346d8e38f05f0800"
+  },
+  {
+    "case": "pod-memory-hog/catalogue-db/2",
+    "system": "ss",
+    "view": "small",
+    "original_npz_sha": "98d3d3c3f93728672087b8b421463769b85e46d5fe1afb838d1fcbfc705d0ff6",
+    "rerun_npz_sha": "98d3d3c3f93728672087b8b421463769b85e46d5fe1afb838d1fcbfc705d0ff6",
+    "bytes_exact": true,
+    "array_digest": "9a878c5a6e8f8ccbcc23e260611091bd0930f0d7c72948a830c811636a5d758d"
+  },
+  {
+    "case": "pod-memory-hog/catalogue-db/2",
+    "system": "ss",
+    "view": "medium",
+    "original_npz_sha": "6ad76b67e30451372891df1cb9b95123e793eb9899bbe2f0e73f9af761d6e8d7",
+    "rerun_npz_sha": "6ad76b67e30451372891df1cb9b95123e793eb9899bbe2f0e73f9af761d6e8d7",
+    "bytes_exact": true,
+    "array_digest": "725e98ac8c03cb3482e0b22c5528275c683bc0a23a8a29aabb65128a6eb52bf3"
+  },
+  {
+    "case": "pod-memory-hog/catalogue-db/2",
+    "system": "ss",
+    "view": "shared",
+    "original_npz_sha": "d07b8d347767dd50c2c9172e05dbdb20062de036ae57e114e9b66a9d0dc9157f",
+    "rerun_npz_sha": "d07b8d347767dd50c2c9172e05dbdb20062de036ae57e114e9b66a9d0dc9157f",
+    "bytes_exact": true,
+    "array_digest": "d4263da1d62b16da661355b9351d52b1b62cd8328a14d8428589db460040e963"
+  },
+  {
+    "case": "pod-memory-hog/catalogue-db/3",
+    "system": "ss",
+    "view": "small",
+    "original_npz_sha": "851a055e92667db2c002f393f47bc25ce515390c7c963c45933aed027513f405",
+    "rerun_npz_sha": "851a055e92667db2c002f393f47bc25ce515390c7c963c45933aed027513f405",
+    "bytes_exact": true,
+    "array_digest": "f84d9cfebaabb2dfbc1fe305ccb743b2a046b220b9be9967a48c8d38675a8e9d"
+  },
+  {
+    "case": "pod-memory-hog/catalogue-db/3",
+    "system": "ss",
+    "view": "medium",
+    "original_npz_sha": "dfa60804a4a81323410d2ecfc8796af3372e99e9cbbcd20e448a57dd1e411bee",
+    "rerun_npz_sha": "dfa60804a4a81323410d2ecfc8796af3372e99e9cbbcd20e448a57dd1e411bee",
+    "bytes_exact": true,
+    "array_digest": "4d30f5ed3def58d46b65b99819ff0e557842874956822dad9e6a7c52fe52a573"
+  },
+  {
+    "case": "pod-memory-hog/catalogue-db/3",
+    "system": "ss",
+    "view": "shared",
+    "original_npz_sha": "07499f036aa6d23f352c923349ed3483ecce458d3af2e76601f3e04b93ba1b5a",
+    "rerun_npz_sha": "07499f036aa6d23f352c923349ed3483ecce458d3af2e76601f3e04b93ba1b5a",
+    "bytes_exact": true,
+    "array_digest": "d470bdbebf81892d258290519a20b47e92d1b9de80e1cacd778a02b071c2040d"
+  },
+  {
+    "case": "pod-memory-hog/catalogue-db/4",
+    "system": "ss",
+    "view": "small",
+    "original_npz_sha": "483b1c84c0822e8d7a7a800323a25398ef722bc6923b5e7e4747d32237149ee5",
+    "rerun_npz_sha": "483b1c84c0822e8d7a7a800323a25398ef722bc6923b5e7e4747d32237149ee5",
+    "bytes_exact": true,
+    "array_digest": "a17988cdb1059b6a6b51286fbb7356051e21a10d86b8b908a9e277e4f32852a4"
+  },
+  {
+    "case": "pod-memory-hog/catalogue-db/4",
+    "system": "ss",
+    "view": "medium",
+    "original_npz_sha": "e090404b97a66c886a1a0df546d009619a00675c1c3fa6c5d7c588a21f5bf6d6",
+    "rerun_npz_sha": "e090404b97a66c886a1a0df546d009619a00675c1c3fa6c5d7c588a21f5bf6d6",
+    "bytes_exact": true,
+    "array_digest": "409d4d72225bc12d25785d5f9d49c8ef3c73d0ef8986a622e39cde9ba8821870"
+  },
+  {
+    "case": "pod-memory-hog/catalogue-db/4",
+    "system": "ss",
+    "view": "shared",
+    "original_npz_sha": "008e838e96671c92f52dce9ffbbf71188566e5ab059fd445a505d992e7202fb9",
+    "rerun_npz_sha": "008e838e96671c92f52dce9ffbbf71188566e5ab059fd445a505d992e7202fb9",
+    "bytes_exact": true,
+    "array_digest": "b68892dc9ca5c991e8af3478104788af13723d7fa28b1bd28b12018b3327a710"
+  },
+  {
+    "case": "pod-memory-hog/catalogue/0",
+    "system": "ss",
+    "view": "small",
+    "original_npz_sha": "b044321d37a7b9ce8037d8112639e14be202c4b19a39333d34de203d5f10ebba",
+    "rerun_npz_sha": "b044321d37a7b9ce8037d8112639e14be202c4b19a39333d34de203d5f10ebba",
+    "bytes_exact": true,
+    "array_digest": "1e3b9ff2ddf3c8cc3ac59f0ec4dd5ba3306dbeeabe4eb0761441b9aa2e6f2028"
+  },
+  {
+    "case": "pod-memory-hog/catalogue/0",
+    "system": "ss",
+    "view": "medium",
+    "original_npz_sha": "8a9bec9e8ca674f3450ae44e9acc97c6b8117d695baf886a442f3a3afb6166aa",
+    "rerun_npz_sha": "8a9bec9e8ca674f3450ae44e9acc97c6b8117d695baf886a442f3a3afb6166aa",
+    "bytes_exact": true,
+    "array_digest": "f9cd6e277ef39f68d8d170aff67b446a17709fc0371248591225fc7856700134"
+  },
+  {
+    "case": "pod-memory-hog/catalogue/0",
+    "system": "ss",
+    "view": "shared",
+    "original_npz_sha": "ac6bfc664d0d87fb368d74146a22b80d22ac521022105ce307f18010ca1fa71e",
+    "rerun_npz_sha": "ac6bfc664d0d87fb368d74146a22b80d22ac521022105ce307f18010ca1fa71e",
+    "bytes_exact": true,
+    "array_digest": "949dc0622e4e9f3fe944b510185cf19e8820891ccf902c778b786042c3184b88"
+  },
+  {
+    "case": "pod-memory-hog/catalogue/1",
+    "system": "ss",
+    "view": "small",
+    "original_npz_sha": "245efa2b1f0902914b21d8549757b4d65379da171893ed42e6455d65d76c9609",
+    "rerun_npz_sha": "245efa2b1f0902914b21d8549757b4d65379da171893ed42e6455d65d76c9609",
+    "bytes_exact": true,
+    "array_digest": "0e0e7d5f5a96ca7478667fadd2c0d9a5ae95a6dc73e5f0f96cef3acbe150c6e9"
+  },
+  {
+    "case": "pod-memory-hog/catalogue/1",
+    "system": "ss",
+    "view": "medium",
+    "original_npz_sha": "159982ea2b66e59591196366144a6ab312b46ae8dafb29cdf7b229ebb72d981d",
+    "rerun_npz_sha": "159982ea2b66e59591196366144a6ab312b46ae8dafb29cdf7b229ebb72d981d",
+    "bytes_exact": true,
+    "array_digest": "e54f0a5bb51f32c21f1e15545d3515ff08330f22ef27e528160d445583b94441"
+  },
+  {
+    "case": "pod-memory-hog/catalogue/1",
+    "system": "ss",
+    "view": "shared",
+    "original_npz_sha": "b2e90df7de4cfe1ef676addd7408fef99b9a6eb1f940daaa39d7c331f17e8196",
+    "rerun_npz_sha": "b2e90df7de4cfe1ef676addd7408fef99b9a6eb1f940daaa39d7c331f17e8196",
+    "bytes_exact": true,
+    "array_digest": "5642d7b56b841a869d4e61f18e9870be7c17fa22f168795ce34451720fc108da"
+  },
+  {
+    "case": "pod-memory-hog/catalogue/2",
+    "system": "ss",
+    "view": "small",
+    "original_npz_sha": "bdd527640c55b1ee5a0fcba0a6bc8a8945462f54bb3a1f7453456bc3ff3f0bf8",
+    "rerun_npz_sha": "bdd527640c55b1ee5a0fcba0a6bc8a8945462f54bb3a1f7453456bc3ff3f0bf8",
+    "bytes_exact": true,
+    "array_digest": "70603febdabe5943efbf4dbc4f36eff05729d90fd726934851d773ab6c5523b9"
+  },
+  {
+    "case": "pod-memory-hog/catalogue/2",
+    "system": "ss",
+    "view": "medium",
+    "original_npz_sha": "40693498d9f3a624034930285cd34458ac85b811eeaefe74178bc1885105970f",
+    "rerun_npz_sha": "40693498d9f3a624034930285cd34458ac85b811eeaefe74178bc1885105970f",
+    "bytes_exact": true,
+    "array_digest": "ede33268871b2d6da333a1341030d85153e86f9ae9d6ee54d1747020fe8d3848"
+  },
+  {
+    "case": "pod-memory-hog/catalogue/2",
+    "system": "ss",
+    "view": "shared",
+    "original_npz_sha": "866a1da507a9e2d7f4d474027cfddd5e245dab74830f4f6ca7ce854609193783",
+    "rerun_npz_sha": "866a1da507a9e2d7f4d474027cfddd5e245dab74830f4f6ca7ce854609193783",
+    "bytes_exact": true,
+    "array_digest": "e984ee3c9bd9cbf473d38030fcc9995dd5de7ba8584e25ccf2cb2e511c02016a"
+  },
+  {
+    "case": "pod-memory-hog/catalogue/3",
+    "system": "ss",
+    "view": "small",
+    "original_npz_sha": "d78b6e680563f8881770619badf3820a890f5a0178f179c3d3073ceaf7a6f5a0",
+    "rerun_npz_sha": "d78b6e680563f8881770619badf3820a890f5a0178f179c3d3073ceaf7a6f5a0",
+    "bytes_exact": true,
+    "array_digest": "5b741de78393ca71214b63e6423b7efe19daf70e102583f7aa4cd9e974bb9cbc"
+  },
+  {
+    "case": "pod-memory-hog/catalogue/3",
+    "system": "ss",
+    "view": "medium",
+    "original_npz_sha": "bcb18a2192c4ee4c3013c54a11e737859ae0ef046dddc56460cb8fc3e7380d1b",
+    "rerun_npz_sha": "bcb18a2192c4ee4c3013c54a11e737859ae0ef046dddc56460cb8fc3e7380d1b",
+    "bytes_exact": true,
+    "array_digest": "54a517fe68d559054cff6799f09aabe0f517a7167484f10063b4147cf6e673ce"
+  },
+  {
+    "case": "pod-memory-hog/catalogue/3",
+    "system": "ss",
+    "view": "shared",
+    "original_npz_sha": "78fa9f81e7fef95b5416cd4c8f8f11221dc81dd97a6f3aded21755531984217c",
+    "rerun_npz_sha": "78fa9f81e7fef95b5416cd4c8f8f11221dc81dd97a6f3aded21755531984217c",
+    "bytes_exact": true,
+    "array_digest": "8032b303664e67cc7ec1a61836b6dbe5e5f2a8312b73c1b2c0dc805a5508ba95"
+  },
+  {
+    "case": "pod-memory-hog/catalogue/4",
+    "system": "ss",
+    "view": "small",
+    "original_npz_sha": "63be7fcb3540641b8acc2d28031aad34e079e09f1db939603b68049fd0f6ed3a",
+    "rerun_npz_sha": "63be7fcb3540641b8acc2d28031aad34e079e09f1db939603b68049fd0f6ed3a",
+    "bytes_exact": true,
+    "array_digest": "825c672e4a84b5b51f91ef45e84096907d09514f2e35567c516a3e937c68a870"
+  },
+  {
+    "case": "pod-memory-hog/catalogue/4",
+    "system": "ss",
+    "view": "medium",
+    "original_npz_sha": "3c4a549bd16f13d28b86f459e3df95084eb293924f6fb683d6b0d3ed4354383b",
+    "rerun_npz_sha": "3c4a549bd16f13d28b86f459e3df95084eb293924f6fb683d6b0d3ed4354383b",
+    "bytes_exact": true,
+    "array_digest": "19d8a282fbb46ef46a53cd11ca7691ff0183e92dd408efec414e6fc1f61dfa1d"
+  },
+  {
+    "case": "pod-memory-hog/catalogue/4",
+    "system": "ss",
+    "view": "shared",
+    "original_npz_sha": "ba8c99d0dd740da9b286f5dd373e2a8ec118d54967c58bc76b894a4ca2b5b997",
+    "rerun_npz_sha": "ba8c99d0dd740da9b286f5dd373e2a8ec118d54967c58bc76b894a4ca2b5b997",
+    "bytes_exact": true,
+    "array_digest": "e36f34a264afc0f6993127b085d73f12c73601f118240c4dc4c289590c2107fe"
+  },
+  {
+    "case": "pod-memory-hog/orders-db/0",
+    "system": "ss",
+    "view": "small",
+    "original_npz_sha": "8eb9f5980349162c5f1eca0c074d58d855677c18a983420bcd3ea0a3994ef41a",
+    "rerun_npz_sha": "8eb9f5980349162c5f1eca0c074d58d855677c18a983420bcd3ea0a3994ef41a",
+    "bytes_exact": true,
+    "array_digest": "67dbcadc4670bc31b06d7fcf20b13d39c8807a441739cd1284313428c4d7f2c3"
+  },
+  {
+    "case": "pod-memory-hog/orders-db/0",
+    "system": "ss",
+    "view": "medium",
+    "original_npz_sha": "10c3a4e32e839c75198379579f06c8e54d142c31eba4bc89b6a21de982b0ee62",
+    "rerun_npz_sha": "10c3a4e32e839c75198379579f06c8e54d142c31eba4bc89b6a21de982b0ee62",
+    "bytes_exact": true,
+    "array_digest": "49ca26cfdb7ac09f8904bd3975c178548b5560fa058f437fc619b8a1a2ad5a26"
+  },
+  {
+    "case": "pod-memory-hog/orders-db/0",
+    "system": "ss",
+    "view": "shared",
+    "original_npz_sha": "be2abbf8865291a4bc63e486c80254719cfffb76991aba5034f9816c639871f4",
+    "rerun_npz_sha": "be2abbf8865291a4bc63e486c80254719cfffb76991aba5034f9816c639871f4",
+    "bytes_exact": true,
+    "array_digest": "02c8e612ae8165e3cda93336cb3a7a4cfe7fca150c5bf39410c5afed1cf1b733"
+  },
+  {
+    "case": "pod-memory-hog/orders-db/1",
+    "system": "ss",
+    "view": "small",
+    "original_npz_sha": "7d18904249fc85312da7d3a756e0d2169b150d66c5d2c487cb283df21bf9255d",
+    "rerun_npz_sha": "7d18904249fc85312da7d3a756e0d2169b150d66c5d2c487cb283df21bf9255d",
+    "bytes_exact": true,
+    "array_digest": "1bd18caac08a46332e5fafb7bfdaf7824d64e725402ac41ed82d9f1c5669dce8"
+  },
+  {
+    "case": "pod-memory-hog/orders-db/1",
+    "system": "ss",
+    "view": "medium",
+    "original_npz_sha": "be2a87a170e4467dee21201835e7a7ced5b4b21150a980400f5520419eff8a57",
+    "rerun_npz_sha": "be2a87a170e4467dee21201835e7a7ced5b4b21150a980400f5520419eff8a57",
+    "bytes_exact": true,
+    "array_digest": "215634ea715b34ca42895fd4d44df4b016959abd472c0a51395e8b744da145de"
+  },
+  {
+    "case": "pod-memory-hog/orders-db/1",
+    "system": "ss",
+    "view": "shared",
+    "original_npz_sha": "4f915762f5edfb079933fc0462fdf1da9386bb0600c8d9112b3217067fa0dc25",
+    "rerun_npz_sha": "4f915762f5edfb079933fc0462fdf1da9386bb0600c8d9112b3217067fa0dc25",
+    "bytes_exact": true,
+    "array_digest": "416af5880321aec139d160fa620e73c8537e50d890078b70b020940edcfe2dd0"
+  },
+  {
+    "case": "pod-memory-hog/orders-db/2",
+    "system": "ss",
+    "view": "small",
+    "original_npz_sha": "3d1a6931f20f4cca18a4012f3242fa54fee640800346fad51168a833428ce399",
+    "rerun_npz_sha": "3d1a6931f20f4cca18a4012f3242fa54fee640800346fad51168a833428ce399",
+    "bytes_exact": true,
+    "array_digest": "f8637b31b2b0ef5094fea183b616ba69397ea8ba34f879fd96ae16964d1c9299"
+  },
+  {
+    "case": "pod-memory-hog/orders-db/2",
+    "system": "ss",
+    "view": "medium",
+    "original_npz_sha": "aa89902d650ce9bddccb8c57d9f787949e0583989b35ca35d9c00867af3285e1",
+    "rerun_npz_sha": "aa89902d650ce9bddccb8c57d9f787949e0583989b35ca35d9c00867af3285e1",
+    "bytes_exact": true,
+    "array_digest": "641015c5325e6f35b25a5f6c7a27cdd41e94b8eefb4d79e26f9a10a07d6157ca"
+  },
+  {
+    "case": "pod-memory-hog/orders-db/2",
+    "system": "ss",
+    "view": "shared",
+    "original_npz_sha": "b47e6b5f73fe2dd2f00cfbc8ebfc14b8df69f7ac3c1ee2bd98c6f083c402c52c",
+    "rerun_npz_sha": "b47e6b5f73fe2dd2f00cfbc8ebfc14b8df69f7ac3c1ee2bd98c6f083c402c52c",
+    "bytes_exact": true,
+    "array_digest": "45ce83bdcb669ab123b9f5497a3acd13e3f873f58b95632385c0fd49e23f2894"
+  },
+  {
+    "case": "pod-memory-hog/orders-db/3",
+    "system": "ss",
+    "view": "small",
+    "original_npz_sha": "b7c6eb566f4711d905034011d36f0d3bda7a7cc957efb568cfa54959fa0f7308",
+    "rerun_npz_sha": "b7c6eb566f4711d905034011d36f0d3bda7a7cc957efb568cfa54959fa0f7308",
+    "bytes_exact": true,
+    "array_digest": "c6572765de2b76dc384d03295d7a179823e785b860d95636e96ebf78dc14a4ee"
+  },
+  {
+    "case": "pod-memory-hog/orders-db/3",
+    "system": "ss",
+    "view": "medium",
+    "original_npz_sha": "a2ed04f103b53b9b62a41945dbb1147c39126dd00b1d74a7a7c34d20ba625e93",
+    "rerun_npz_sha": "a2ed04f103b53b9b62a41945dbb1147c39126dd00b1d74a7a7c34d20ba625e93",
+    "bytes_exact": true,
+    "array_digest": "ae6a96b5d4ea0fb071d367dbe1a363ddcc9a02ea7b84acd2d5ce847c86781da9"
+  },
+  {
+    "case": "pod-memory-hog/orders-db/3",
+    "system": "ss",
+    "view": "shared",
+    "original_npz_sha": "706bb09274d8a79b1b6df62c870d29fab3699fada690fcb681a88be5e036f9dc",
+    "rerun_npz_sha": "706bb09274d8a79b1b6df62c870d29fab3699fada690fcb681a88be5e036f9dc",
+    "bytes_exact": true,
+    "array_digest": "cceaf66a611dba8d81e315974c2b171eaa17cf4244ebfb6796d169f1d8e4d8a6"
+  },
+  {
+    "case": "pod-memory-hog/orders-db/4",
+    "system": "ss",
+    "view": "small",
+    "original_npz_sha": "7f991db80ed83685289c9bfe30dd0d1ae234a3c94719d0ca3c83cfb2159600f9",
+    "rerun_npz_sha": "7f991db80ed83685289c9bfe30dd0d1ae234a3c94719d0ca3c83cfb2159600f9",
+    "bytes_exact": true,
+    "array_digest": "d070e066d5ad890794992c2afd35f81ac6a97cd41ff72bd16fcbec523e27a30e"
+  },
+  {
+    "case": "pod-memory-hog/orders-db/4",
+    "system": "ss",
+    "view": "medium",
+    "original_npz_sha": "074231cbb25ce995c5154c879ad59cc00f39b781f480d819cb10f9666d247af9",
+    "rerun_npz_sha": "074231cbb25ce995c5154c879ad59cc00f39b781f480d819cb10f9666d247af9",
+    "bytes_exact": true,
+    "array_digest": "36faf63cfed59042234f4fb8321a45f83da6cba8b5c0f53a733507dba52c1b4b"
+  },
+  {
+    "case": "pod-memory-hog/orders-db/4",
+    "system": "ss",
+    "view": "shared",
+    "original_npz_sha": "23864de1201f6f33f1703ab682afbf7835ccc295beaa7cae656d39430725bcb6",
+    "rerun_npz_sha": "23864de1201f6f33f1703ab682afbf7835ccc295beaa7cae656d39430725bcb6",
+    "bytes_exact": true,
+    "array_digest": "68648ae83cc963b57a2cfa256c68c7a03b756369b113371fda93037f6177c21e"
+  },
+  {
+    "case": "pod-memory-hog/orders/0",
+    "system": "ss",
+    "view": "small",
+    "original_npz_sha": "db249e737a0d18fe6380ffb312484b657e0dc1e55aee09466d84e724ed2d83cf",
+    "rerun_npz_sha": "db249e737a0d18fe6380ffb312484b657e0dc1e55aee09466d84e724ed2d83cf",
+    "bytes_exact": true,
+    "array_digest": "ccdf07bf69125208982429cfd10c47bf4a60212c4fe6b99b70c4a010d9b2030c"
+  },
+  {
+    "case": "pod-memory-hog/orders/0",
+    "system": "ss",
+    "view": "medium",
+    "original_npz_sha": "6bc79e5b412ab6d2fdc6f55a8484a9f21a201756a2ba282e97762aaf3c6ed9f0",
+    "rerun_npz_sha": "6bc79e5b412ab6d2fdc6f55a8484a9f21a201756a2ba282e97762aaf3c6ed9f0",
+    "bytes_exact": true,
+    "array_digest": "55a841805a33519ea5719df0afb21781dd35448e71a72bd3f186df4ac77fef1f"
+  },
+  {
+    "case": "pod-memory-hog/orders/0",
+    "system": "ss",
+    "view": "shared",
+    "original_npz_sha": "260df53ea280fa4d673f1a865b8af4f8a6c0cb607e6e6445906094615e0976ac",
+    "rerun_npz_sha": "260df53ea280fa4d673f1a865b8af4f8a6c0cb607e6e6445906094615e0976ac",
+    "bytes_exact": true,
+    "array_digest": "dd60636a34e0b8d05e190b537c508d66658147f3443d6f56bbcdf3369d9c1637"
+  },
+  {
+    "case": "pod-memory-hog/orders/1",
+    "system": "ss",
+    "view": "small",
+    "original_npz_sha": "3e80346a10164d094601c474ad1ed3cac31099bbb2b81f750aa16e1be3ec5be1",
+    "rerun_npz_sha": "3e80346a10164d094601c474ad1ed3cac31099bbb2b81f750aa16e1be3ec5be1",
+    "bytes_exact": true,
+    "array_digest": "920c1f3a08c8a983cbb8cd86358e98752a6f565d848ebfb4e9660f2789a806c3"
+  },
+  {
+    "case": "pod-memory-hog/orders/1",
+    "system": "ss",
+    "view": "medium",
+    "original_npz_sha": "46ffe2cd2f8dff8a7894544e1b8d8f22bbc6e6f21bb33ed874acfc3ffd3a6f0e",
+    "rerun_npz_sha": "46ffe2cd2f8dff8a7894544e1b8d8f22bbc6e6f21bb33ed874acfc3ffd3a6f0e",
+    "bytes_exact": true,
+    "array_digest": "8eafef1d43a2ce10458c71eefa25741c66e6e5db8672975c40cdcc3282d5b545"
+  },
+  {
+    "case": "pod-memory-hog/orders/1",
+    "system": "ss",
+    "view": "shared",
+    "original_npz_sha": "6e3052236dd9abdc49df4743e997a8ff9c9cf894bb66acfe279fd9c04b519e05",
+    "rerun_npz_sha": "6e3052236dd9abdc49df4743e997a8ff9c9cf894bb66acfe279fd9c04b519e05",
+    "bytes_exact": true,
+    "array_digest": "b4f4799bf3531ecebbd342ee8b5bf6731475cda862bf08f256bcff9202d5164e"
+  },
+  {
+    "case": "pod-memory-hog/orders/2",
+    "system": "ss",
+    "view": "small",
+    "original_npz_sha": "c455e3c4c8fbba1f42fb4b5fcee332ca76541fddb1de02accfbb343f0a556ca6",
+    "rerun_npz_sha": "c455e3c4c8fbba1f42fb4b5fcee332ca76541fddb1de02accfbb343f0a556ca6",
+    "bytes_exact": true,
+    "array_digest": "817736c5acd536aee07ace4340c16fd138fc2bdd7157bad82f9780a7f8b9b7b4"
+  },
+  {
+    "case": "pod-memory-hog/orders/2",
+    "system": "ss",
+    "view": "medium",
+    "original_npz_sha": "7977998009d5d51144f2af0d3200f99b79b6f251b755c8875d26690bb07f56f1",
+    "rerun_npz_sha": "7977998009d5d51144f2af0d3200f99b79b6f251b755c8875d26690bb07f56f1",
+    "bytes_exact": true,
+    "array_digest": "73c60f0382bacced56e3af669321c071b0313af791dc16f06a6f7179254be0f9"
+  },
+  {
+    "case": "pod-memory-hog/orders/2",
+    "system": "ss",
+    "view": "shared",
+    "original_npz_sha": "8f86f2c2b6c882ac35a1392817376aa04159d2e47155b4d0e35fc2e6874099bc",
+    "rerun_npz_sha": "8f86f2c2b6c882ac35a1392817376aa04159d2e47155b4d0e35fc2e6874099bc",
+    "bytes_exact": true,
+    "array_digest": "0911696aba6b3dd0c89fbb44dc1147263d6a7d75734765d2fa00d40fee5b1d2b"
+  },
+  {
+    "case": "pod-memory-hog/orders/3",
+    "system": "ss",
+    "view": "small",
+    "original_npz_sha": "1cf6504a157688975c96a6fccfc6424e5013a51531f82acc67fdd186c1e9ddf8",
+    "rerun_npz_sha": "1cf6504a157688975c96a6fccfc6424e5013a51531f82acc67fdd186c1e9ddf8",
+    "bytes_exact": true,
+    "array_digest": "db1800644485dfad4ce403b789c76a6a750c16272087fb9892e73bcda100edfa"
+  },
+  {
+    "case": "pod-memory-hog/orders/3",
+    "system": "ss",
+    "view": "medium",
+    "original_npz_sha": "9d073a9717ba925cbaf3a53142ceb0bb02095b608bd4458952d4badc3b559918",
+    "rerun_npz_sha": "9d073a9717ba925cbaf3a53142ceb0bb02095b608bd4458952d4badc3b559918",
+    "bytes_exact": true,
+    "array_digest": "27904c98d210ea54fd575d3553de6145efa905d8cfe0bd5263f063a743fdfd59"
+  },
+  {
+    "case": "pod-memory-hog/orders/3",
+    "system": "ss",
+    "view": "shared",
+    "original_npz_sha": "2f9b0941bb6bb66d53ff05879d4e92e209b6a63891bb171960a143b53f8c7a17",
+    "rerun_npz_sha": "2f9b0941bb6bb66d53ff05879d4e92e209b6a63891bb171960a143b53f8c7a17",
+    "bytes_exact": true,
+    "array_digest": "358ed77a26b6dc11c38efb81b40f59037e8e5e4ad1fef0949749eb117202047a"
+  },
+  {
+    "case": "pod-memory-hog/orders/4",
+    "system": "ss",
+    "view": "small",
+    "original_npz_sha": "0d2b7c7344c5a86216b2ddb6e546cbecc1d15f801b1bde61d4f4f0b9124c3091",
+    "rerun_npz_sha": "0d2b7c7344c5a86216b2ddb6e546cbecc1d15f801b1bde61d4f4f0b9124c3091",
+    "bytes_exact": true,
+    "array_digest": "d5f56e71441cb52bf2925ecedade57396a5c33dbd7bec51e8da85ca99ae40472"
+  },
+  {
+    "case": "pod-memory-hog/orders/4",
+    "system": "ss",
+    "view": "medium",
+    "original_npz_sha": "5a7b1439525125e6c1482980b17f8fa917996e65ce1e561808729237ba8f8712",
+    "rerun_npz_sha": "5a7b1439525125e6c1482980b17f8fa917996e65ce1e561808729237ba8f8712",
+    "bytes_exact": true,
+    "array_digest": "3c1a79821677f3e5cd79518ef3312f491da55665b9d4d1700ff7c795e5d94157"
+  },
+  {
+    "case": "pod-memory-hog/orders/4",
+    "system": "ss",
+    "view": "shared",
+    "original_npz_sha": "b5e6d8e0af06b27ccbab297b9b6f4d8ebd99c3a85ae31d58674439db8cdfd70a",
+    "rerun_npz_sha": "b5e6d8e0af06b27ccbab297b9b6f4d8ebd99c3a85ae31d58674439db8cdfd70a",
+    "bytes_exact": true,
+    "array_digest": "e36bd093c026c68aab4a99daa79d69cb74295a873452080237c5941ae5040cae"
+  },
+  {
+    "case": "pod-memory-hog/user-db/0",
+    "system": "ss",
+    "view": "small",
+    "original_npz_sha": "22f14bd3490c787a4fe81237aafccc54785bfb538f745070952a0f737de0605f",
+    "rerun_npz_sha": "22f14bd3490c787a4fe81237aafccc54785bfb538f745070952a0f737de0605f",
+    "bytes_exact": true,
+    "array_digest": "c9083aea879661ab7566efaac23a31c8cd7abc0f1e642614d959b508f4018852"
+  },
+  {
+    "case": "pod-memory-hog/user-db/0",
+    "system": "ss",
+    "view": "medium",
+    "original_npz_sha": "072185619ab9638f8cbb3e031676269718a356e02f7a6659b4ddc04a9832528a",
+    "rerun_npz_sha": "072185619ab9638f8cbb3e031676269718a356e02f7a6659b4ddc04a9832528a",
+    "bytes_exact": true,
+    "array_digest": "4897571c415d305720f6dd5c08f3fd1afbd380328bb77def99869fcb0a5c4b64"
+  },
+  {
+    "case": "pod-memory-hog/user-db/0",
+    "system": "ss",
+    "view": "shared",
+    "original_npz_sha": "67f6d7599838843bb71b5ce1d4d8248d4d4a671e244654508bf344fde77a6f5a",
+    "rerun_npz_sha": "67f6d7599838843bb71b5ce1d4d8248d4d4a671e244654508bf344fde77a6f5a",
+    "bytes_exact": true,
+    "array_digest": "b68c311df656b4a7b2f528ffa6fc8bc27644513008e78c158f8ae4c2f55a95b4"
+  },
+  {
+    "case": "pod-memory-hog/user-db/1",
+    "system": "ss",
+    "view": "small",
+    "original_npz_sha": "df6f217ecb0f42a2a37609529eb381cc3d65b2e6dc4e2d1bc78f166fe2c9f43f",
+    "rerun_npz_sha": "df6f217ecb0f42a2a37609529eb381cc3d65b2e6dc4e2d1bc78f166fe2c9f43f",
+    "bytes_exact": true,
+    "array_digest": "eac4e68d821e1b33d4f582db9a401859ace8d4b950558bdec4ceb0861924294a"
+  },
+  {
+    "case": "pod-memory-hog/user-db/1",
+    "system": "ss",
+    "view": "medium",
+    "original_npz_sha": "1161c0ff75a810bdabecb424efe56eef0550823eb343a3a4491a31c0ea4c6335",
+    "rerun_npz_sha": "1161c0ff75a810bdabecb424efe56eef0550823eb343a3a4491a31c0ea4c6335",
+    "bytes_exact": true,
+    "array_digest": "f62b8b1c71087258784455d859d05edb5b919dc9452485dad62bf9f20fb86a1b"
+  },
+  {
+    "case": "pod-memory-hog/user-db/1",
+    "system": "ss",
+    "view": "shared",
+    "original_npz_sha": "5ce650cdcdf3e14a21998eb4f3cc6ba1e80ef7a2273f41e2af00cfdbe5f6b20b",
+    "rerun_npz_sha": "5ce650cdcdf3e14a21998eb4f3cc6ba1e80ef7a2273f41e2af00cfdbe5f6b20b",
+    "bytes_exact": true,
+    "array_digest": "ba029ec7ba4fd312c6b6c2c713819f24030e22b2e8fed623c8c2d6e72d8428c6"
+  },
+  {
+    "case": "pod-memory-hog/user-db/2",
+    "system": "ss",
+    "view": "small",
+    "original_npz_sha": "85d0560a7c3a451a8850468ddf1422132be18c8c0c328a39c30f1c95ef6ab4a2",
+    "rerun_npz_sha": "85d0560a7c3a451a8850468ddf1422132be18c8c0c328a39c30f1c95ef6ab4a2",
+    "bytes_exact": true,
+    "array_digest": "f5593920d4e69bd9364a491abdb0250cbc80761b96d117328efc65b8f4bcc975"
+  },
+  {
+    "case": "pod-memory-hog/user-db/2",
+    "system": "ss",
+    "view": "medium",
+    "original_npz_sha": "3fbacdc7b217896a66665d3b3eb54748138fba26f584177d96ab2efe5209b441",
+    "rerun_npz_sha": "3fbacdc7b217896a66665d3b3eb54748138fba26f584177d96ab2efe5209b441",
+    "bytes_exact": true,
+    "array_digest": "8312d1df8d02d53de87d07dd2d8e8a8599114c816775014e77533ea090d87a36"
+  },
+  {
+    "case": "pod-memory-hog/user-db/2",
+    "system": "ss",
+    "view": "shared",
+    "original_npz_sha": "9157ea86f2b537225c788120e12a6b6d1ccf8b4a3bf61a4b97afd7cacd519c4d",
+    "rerun_npz_sha": "9157ea86f2b537225c788120e12a6b6d1ccf8b4a3bf61a4b97afd7cacd519c4d",
+    "bytes_exact": true,
+    "array_digest": "46be0bd644b309e076af091b536e1d9549aade02a4f3748c4286d061b6c527b7"
+  },
+  {
+    "case": "pod-memory-hog/user-db/3",
+    "system": "ss",
+    "view": "small",
+    "original_npz_sha": "0359c7a5cf4851e9ebe40eed47e673366a7987a5339c788a83a58a7af6ecb728",
+    "rerun_npz_sha": "0359c7a5cf4851e9ebe40eed47e673366a7987a5339c788a83a58a7af6ecb728",
+    "bytes_exact": true,
+    "array_digest": "75a87384e8d30c2bea1d6ac48e4b00784b73a42af7af4e24396cb19972494c9c"
+  },
+  {
+    "case": "pod-memory-hog/user-db/3",
+    "system": "ss",
+    "view": "medium",
+    "original_npz_sha": "1185069af3c27325e367588758192d7fb0c76d48e406c90ee34feb5db53d4246",
+    "rerun_npz_sha": "1185069af3c27325e367588758192d7fb0c76d48e406c90ee34feb5db53d4246",
+    "bytes_exact": true,
+    "array_digest": "72894bd20ad28f367bd5570b2d6c57675bfbde6139c37ee51600ff2481d19210"
+  },
+  {
+    "case": "pod-memory-hog/user-db/3",
+    "system": "ss",
+    "view": "shared",
+    "original_npz_sha": "81f72946383ce31d074daab28da9cd17d7ae33fcd9f8d1890b5d497b577fcca5",
+    "rerun_npz_sha": "81f72946383ce31d074daab28da9cd17d7ae33fcd9f8d1890b5d497b577fcca5",
+    "bytes_exact": true,
+    "array_digest": "a442899d8be4bf28be756ed0c461fee97dabff26161e9f4d6b646430c54e1906"
+  },
+  {
+    "case": "pod-memory-hog/user-db/4",
+    "system": "ss",
+    "view": "small",
+    "original_npz_sha": "e1596622079f516dfab0ab5dbc57418ea50bf6bf7d9f8633c94c21d76d2806b8",
+    "rerun_npz_sha": "e1596622079f516dfab0ab5dbc57418ea50bf6bf7d9f8633c94c21d76d2806b8",
+    "bytes_exact": true,
+    "array_digest": "5690e81f3981414bfc03dc0d9bb56d2aaaf8280e39e0250cdda9f255b7d79b2a"
+  },
+  {
+    "case": "pod-memory-hog/user-db/4",
+    "system": "ss",
+    "view": "medium",
+    "original_npz_sha": "1b9b8c865b0de572fe8a5064d7c12a903c372612557fb3b5bc0829b7821f0652",
+    "rerun_npz_sha": "1b9b8c865b0de572fe8a5064d7c12a903c372612557fb3b5bc0829b7821f0652",
+    "bytes_exact": true,
+    "array_digest": "447e76edec2570a4c3a7da3c12f1339db6f10450967b6bd524ab265f1994ed7b"
+  },
+  {
+    "case": "pod-memory-hog/user-db/4",
+    "system": "ss",
+    "view": "shared",
+    "original_npz_sha": "91900a0ff2b2eccb8a3eab55d42424952f4e34b26721a69f2f6a2241f8b9c8f9",
+    "rerun_npz_sha": "91900a0ff2b2eccb8a3eab55d42424952f4e34b26721a69f2f6a2241f8b9c8f9",
+    "bytes_exact": true,
+    "array_digest": "cfffea14348c9e4d752d0916662c3369e0ca5fe861690c404fdea7b95bfcfdb7"
+  },
+  {
+    "case": "pod-memory-hog/user/0",
+    "system": "ss",
+    "view": "small",
+    "original_npz_sha": "c712e0d1350133ab3672b6fb091889b848e63785ce5a66793beefe8456980601",
+    "rerun_npz_sha": "c712e0d1350133ab3672b6fb091889b848e63785ce5a66793beefe8456980601",
+    "bytes_exact": true,
+    "array_digest": "d641d19b6ca52c28b2e26cc9acb1a85106ed4a0f5e764ad4a26a0011fbabe903"
+  },
+  {
+    "case": "pod-memory-hog/user/0",
+    "system": "ss",
+    "view": "medium",
+    "original_npz_sha": "2bd0a454f44cc218700c45b98f3739280c91cbe2318fd9e6163cd251e0926381",
+    "rerun_npz_sha": "2bd0a454f44cc218700c45b98f3739280c91cbe2318fd9e6163cd251e0926381",
+    "bytes_exact": true,
+    "array_digest": "2e980a606baacb72c337147d64deb0a738bea52a0693bedd0cdcf159ac02d7ec"
+  },
+  {
+    "case": "pod-memory-hog/user/0",
+    "system": "ss",
+    "view": "shared",
+    "original_npz_sha": "d24d47551d935049ec0d6d624db8a5f989d92f4fa813e3dd0f17085f62f826ab",
+    "rerun_npz_sha": "d24d47551d935049ec0d6d624db8a5f989d92f4fa813e3dd0f17085f62f826ab",
+    "bytes_exact": true,
+    "array_digest": "4082812b5f46b4e70ce9332eb640d84602285c87a478f5d47ca165387e1ef99f"
+  },
+  {
+    "case": "pod-memory-hog/user/1",
+    "system": "ss",
+    "view": "small",
+    "original_npz_sha": "c134caf7d462fa5b3bac7b51617df52e90ec8f22af4975dba63c1503ef7c3aed",
+    "rerun_npz_sha": "c134caf7d462fa5b3bac7b51617df52e90ec8f22af4975dba63c1503ef7c3aed",
+    "bytes_exact": true,
+    "array_digest": "55b4a16ac9b8f80c63a741c7171af38b016ff95e61b38b50f67a8f25c25b49c7"
+  },
+  {
+    "case": "pod-memory-hog/user/1",
+    "system": "ss",
+    "view": "medium",
+    "original_npz_sha": "bc8584f0873c8e9b7cb0060c74609c4df17886894ecf4e15ddd51f6a0b668a61",
+    "rerun_npz_sha": "bc8584f0873c8e9b7cb0060c74609c4df17886894ecf4e15ddd51f6a0b668a61",
+    "bytes_exact": true,
+    "array_digest": "7b1bed42d632c0f2e8e34be3207b98f798151d3e5620c90c3a654aeae87b186f"
+  },
+  {
+    "case": "pod-memory-hog/user/1",
+    "system": "ss",
+    "view": "shared",
+    "original_npz_sha": "5de6e2b433b464d156917db335804383f13cb76b309f8a1992d20da0d94bb88d",
+    "rerun_npz_sha": "5de6e2b433b464d156917db335804383f13cb76b309f8a1992d20da0d94bb88d",
+    "bytes_exact": true,
+    "array_digest": "8817a2f164b574fefcc062bec937d610505cbf1823d31e9762184445d687820f"
+  },
+  {
+    "case": "pod-memory-hog/user/2",
+    "system": "ss",
+    "view": "small",
+    "original_npz_sha": "376aed13d8ac32e705c3730eb4d82aca0b4ad5ce38dd7603860b5ce418f7cf33",
+    "rerun_npz_sha": "376aed13d8ac32e705c3730eb4d82aca0b4ad5ce38dd7603860b5ce418f7cf33",
+    "bytes_exact": true,
+    "array_digest": "94d29c1eaabf7dcdb486fa0bc6d509714fd96a467ca26d014adbfa2594806643"
+  },
+  {
+    "case": "pod-memory-hog/user/2",
+    "system": "ss",
+    "view": "medium",
+    "original_npz_sha": "2aae7a1fddff46bf16f6b981a88a688c889cfe391f2157f693b32cc4222a144d",
+    "rerun_npz_sha": "2aae7a1fddff46bf16f6b981a88a688c889cfe391f2157f693b32cc4222a144d",
+    "bytes_exact": true,
+    "array_digest": "3ada5664595750623eee6c71aff213c3551b9ecc6fcaa23fe95ff31245fc6575"
+  },
+  {
+    "case": "pod-memory-hog/user/2",
+    "system": "ss",
+    "view": "shared",
+    "original_npz_sha": "a87fef0050f7123ca7f3bc0b6edaab7b4227bcd050709c2872bdfb47fc6f18d9",
+    "rerun_npz_sha": "a87fef0050f7123ca7f3bc0b6edaab7b4227bcd050709c2872bdfb47fc6f18d9",
+    "bytes_exact": true,
+    "array_digest": "151d6a5295e2d9b5ca40f17d6099efb54a06a867ecfddfb5316187fa7f8a6867"
+  },
+  {
+    "case": "pod-memory-hog/user/3",
+    "system": "ss",
+    "view": "small",
+    "original_npz_sha": "b152635a5cddb58805a3705dd648c75fe45ecd8262a2e07077cd4e6859a3743e",
+    "rerun_npz_sha": "b152635a5cddb58805a3705dd648c75fe45ecd8262a2e07077cd4e6859a3743e",
+    "bytes_exact": true,
+    "array_digest": "9558a868f20f403fd59107351694f08e72c48a7c6ffd206f7f842e0739ff0dc3"
+  },
+  {
+    "case": "pod-memory-hog/user/3",
+    "system": "ss",
+    "view": "medium",
+    "original_npz_sha": "bc3a1a1389199499af0ba4471f5d86a5dc566b738ab04d1d3267d9e7d28a647a",
+    "rerun_npz_sha": "bc3a1a1389199499af0ba4471f5d86a5dc566b738ab04d1d3267d9e7d28a647a",
+    "bytes_exact": true,
+    "array_digest": "57077be4e79b43b32c34c6d28ca36a079d01d4de3d74161ea751b3c0aa71dc9e"
+  },
+  {
+    "case": "pod-memory-hog/user/3",
+    "system": "ss",
+    "view": "shared",
+    "original_npz_sha": "a30ed4679f59f986dc36c79a56578d0ea2d80542ac4e656ca8184b4be3be6aff",
+    "rerun_npz_sha": "a30ed4679f59f986dc36c79a56578d0ea2d80542ac4e656ca8184b4be3be6aff",
+    "bytes_exact": true,
+    "array_digest": "6e910cf24f20cd7f79af46e938a310598694461588f9e8c73e4fa2f2dc5acf03"
+  },
+  {
+    "case": "pod-memory-hog/user/4",
+    "system": "ss",
+    "view": "small",
+    "original_npz_sha": "69353f6adb346ed9427a51ee97cab0601aa12f976cf30a9aa218a909dde6b016",
+    "rerun_npz_sha": "69353f6adb346ed9427a51ee97cab0601aa12f976cf30a9aa218a909dde6b016",
+    "bytes_exact": true,
+    "array_digest": "d7f7589b75c0ffc09c0aa349f6d40832a292febec76ac62c54229e6f6656fa56"
+  },
+  {
+    "case": "pod-memory-hog/user/4",
+    "system": "ss",
+    "view": "medium",
+    "original_npz_sha": "1e12887928ab346258250f5bf46780853b1f5ab33c3d2dac967e28791d632ec3",
+    "rerun_npz_sha": "1e12887928ab346258250f5bf46780853b1f5ab33c3d2dac967e28791d632ec3",
+    "bytes_exact": true,
+    "array_digest": "5702dcf995c8a33f84f6bbe90e4983dfd68ccbf2cec631ed8310724161347632"
+  },
+  {
+    "case": "pod-memory-hog/user/4",
+    "system": "ss",
+    "view": "shared",
+    "original_npz_sha": "4b26b5654be3e4800d5bae02b9ec9b62f5230c7fa39b7bdf5d08a103efc7e0c0",
+    "rerun_npz_sha": "4b26b5654be3e4800d5bae02b9ec9b62f5230c7fa39b7bdf5d08a103efc7e0c0",
+    "bytes_exact": true,
+    "array_digest": "56c9a174bec3763f4b3c23413e60d1f7412c1f058529b43fadc10f39e389e818"
+  },
+  {
+    "case": "pod-cpu-hog/ts-auth-service/0",
+    "system": "tt",
+    "view": "small",
+    "original_npz_sha": "e1a4e1a0289753889e72424e19bb8bd1a27e01c5d8dac14dfafaf70bbbea816e",
+    "rerun_npz_sha": "e1a4e1a0289753889e72424e19bb8bd1a27e01c5d8dac14dfafaf70bbbea816e",
+    "bytes_exact": true,
+    "array_digest": "1335cf37fe9815a8d2e68004b209e9b68e0b7b385c4d9b9986c479f3f64878e8"
+  },
+  {
+    "case": "pod-cpu-hog/ts-auth-service/0",
+    "system": "tt",
+    "view": "medium",
+    "original_npz_sha": "b5f5ec025010df9d7f540e67dff1e7f611bf8a4ae98e0650357439040529e65d",
+    "rerun_npz_sha": "b5f5ec025010df9d7f540e67dff1e7f611bf8a4ae98e0650357439040529e65d",
+    "bytes_exact": true,
+    "array_digest": "80dccff6ce39a7cf15abdd3d32cb32fa26852840edb9f2d38aff91fb57ef6252"
+  },
+  {
+    "case": "pod-cpu-hog/ts-auth-service/0",
+    "system": "tt",
+    "view": "shared",
+    "original_npz_sha": "eb04caa11cb5486fb11425793f7fab19bb153c19fab4d9e434abe4a10f5c3500",
+    "rerun_npz_sha": "eb04caa11cb5486fb11425793f7fab19bb153c19fab4d9e434abe4a10f5c3500",
+    "bytes_exact": true,
+    "array_digest": "492ed487dc887d0e762105d20563ad4abe238fcecb419895b3b6fd797f884a9a"
+  },
+  {
+    "case": "pod-cpu-hog/ts-auth-service/1",
+    "system": "tt",
+    "view": "small",
+    "original_npz_sha": "baa0a58f1cbeb61699195b2ed8bf062c2ac4c4fc3c85487636b1196ee09edf5a",
+    "rerun_npz_sha": "baa0a58f1cbeb61699195b2ed8bf062c2ac4c4fc3c85487636b1196ee09edf5a",
+    "bytes_exact": true,
+    "array_digest": "b8489278c23a55802a4f720eb1159cb3795b51313905ca898bf68f952d74ed48"
+  },
+  {
+    "case": "pod-cpu-hog/ts-auth-service/1",
+    "system": "tt",
+    "view": "medium",
+    "original_npz_sha": "a416e18fb3ab301c2f9d6997ba19dab0a8da3bfd0c2ecfbe395a6c1da69596ca",
+    "rerun_npz_sha": "a416e18fb3ab301c2f9d6997ba19dab0a8da3bfd0c2ecfbe395a6c1da69596ca",
+    "bytes_exact": true,
+    "array_digest": "a4bc2d44a53fa454f7210f1a13ecf6172a69fbd9a1423451b5912bf87b5e4ded"
+  },
+  {
+    "case": "pod-cpu-hog/ts-auth-service/1",
+    "system": "tt",
+    "view": "shared",
+    "original_npz_sha": "e3abef25c6cb6eac2d61d8e80bd78fa4ddc2b7a11b7629ed5617f361bf0dc545",
+    "rerun_npz_sha": "e3abef25c6cb6eac2d61d8e80bd78fa4ddc2b7a11b7629ed5617f361bf0dc545",
+    "bytes_exact": true,
+    "array_digest": "491332f276206eda14f300002a3cd50a02ac00ce8fe3529af9e68297619b439f"
+  },
+  {
+    "case": "pod-cpu-hog/ts-auth-service/2",
+    "system": "tt",
+    "view": "small",
+    "original_npz_sha": "e2958474939912062c88ff05a3f88b1b88f161da933bc5350fd3808380a7f79d",
+    "rerun_npz_sha": "e2958474939912062c88ff05a3f88b1b88f161da933bc5350fd3808380a7f79d",
+    "bytes_exact": true,
+    "array_digest": "dfa896086d32bd0c6970e2ea5535b7910cefce2fb4cdad85b98bb2fa860e11db"
+  },
+  {
+    "case": "pod-cpu-hog/ts-auth-service/2",
+    "system": "tt",
+    "view": "medium",
+    "original_npz_sha": "8d83d54ad92c2e64724c7c5397c1ae33504cfc73aad22554f89bf94110749582",
+    "rerun_npz_sha": "8d83d54ad92c2e64724c7c5397c1ae33504cfc73aad22554f89bf94110749582",
+    "bytes_exact": true,
+    "array_digest": "2bb63561d83b1a86532aaecf93ff59aead8ab167c52a9fbd11b704b07e315f8c"
+  },
+  {
+    "case": "pod-cpu-hog/ts-auth-service/2",
+    "system": "tt",
+    "view": "shared",
+    "original_npz_sha": "5742d51db9ef2a4dd7a13b3cc32b2cb663077709ec75ac524ad84d9066d2fa78",
+    "rerun_npz_sha": "5742d51db9ef2a4dd7a13b3cc32b2cb663077709ec75ac524ad84d9066d2fa78",
+    "bytes_exact": true,
+    "array_digest": "4ab8c5be29a8c0a13d9a06ea1a5aee7ca1b2db70cb11577013cbaf377dbee1d8"
+  },
+  {
+    "case": "pod-cpu-hog/ts-basic-service/0",
+    "system": "tt",
+    "view": "small",
+    "original_npz_sha": "7a73e8b5a291ad0e676a7f2b739e0d823ee4557d85e76c8ec16640e99bd469ce",
+    "rerun_npz_sha": "7a73e8b5a291ad0e676a7f2b739e0d823ee4557d85e76c8ec16640e99bd469ce",
+    "bytes_exact": true,
+    "array_digest": "ed459209340b1c7818f57c6791690b7563ffbc3edd889eeac0b0da5fdf7fe67e"
+  },
+  {
+    "case": "pod-cpu-hog/ts-basic-service/0",
+    "system": "tt",
+    "view": "medium",
+    "original_npz_sha": "63b65806d783bc4aaf814d08c1990e6b483d35d3b353d02e08cf27421527a572",
+    "rerun_npz_sha": "63b65806d783bc4aaf814d08c1990e6b483d35d3b353d02e08cf27421527a572",
+    "bytes_exact": true,
+    "array_digest": "5967e413e034a9b23e2d880c7522f6d00cb95c10a2784bc5cfc3f5c335337605"
+  },
+  {
+    "case": "pod-cpu-hog/ts-basic-service/0",
+    "system": "tt",
+    "view": "shared",
+    "original_npz_sha": "b0cd16b33516de6dd96e6f0a54c716999eb33fdb136fb297b61c0787c862ba13",
+    "rerun_npz_sha": "b0cd16b33516de6dd96e6f0a54c716999eb33fdb136fb297b61c0787c862ba13",
+    "bytes_exact": true,
+    "array_digest": "1183c48293988cfa2f310871577de62a08167c74a029debe52b5b1e0054c4b21"
+  },
+  {
+    "case": "pod-cpu-hog/ts-basic-service/1",
+    "system": "tt",
+    "view": "small",
+    "original_npz_sha": "52f8a5016a4e513f3c93017afec9a7b28f597d253f81b6b8f44dbc18cf52a1e5",
+    "rerun_npz_sha": "52f8a5016a4e513f3c93017afec9a7b28f597d253f81b6b8f44dbc18cf52a1e5",
+    "bytes_exact": true,
+    "array_digest": "ec37e2135db77419ea96f036b8d016618dda133da2f5315c92d62c2973921726"
+  },
+  {
+    "case": "pod-cpu-hog/ts-basic-service/1",
+    "system": "tt",
+    "view": "medium",
+    "original_npz_sha": "81b9a3ddb6ab34a60ba9149ca7006879975836d07c008959a4b101e3626e8ecb",
+    "rerun_npz_sha": "81b9a3ddb6ab34a60ba9149ca7006879975836d07c008959a4b101e3626e8ecb",
+    "bytes_exact": true,
+    "array_digest": "ffc06d6499a2185f9d87311294e2a19be8743a06fe0316ccbe134b722c756f59"
+  },
+  {
+    "case": "pod-cpu-hog/ts-basic-service/1",
+    "system": "tt",
+    "view": "shared",
+    "original_npz_sha": "17469dffc1a7f90c0d6f49078f123271b0789c589fb5fb30b761bba59bceafa1",
+    "rerun_npz_sha": "17469dffc1a7f90c0d6f49078f123271b0789c589fb5fb30b761bba59bceafa1",
+    "bytes_exact": true,
+    "array_digest": "25ca4e8a62541df3d7f72781818a1122e82c8f6f9570df2d88650fc9eb533911"
+  },
+  {
+    "case": "pod-cpu-hog/ts-basic-service/2",
+    "system": "tt",
+    "view": "small",
+    "original_npz_sha": "bf1cc0c0b6b1afa24c93b810781c4b9499995e728fad7944b5175c322d7373f7",
+    "rerun_npz_sha": "bf1cc0c0b6b1afa24c93b810781c4b9499995e728fad7944b5175c322d7373f7",
+    "bytes_exact": true,
+    "array_digest": "a6235b4ab813e9c87a9fc1a8d59abd966fc54d4dad77092ebcbc7902a6df5149"
+  },
+  {
+    "case": "pod-cpu-hog/ts-basic-service/2",
+    "system": "tt",
+    "view": "medium",
+    "original_npz_sha": "9544e8cb5a019ebdcecbde1eb02ea377f1b00148e344e89e550478ae27823b1d",
+    "rerun_npz_sha": "9544e8cb5a019ebdcecbde1eb02ea377f1b00148e344e89e550478ae27823b1d",
+    "bytes_exact": true,
+    "array_digest": "543a4b82848e1a2e71f9435effcb000dff28cb5b8552a99a8036e0e40efe9a5a"
+  },
+  {
+    "case": "pod-cpu-hog/ts-basic-service/2",
+    "system": "tt",
+    "view": "shared",
+    "original_npz_sha": "d71bb517fd772f6052a48e525bbb696781fcca530ccf4865fc65c7cabe370c72",
+    "rerun_npz_sha": "d71bb517fd772f6052a48e525bbb696781fcca530ccf4865fc65c7cabe370c72",
+    "bytes_exact": true,
+    "array_digest": "79736237c990eae1a30dc135178a6f5cc2d4ab775b1cc32aaef078676a1fb8e6"
+  },
+  {
+    "case": "pod-cpu-hog/ts-order-service/0",
+    "system": "tt",
+    "view": "small",
+    "original_npz_sha": "179c82b385a9b102274b728773628b51e8bf17cb44b7c9b7fd6ed58150411dde",
+    "rerun_npz_sha": "179c82b385a9b102274b728773628b51e8bf17cb44b7c9b7fd6ed58150411dde",
+    "bytes_exact": true,
+    "array_digest": "ddf9a664a41b243e7b16fb11d3e87e4422db37ec79d1275ce7237061cabbc920"
+  },
+  {
+    "case": "pod-cpu-hog/ts-order-service/0",
+    "system": "tt",
+    "view": "medium",
+    "original_npz_sha": "301666620fcb84b72be98f68d789c673c4277485e55aa858c979ce53e982e7d1",
+    "rerun_npz_sha": "301666620fcb84b72be98f68d789c673c4277485e55aa858c979ce53e982e7d1",
+    "bytes_exact": true,
+    "array_digest": "d29f2a6b560a8e3475ba2ca5c4f1159b8c3aa949f74aa958b03fe7df23dcf2da"
+  },
+  {
+    "case": "pod-cpu-hog/ts-order-service/0",
+    "system": "tt",
+    "view": "shared",
+    "original_npz_sha": "34dd478f800dc97c79230c1616791958c8d619c2dbc61b89510d96c0e48a22fb",
+    "rerun_npz_sha": "34dd478f800dc97c79230c1616791958c8d619c2dbc61b89510d96c0e48a22fb",
+    "bytes_exact": true,
+    "array_digest": "c7c64bfc9092730772f55deac905479fa1a0b017098e0e2efa0ee8eb4ee52258"
+  },
+  {
+    "case": "pod-cpu-hog/ts-order-service/1",
+    "system": "tt",
+    "view": "small",
+    "original_npz_sha": "34c1920159dfa7e88165f84f9fb2817dc8ce2aefa7b54a0f8565c9b106d6389b",
+    "rerun_npz_sha": "34c1920159dfa7e88165f84f9fb2817dc8ce2aefa7b54a0f8565c9b106d6389b",
+    "bytes_exact": true,
+    "array_digest": "a1b071e318cb6fd9d8524073d631de26e7de0ca8a2cf5b65913d68fe83a24b33"
+  },
+  {
+    "case": "pod-cpu-hog/ts-order-service/1",
+    "system": "tt",
+    "view": "medium",
+    "original_npz_sha": "214d9ca94e4697094476d744f468bacc7f78f55a2ef6b6410330623da4a3cfbf",
+    "rerun_npz_sha": "214d9ca94e4697094476d744f468bacc7f78f55a2ef6b6410330623da4a3cfbf",
+    "bytes_exact": true,
+    "array_digest": "b2dbb8260c3e23b093f612675623c15ef0b851c5f54026c1cac9a958c3878ff7"
+  },
+  {
+    "case": "pod-cpu-hog/ts-order-service/1",
+    "system": "tt",
+    "view": "shared",
+    "original_npz_sha": "bea8d4155dcfdf20e250c685b8d2961c599369fe1349950f84a031955ea18413",
+    "rerun_npz_sha": "bea8d4155dcfdf20e250c685b8d2961c599369fe1349950f84a031955ea18413",
+    "bytes_exact": true,
+    "array_digest": "90fedb9ed5c5d32013c6ac09af93089a3324f6675ba80e749d8e4d6f38e2453e"
+  },
+  {
+    "case": "pod-cpu-hog/ts-order-service/2",
+    "system": "tt",
+    "view": "small",
+    "original_npz_sha": "53b6356aea49066342f531465b5d081609ef6b57084fd0fd975b8b2ff2240570",
+    "rerun_npz_sha": "53b6356aea49066342f531465b5d081609ef6b57084fd0fd975b8b2ff2240570",
+    "bytes_exact": true,
+    "array_digest": "75140d68202763d67a3107b136239445ccc351a6fb3c692eb05afd1fec75872f"
+  },
+  {
+    "case": "pod-cpu-hog/ts-order-service/2",
+    "system": "tt",
+    "view": "medium",
+    "original_npz_sha": "ad4d1b9a9c1710f465498878b8765e4496e09cb44a16d9da31dca6b0b4410a41",
+    "rerun_npz_sha": "ad4d1b9a9c1710f465498878b8765e4496e09cb44a16d9da31dca6b0b4410a41",
+    "bytes_exact": true,
+    "array_digest": "7db76b4f5fda9b3b81d3ab812c6112496c55ca93fb2c69417f3d2c7f3705f1e9"
+  },
+  {
+    "case": "pod-cpu-hog/ts-order-service/2",
+    "system": "tt",
+    "view": "shared",
+    "original_npz_sha": "69e9e59b3858c816ec8c0000e00abd4dc7f94b58678febd2522cc9be88621901",
+    "rerun_npz_sha": "69e9e59b3858c816ec8c0000e00abd4dc7f94b58678febd2522cc9be88621901",
+    "bytes_exact": true,
+    "array_digest": "3ffb964a8dadca39188b39d313efdf25ea964a38d0dea9a77743b19dabeb56fa"
+  },
+  {
+    "case": "pod-cpu-hog/ts-station-service/0",
+    "system": "tt",
+    "view": "small",
+    "original_npz_sha": "e00ae9e26424e447968d3140e89f80455d57334d86d8c64ce7c9e43e03d585c0",
+    "rerun_npz_sha": "e00ae9e26424e447968d3140e89f80455d57334d86d8c64ce7c9e43e03d585c0",
+    "bytes_exact": true,
+    "array_digest": "4e5d9fc796743011e4b3f72118996b387bb860012811d3d5f51baf4f0f84e357"
+  },
+  {
+    "case": "pod-cpu-hog/ts-station-service/0",
+    "system": "tt",
+    "view": "medium",
+    "original_npz_sha": "69e6bf151edba348e4d6a4644429b5ea6409c02c3900c08d8167566124658084",
+    "rerun_npz_sha": "69e6bf151edba348e4d6a4644429b5ea6409c02c3900c08d8167566124658084",
+    "bytes_exact": true,
+    "array_digest": "769e05bc5eb6c7e0dd9a5f7e50e170770c5f2d740dc3b647ec8fdd35f3df938c"
+  },
+  {
+    "case": "pod-cpu-hog/ts-station-service/0",
+    "system": "tt",
+    "view": "shared",
+    "original_npz_sha": "db893f5bf29f3252f35b3fdb4580ea78093692a6bea1917f2eec894195b65ace",
+    "rerun_npz_sha": "db893f5bf29f3252f35b3fdb4580ea78093692a6bea1917f2eec894195b65ace",
+    "bytes_exact": true,
+    "array_digest": "1c57cec13521cc3b676d427c9633b52bc76de8ce8729e75e43c42846fc2d643d"
+  },
+  {
+    "case": "pod-cpu-hog/ts-station-service/1",
+    "system": "tt",
+    "view": "small",
+    "original_npz_sha": "1fb764b9f837943a530de9927c30a9fbb389ac5f61d91f7f22ca7d9044f2d95b",
+    "rerun_npz_sha": "1fb764b9f837943a530de9927c30a9fbb389ac5f61d91f7f22ca7d9044f2d95b",
+    "bytes_exact": true,
+    "array_digest": "a16befaeec938e8343ef1835c7ed438d9c04ac4335504839205da765b6439348"
+  },
+  {
+    "case": "pod-cpu-hog/ts-station-service/1",
+    "system": "tt",
+    "view": "medium",
+    "original_npz_sha": "1c8a8d8ec53854926c440919b439786b2150d656deef8090d8120d1564cc29f6",
+    "rerun_npz_sha": "1c8a8d8ec53854926c440919b439786b2150d656deef8090d8120d1564cc29f6",
+    "bytes_exact": true,
+    "array_digest": "d7983f9e4cb1831e109f323c9577991befe7616de039becb225b49dc489eda4b"
+  },
+  {
+    "case": "pod-cpu-hog/ts-station-service/1",
+    "system": "tt",
+    "view": "shared",
+    "original_npz_sha": "2317926236cbb841d1af35e23f84527f548fb4400cbc149ff47cc88b57447aa2",
+    "rerun_npz_sha": "2317926236cbb841d1af35e23f84527f548fb4400cbc149ff47cc88b57447aa2",
+    "bytes_exact": true,
+    "array_digest": "98ee2bac6cedf7830d6739ecf835fe6e4d994c3009ae7a8df13a5896119a8534"
+  },
+  {
+    "case": "pod-cpu-hog/ts-station-service/2",
+    "system": "tt",
+    "view": "small",
+    "original_npz_sha": "467e870699d6255fd114bcc04e54ae6a2d721e7230fdb523702dc4fc10fab0a2",
+    "rerun_npz_sha": "467e870699d6255fd114bcc04e54ae6a2d721e7230fdb523702dc4fc10fab0a2",
+    "bytes_exact": true,
+    "array_digest": "1a8e4d973508537bfc1d0a08d2ed300ec5e702b2753a2df99a41a921748bbc2f"
+  },
+  {
+    "case": "pod-cpu-hog/ts-station-service/2",
+    "system": "tt",
+    "view": "medium",
+    "original_npz_sha": "11da646f2b900669c87298b6f49fc31f286053cc7b8542011ffaf9233a29b097",
+    "rerun_npz_sha": "11da646f2b900669c87298b6f49fc31f286053cc7b8542011ffaf9233a29b097",
+    "bytes_exact": true,
+    "array_digest": "0238ac6747781d3a80df866f279d7980968cc16645ee186cf989ac6542fa9487"
+  },
+  {
+    "case": "pod-cpu-hog/ts-station-service/2",
+    "system": "tt",
+    "view": "shared",
+    "original_npz_sha": "75a0579ec5fc6c598b1a1b1b9033149828a9d708bbe6673af666bb7829c56b68",
+    "rerun_npz_sha": "75a0579ec5fc6c598b1a1b1b9033149828a9d708bbe6673af666bb7829c56b68",
+    "bytes_exact": true,
+    "array_digest": "f616cbe0b9a227c1c71735a1886352c7a2b3bc86b7d329ff53786224709f9736"
+  },
+  {
+    "case": "pod-cpu-hog/ts-train-service/0",
+    "system": "tt",
+    "view": "small",
+    "original_npz_sha": "41224e42c14c35bcbd222fddbd7e34be78a586d921f7d5670f408515c0114e83",
+    "rerun_npz_sha": "41224e42c14c35bcbd222fddbd7e34be78a586d921f7d5670f408515c0114e83",
+    "bytes_exact": true,
+    "array_digest": "2dc764302dcfc2e9466d3f086dd74f333f970a8d6fec23e7cccdf59fb7a1a708"
+  },
+  {
+    "case": "pod-cpu-hog/ts-train-service/0",
+    "system": "tt",
+    "view": "medium",
+    "original_npz_sha": "001f0e6da5cf45683169715969dac5d23e49b101db28026cb0ef3aebc766b438",
+    "rerun_npz_sha": "001f0e6da5cf45683169715969dac5d23e49b101db28026cb0ef3aebc766b438",
+    "bytes_exact": true,
+    "array_digest": "9ccb903c8e135859cbe06e9533504424ce8b97b21b6177695c8433104cabbaeb"
+  },
+  {
+    "case": "pod-cpu-hog/ts-train-service/0",
+    "system": "tt",
+    "view": "shared",
+    "original_npz_sha": "1db3eba415cedc37b01833d2b783ae75757613570c4b4e4f9710828bad2e45b1",
+    "rerun_npz_sha": "1db3eba415cedc37b01833d2b783ae75757613570c4b4e4f9710828bad2e45b1",
+    "bytes_exact": true,
+    "array_digest": "9f4f6d37231392aec5c0f7b0094621f9fa3d9e394017b7da267404b6407eeeea"
+  },
+  {
+    "case": "pod-cpu-hog/ts-train-service/1",
+    "system": "tt",
+    "view": "small",
+    "original_npz_sha": "280da9ac001b764d4eaad3c1d8f8b324e623f21b4baf058500eedd5f755d6d3d",
+    "rerun_npz_sha": "280da9ac001b764d4eaad3c1d8f8b324e623f21b4baf058500eedd5f755d6d3d",
+    "bytes_exact": true,
+    "array_digest": "040d9ef01e221377f786b2a68b94dc8bf791eea19c8357a77cb231466e79581f"
+  },
+  {
+    "case": "pod-cpu-hog/ts-train-service/1",
+    "system": "tt",
+    "view": "medium",
+    "original_npz_sha": "d6933cb8856253d09fd3e58a4560112a2606f062f62c6018595ce99af0a82e56",
+    "rerun_npz_sha": "d6933cb8856253d09fd3e58a4560112a2606f062f62c6018595ce99af0a82e56",
+    "bytes_exact": true,
+    "array_digest": "ee10a24f27f1e60c5d6d1b0e596af45686f501a69ae878cef28dcf5c8aa8ac5f"
+  },
+  {
+    "case": "pod-cpu-hog/ts-train-service/1",
+    "system": "tt",
+    "view": "shared",
+    "original_npz_sha": "d3be773ce1fd94cc89797f046d07241c303a6cec7e8025ee6484dd714c4baed5",
+    "rerun_npz_sha": "d3be773ce1fd94cc89797f046d07241c303a6cec7e8025ee6484dd714c4baed5",
+    "bytes_exact": true,
+    "array_digest": "3a82f7a428d5b8aab39732e0d5282de9db0dbc64444b9ab252bcc5c312a422fc"
+  },
+  {
+    "case": "pod-cpu-hog/ts-train-service/2",
+    "system": "tt",
+    "view": "small",
+    "original_npz_sha": "dd89c89ac23b63b643b6fe6a91a3c240e22c526f0901bcb337c3fa9e3a7e1f73",
+    "rerun_npz_sha": "dd89c89ac23b63b643b6fe6a91a3c240e22c526f0901bcb337c3fa9e3a7e1f73",
+    "bytes_exact": true,
+    "array_digest": "32ce94669ca4ba0d0a52d481f18b64671fe4653f688d556396b264f4addd9d19"
+  },
+  {
+    "case": "pod-cpu-hog/ts-train-service/2",
+    "system": "tt",
+    "view": "medium",
+    "original_npz_sha": "8e2ef52d827e60105f58d3e40abab19bc304b01a1db130f35df8742d37235918",
+    "rerun_npz_sha": "8e2ef52d827e60105f58d3e40abab19bc304b01a1db130f35df8742d37235918",
+    "bytes_exact": true,
+    "array_digest": "bd5fc677f44fca499dc899ee00e3dc351a4be023f7b3297728545b5986ec68f3"
+  },
+  {
+    "case": "pod-cpu-hog/ts-train-service/2",
+    "system": "tt",
+    "view": "shared",
+    "original_npz_sha": "2a01e89e42429754be89fd13f9baef41f85595c96b814dd938bd4339cd646f06",
+    "rerun_npz_sha": "2a01e89e42429754be89fd13f9baef41f85595c96b814dd938bd4339cd646f06",
+    "bytes_exact": true,
+    "array_digest": "97e61d66b4d5a9fb437400ec300fada360bf2874d988c3e1f5ff514e568e0b30"
+  },
+  {
+    "case": "pod-cpu-hog/ts-travel-service/0",
+    "system": "tt",
+    "view": "small",
+    "original_npz_sha": "1faa5ded7ec33e8525d98eabfef89c9fb1ffa5bef555b07544ce7e5e5e38a4c5",
+    "rerun_npz_sha": "1faa5ded7ec33e8525d98eabfef89c9fb1ffa5bef555b07544ce7e5e5e38a4c5",
+    "bytes_exact": true,
+    "array_digest": "81150680e6e44770fb245f2246a38790898e26a84104e2a91b58cbc4a0306576"
+  },
+  {
+    "case": "pod-cpu-hog/ts-travel-service/0",
+    "system": "tt",
+    "view": "medium",
+    "original_npz_sha": "544f67a67e8999d2a371eb3c7f32d8eac65cd236f2895765b179c3c58e357646",
+    "rerun_npz_sha": "544f67a67e8999d2a371eb3c7f32d8eac65cd236f2895765b179c3c58e357646",
+    "bytes_exact": true,
+    "array_digest": "5c8491c9125e36ab41f3ea719bf524a55e9c67df4448f2738a948369c80c3aef"
+  },
+  {
+    "case": "pod-cpu-hog/ts-travel-service/0",
+    "system": "tt",
+    "view": "shared",
+    "original_npz_sha": "d19cf1c03c13a19390a024d32e1a398bff8aceddbe60365e50241b463f98b1b3",
+    "rerun_npz_sha": "d19cf1c03c13a19390a024d32e1a398bff8aceddbe60365e50241b463f98b1b3",
+    "bytes_exact": true,
+    "array_digest": "763509667d685bb6d7fc1631e6990b098f39cbd0201583590a78471976df18f4"
+  },
+  {
+    "case": "pod-cpu-hog/ts-travel-service/1",
+    "system": "tt",
+    "view": "small",
+    "original_npz_sha": "b1632cd4361a19b22262ec196a8cbee2cdd3cafecd70677d2861607c0ee95b42",
+    "rerun_npz_sha": "b1632cd4361a19b22262ec196a8cbee2cdd3cafecd70677d2861607c0ee95b42",
+    "bytes_exact": true,
+    "array_digest": "f70a2b04571400a972503a49dc3ec92a3e3ad3b8739538e821ff3db1ee65c6f5"
+  },
+  {
+    "case": "pod-cpu-hog/ts-travel-service/1",
+    "system": "tt",
+    "view": "medium",
+    "original_npz_sha": "fe867c97bec094219b7867878a5a6bcba14e1c4d3141285d7c2ab712720ddc3d",
+    "rerun_npz_sha": "fe867c97bec094219b7867878a5a6bcba14e1c4d3141285d7c2ab712720ddc3d",
+    "bytes_exact": true,
+    "array_digest": "8916011e1d5e9e2bd70a1e7ff82f3be6de6c06cf9099bef8f33222a9ef44602b"
+  },
+  {
+    "case": "pod-cpu-hog/ts-travel-service/1",
+    "system": "tt",
+    "view": "shared",
+    "original_npz_sha": "b4cb6bc5cb930545777662391cc6aa63340c27272ad32fc7144b6c1dcf8af8ff",
+    "rerun_npz_sha": "b4cb6bc5cb930545777662391cc6aa63340c27272ad32fc7144b6c1dcf8af8ff",
+    "bytes_exact": true,
+    "array_digest": "d0a6585e88b0fa93b49deb70849a2f953336ce519d3b04a1557b1715b88894ab"
+  },
+  {
+    "case": "pod-cpu-hog/ts-travel-service/2",
+    "system": "tt",
+    "view": "small",
+    "original_npz_sha": "d2e8a05965c8439d54e1765fb68e1ef0bb30293d6ef51afb0ff8c93ee3c9c213",
+    "rerun_npz_sha": "d2e8a05965c8439d54e1765fb68e1ef0bb30293d6ef51afb0ff8c93ee3c9c213",
+    "bytes_exact": true,
+    "array_digest": "bcf52522cc5113c7f1dc93862a0a42d7db40d64fdeddf655421688809d6ea90c"
+  },
+  {
+    "case": "pod-cpu-hog/ts-travel-service/2",
+    "system": "tt",
+    "view": "medium",
+    "original_npz_sha": "f293adb7cf855f20f044c7526a1739f4c06cf13afa8484b62cee0c01de9a9e44",
+    "rerun_npz_sha": "f293adb7cf855f20f044c7526a1739f4c06cf13afa8484b62cee0c01de9a9e44",
+    "bytes_exact": true,
+    "array_digest": "837b831bd1915865b1c0516633391e051b916c1c8d20439c0ddb46b327c7026c"
+  },
+  {
+    "case": "pod-cpu-hog/ts-travel-service/2",
+    "system": "tt",
+    "view": "shared",
+    "original_npz_sha": "f8aaa6608a6dada05aa92013f801e6cb81ecf65d47d65f627b7eaf02b5caf003",
+    "rerun_npz_sha": "f8aaa6608a6dada05aa92013f801e6cb81ecf65d47d65f627b7eaf02b5caf003",
+    "bytes_exact": true,
+    "array_digest": "3b91645eb8cc1cf774f66aa7fb0a956d8606a2a1aaf1ea2fcc4df9fee034b827"
+  },
+  {
+    "case": "pod-cpu-hog/ts-user-service/0",
+    "system": "tt",
+    "view": "small",
+    "original_npz_sha": "646873b061d88afa332aa6932fe236284fbd69ac026dd0d63eef4127d0d8e2fa",
+    "rerun_npz_sha": "646873b061d88afa332aa6932fe236284fbd69ac026dd0d63eef4127d0d8e2fa",
+    "bytes_exact": true,
+    "array_digest": "84ff4a66a649b20d38f05fb660a84b331044b6727464a99e1c469943802763ed"
+  },
+  {
+    "case": "pod-cpu-hog/ts-user-service/0",
+    "system": "tt",
+    "view": "medium",
+    "original_npz_sha": "d1d5029d47dcf2bf5e89480bc8e817338798b20366d2945d2006f6fd705c4886",
+    "rerun_npz_sha": "d1d5029d47dcf2bf5e89480bc8e817338798b20366d2945d2006f6fd705c4886",
+    "bytes_exact": true,
+    "array_digest": "e1180c443ed5a36a03ebbb390afa4625523d44f82fb78f9b88cbf48469a1b802"
+  },
+  {
+    "case": "pod-cpu-hog/ts-user-service/0",
+    "system": "tt",
+    "view": "shared",
+    "original_npz_sha": "32ca89dc7d72e3495f1df597ef37bd18ced17be4af4af795f63c75384d979a9d",
+    "rerun_npz_sha": "32ca89dc7d72e3495f1df597ef37bd18ced17be4af4af795f63c75384d979a9d",
+    "bytes_exact": true,
+    "array_digest": "ff2828b34ac7197b5825faa321d01b92d83e342f3b50d3cc2d7b03ba5ae882ae"
+  },
+  {
+    "case": "pod-cpu-hog/ts-user-service/1",
+    "system": "tt",
+    "view": "small",
+    "original_npz_sha": "84ab21a1a5f5f0886be39b0aca62fa36b5ff7d247befaae30fdf882556fb4b64",
+    "rerun_npz_sha": "84ab21a1a5f5f0886be39b0aca62fa36b5ff7d247befaae30fdf882556fb4b64",
+    "bytes_exact": true,
+    "array_digest": "98f78c0eff3921bc1bb38d951dd005a9eb0a654f6567645d6af02557bf1d221e"
+  },
+  {
+    "case": "pod-cpu-hog/ts-user-service/1",
+    "system": "tt",
+    "view": "medium",
+    "original_npz_sha": "e07d89f88fd1d9163dc58558a6dd994099821c3ba8a56240943f562887ba6f02",
+    "rerun_npz_sha": "e07d89f88fd1d9163dc58558a6dd994099821c3ba8a56240943f562887ba6f02",
+    "bytes_exact": true,
+    "array_digest": "2a3841eaf99f70d1bff643d77536c630069439160d4399fc99a968c06a748063"
+  },
+  {
+    "case": "pod-cpu-hog/ts-user-service/1",
+    "system": "tt",
+    "view": "shared",
+    "original_npz_sha": "ebb3738f5884eff9bc1aa21a49dff248c04070b494196bcaf9f0e34ea3b2459f",
+    "rerun_npz_sha": "ebb3738f5884eff9bc1aa21a49dff248c04070b494196bcaf9f0e34ea3b2459f",
+    "bytes_exact": true,
+    "array_digest": "21a07cf6ac9829d75ea360c0cdefa6fc87d3dc9c1e9215ed1629804b0ced0d7c"
+  },
+  {
+    "case": "pod-cpu-hog/ts-user-service/2",
+    "system": "tt",
+    "view": "small",
+    "original_npz_sha": "bcf58106e996e5f8cd36303ca5b439c97b27c760f42103fcda9c5d7f7b31012f",
+    "rerun_npz_sha": "bcf58106e996e5f8cd36303ca5b439c97b27c760f42103fcda9c5d7f7b31012f",
+    "bytes_exact": true,
+    "array_digest": "602fffc55da0773c87bd82027ad145fcd95e4720435e1671e06b48d4a0678161"
+  },
+  {
+    "case": "pod-cpu-hog/ts-user-service/2",
+    "system": "tt",
+    "view": "medium",
+    "original_npz_sha": "b9c6fc1843285a120b2d3a6f6d8b83643ca60d8123f54841f25423fd72c683de",
+    "rerun_npz_sha": "b9c6fc1843285a120b2d3a6f6d8b83643ca60d8123f54841f25423fd72c683de",
+    "bytes_exact": true,
+    "array_digest": "400e721ca346282cc8f649fc54210235903576f5c3925e64f628e72171530500"
+  },
+  {
+    "case": "pod-cpu-hog/ts-user-service/2",
+    "system": "tt",
+    "view": "shared",
+    "original_npz_sha": "7067b7d651b12ce04b9a370c76344935d322c30f75460b3651380f7e5b4647d9",
+    "rerun_npz_sha": "7067b7d651b12ce04b9a370c76344935d322c30f75460b3651380f7e5b4647d9",
+    "bytes_exact": true,
+    "array_digest": "46d7eb9b6eb2ccdfc373a4b6d94a09e2a1e04825bc3379536bad84a4f5e687e5"
+  },
+  {
+    "case": "pod-memory-hog/ts-auth-service/0",
+    "system": "tt",
+    "view": "small",
+    "original_npz_sha": "66c185fc068078d22ba0d74d4179d846c972e889b70c96fb9c616366e276a18e",
+    "rerun_npz_sha": "66c185fc068078d22ba0d74d4179d846c972e889b70c96fb9c616366e276a18e",
+    "bytes_exact": true,
+    "array_digest": "6d910e0611b0234c78ff114a5d0333cb9a9801bf1bee16868f578183893f5034"
+  },
+  {
+    "case": "pod-memory-hog/ts-auth-service/0",
+    "system": "tt",
+    "view": "medium",
+    "original_npz_sha": "902c3a391a0fe24f0e1883ab24e04384a992ea37d0753a631ce253192b191b54",
+    "rerun_npz_sha": "902c3a391a0fe24f0e1883ab24e04384a992ea37d0753a631ce253192b191b54",
+    "bytes_exact": true,
+    "array_digest": "04aa829e9575ca21cd657f2d4c482a808a1686e582a0b9e06af81f77854e4288"
+  },
+  {
+    "case": "pod-memory-hog/ts-auth-service/0",
+    "system": "tt",
+    "view": "shared",
+    "original_npz_sha": "3f0e86e588f1aacc0c82c8a025c658bc541b662a1c6a066544cb8327dd339744",
+    "rerun_npz_sha": "3f0e86e588f1aacc0c82c8a025c658bc541b662a1c6a066544cb8327dd339744",
+    "bytes_exact": true,
+    "array_digest": "18cbd1117a4d97ba8abee9048255bf9d5ba288cfcdacc33b59e23a491df3962f"
+  },
+  {
+    "case": "pod-memory-hog/ts-auth-service/1",
+    "system": "tt",
+    "view": "small",
+    "original_npz_sha": "23b3a9a77a3919c4ebe5abc1712247f136100023dda2cdad4888f73076e32fd8",
+    "rerun_npz_sha": "23b3a9a77a3919c4ebe5abc1712247f136100023dda2cdad4888f73076e32fd8",
+    "bytes_exact": true,
+    "array_digest": "dd118af5d6ab9fb786d2a747029f78f0839db55e35fad3e4d2585e6cfe8e656d"
+  },
+  {
+    "case": "pod-memory-hog/ts-auth-service/1",
+    "system": "tt",
+    "view": "medium",
+    "original_npz_sha": "70dc953e19e02544df2378d9e3db16dd7d1f42d5355be94307e4af9d7a5f3630",
+    "rerun_npz_sha": "70dc953e19e02544df2378d9e3db16dd7d1f42d5355be94307e4af9d7a5f3630",
+    "bytes_exact": true,
+    "array_digest": "265e9cb90bdda13e9ceebaba24ab6e4208d722b952f4bb096d42d3986c7eb805"
+  },
+  {
+    "case": "pod-memory-hog/ts-auth-service/1",
+    "system": "tt",
+    "view": "shared",
+    "original_npz_sha": "93cd346437e0d5df5d17afb38d324162b8d92f0b5b08b6099ee8774492df9f10",
+    "rerun_npz_sha": "93cd346437e0d5df5d17afb38d324162b8d92f0b5b08b6099ee8774492df9f10",
+    "bytes_exact": true,
+    "array_digest": "d52066fb5a79bcfc9cac38232887a1eece51cccf802e18af4eb48ce0cc9869ad"
+  },
+  {
+    "case": "pod-memory-hog/ts-auth-service/2",
+    "system": "tt",
+    "view": "small",
+    "original_npz_sha": "085737153c08fe00fa70853ac0462acca0718f2164e1f3a86dcd8337231ccb9c",
+    "rerun_npz_sha": "085737153c08fe00fa70853ac0462acca0718f2164e1f3a86dcd8337231ccb9c",
+    "bytes_exact": true,
+    "array_digest": "62a1ff4a035d9870f99176ed50634dd2064f164d8f196e3e10c2c13445a2a59c"
+  },
+  {
+    "case": "pod-memory-hog/ts-auth-service/2",
+    "system": "tt",
+    "view": "medium",
+    "original_npz_sha": "0f4af920b99aadb3a3c9c1d9493b52c312972162c247a9fa5db75b6661c32043",
+    "rerun_npz_sha": "0f4af920b99aadb3a3c9c1d9493b52c312972162c247a9fa5db75b6661c32043",
+    "bytes_exact": true,
+    "array_digest": "51bc28c8f9fba7bd777cf395fd44950a14ee6438609bcb3cde3afedf653a5c83"
+  },
+  {
+    "case": "pod-memory-hog/ts-auth-service/2",
+    "system": "tt",
+    "view": "shared",
+    "original_npz_sha": "a273e22b6c3114bb84e02e35f99beec8c5475dd70ced8a809b78799d973d9bb9",
+    "rerun_npz_sha": "a273e22b6c3114bb84e02e35f99beec8c5475dd70ced8a809b78799d973d9bb9",
+    "bytes_exact": true,
+    "array_digest": "5cafac3fc87225c0710eb6ac5d7eed8bb5cecba2432e089134c9dcf06bdceeb8"
+  },
+  {
+    "case": "pod-memory-hog/ts-basic-service/0",
+    "system": "tt",
+    "view": "small",
+    "original_npz_sha": "13a68d46ceec3724f01f3906e7a26f0d2b9d8b5beac93cb459493a71fe802221",
+    "rerun_npz_sha": "13a68d46ceec3724f01f3906e7a26f0d2b9d8b5beac93cb459493a71fe802221",
+    "bytes_exact": true,
+    "array_digest": "f8917d21ad50bb71e6255b158490bd5b9166654224c0a8bc31d09a93c0fa812d"
+  },
+  {
+    "case": "pod-memory-hog/ts-basic-service/0",
+    "system": "tt",
+    "view": "medium",
+    "original_npz_sha": "b3b3a1dc6d04e3e93be8f488a473c30e9f1fc05068dfcbef618b015ece4bf924",
+    "rerun_npz_sha": "b3b3a1dc6d04e3e93be8f488a473c30e9f1fc05068dfcbef618b015ece4bf924",
+    "bytes_exact": true,
+    "array_digest": "785a704421a5d14776e9c5786b9dd02670e84c48e4c6ecb99c5a30a902ec730a"
+  },
+  {
+    "case": "pod-memory-hog/ts-basic-service/0",
+    "system": "tt",
+    "view": "shared",
+    "original_npz_sha": "be0a6d6af69370d3f89fef19db752597fcf6f851c6c68ff8ae452dedf9bac4eb",
+    "rerun_npz_sha": "be0a6d6af69370d3f89fef19db752597fcf6f851c6c68ff8ae452dedf9bac4eb",
+    "bytes_exact": true,
+    "array_digest": "82c19025eaa0e24a4c450487a0272bce1a5d30083d53069f9d263a9a7da13387"
+  },
+  {
+    "case": "pod-memory-hog/ts-basic-service/1",
+    "system": "tt",
+    "view": "small",
+    "original_npz_sha": "b42fe92b96678d45a6e9780321261717f87d7dfae246f47cfa3f0c36980d36d6",
+    "rerun_npz_sha": "b42fe92b96678d45a6e9780321261717f87d7dfae246f47cfa3f0c36980d36d6",
+    "bytes_exact": true,
+    "array_digest": "e00550f4151a966b76dbdabf90d17f623a5481f8c2d45fae306012b61a3daef7"
+  },
+  {
+    "case": "pod-memory-hog/ts-basic-service/1",
+    "system": "tt",
+    "view": "medium",
+    "original_npz_sha": "4f9d3c941e743c741d5b89c7985b5791f039d12bf0aec5f5251e5ee7fca4d361",
+    "rerun_npz_sha": "4f9d3c941e743c741d5b89c7985b5791f039d12bf0aec5f5251e5ee7fca4d361",
+    "bytes_exact": true,
+    "array_digest": "672422d180bd3a7e6f5161b7a24334ecb5884a09db2ddedea9b9addc49817b4e"
+  },
+  {
+    "case": "pod-memory-hog/ts-basic-service/1",
+    "system": "tt",
+    "view": "shared",
+    "original_npz_sha": "a1d1eb1b61cdb9b7fdbf0e0b0c4710e1de8e6f11b1c9550fb8cb194370115625",
+    "rerun_npz_sha": "a1d1eb1b61cdb9b7fdbf0e0b0c4710e1de8e6f11b1c9550fb8cb194370115625",
+    "bytes_exact": true,
+    "array_digest": "d4a158a5eadd8de2b7163800ba7ea62474d9a581dc6d8e1be8407da7e9720454"
+  },
+  {
+    "case": "pod-memory-hog/ts-basic-service/2",
+    "system": "tt",
+    "view": "small",
+    "original_npz_sha": "91484f35729d14742bdc78baf58a5c6b412dba0c97fc79a27be64b920b6aa9b1",
+    "rerun_npz_sha": "91484f35729d14742bdc78baf58a5c6b412dba0c97fc79a27be64b920b6aa9b1",
+    "bytes_exact": true,
+    "array_digest": "9ad51731d014cad8ed83e8c3bed190be698bf1861f9ee5cbde185fd6dd706984"
+  },
+  {
+    "case": "pod-memory-hog/ts-basic-service/2",
+    "system": "tt",
+    "view": "medium",
+    "original_npz_sha": "537f780d1ef538dca716ffaad72bfbf51aed28ed0fa7a03f824266d5b9face12",
+    "rerun_npz_sha": "537f780d1ef538dca716ffaad72bfbf51aed28ed0fa7a03f824266d5b9face12",
+    "bytes_exact": true,
+    "array_digest": "febb88f789c21678a09eb21dcba415f89d2b160cfa6ced68f45abc063e96cd5f"
+  },
+  {
+    "case": "pod-memory-hog/ts-basic-service/2",
+    "system": "tt",
+    "view": "shared",
+    "original_npz_sha": "9f316f6769fd8fb48bf4782ee84cca9e984a82f46b1ff98945b1030f2f053e16",
+    "rerun_npz_sha": "9f316f6769fd8fb48bf4782ee84cca9e984a82f46b1ff98945b1030f2f053e16",
+    "bytes_exact": true,
+    "array_digest": "9d95dda2bcfa5bffc514803b2068d869a29b69876ed19dd8463f7421a91db1c9"
+  },
+  {
+    "case": "pod-memory-hog/ts-order-service/0",
+    "system": "tt",
+    "view": "small",
+    "original_npz_sha": "c23dacb6646cbfb60b9d8326cf49a4f142726242213c015bf6fe8025ced13be8",
+    "rerun_npz_sha": "c23dacb6646cbfb60b9d8326cf49a4f142726242213c015bf6fe8025ced13be8",
+    "bytes_exact": true,
+    "array_digest": "ed2fa169f5bb52f6f564c4e2717b87e30156ef96df5f0249cc40ccf45f9b1340"
+  },
+  {
+    "case": "pod-memory-hog/ts-order-service/0",
+    "system": "tt",
+    "view": "medium",
+    "original_npz_sha": "665ff3021dfd829d4e463af8e1f262e2a92665b18689c883cdfdab0bc16746f5",
+    "rerun_npz_sha": "665ff3021dfd829d4e463af8e1f262e2a92665b18689c883cdfdab0bc16746f5",
+    "bytes_exact": true,
+    "array_digest": "7c2f50f39683bf05fc009e570a1e30f17a56b0f897782450edb4c846dc83effa"
+  },
+  {
+    "case": "pod-memory-hog/ts-order-service/0",
+    "system": "tt",
+    "view": "shared",
+    "original_npz_sha": "f0ecf7378109adc43ff3af30c6c2258adc13e944932e313d8e0b278466962051",
+    "rerun_npz_sha": "f0ecf7378109adc43ff3af30c6c2258adc13e944932e313d8e0b278466962051",
+    "bytes_exact": true,
+    "array_digest": "db5d9c8674d4ff55acd61d0268483e5e06880b1a9c59b40772c12cd29a88c64d"
+  },
+  {
+    "case": "pod-memory-hog/ts-order-service/1",
+    "system": "tt",
+    "view": "small",
+    "original_npz_sha": "4710321f4e3fb4021c7e8a9d90545cf3730b197a631478c3a6f53b734d9212e4",
+    "rerun_npz_sha": "4710321f4e3fb4021c7e8a9d90545cf3730b197a631478c3a6f53b734d9212e4",
+    "bytes_exact": true,
+    "array_digest": "98bb8330aa99324b70555ab470154f01d88b97f6883aa600d78012d35cff9afb"
+  },
+  {
+    "case": "pod-memory-hog/ts-order-service/1",
+    "system": "tt",
+    "view": "medium",
+    "original_npz_sha": "fb195243463ad6f2b93b9671eddf87ba21a238e89c010b6ce13e4638a6ff0e9c",
+    "rerun_npz_sha": "fb195243463ad6f2b93b9671eddf87ba21a238e89c010b6ce13e4638a6ff0e9c",
+    "bytes_exact": true,
+    "array_digest": "ff12676041b0074d9976c1f4226f5ee38407227828cfa7ad50a3e1aba1545d6d"
+  },
+  {
+    "case": "pod-memory-hog/ts-order-service/1",
+    "system": "tt",
+    "view": "shared",
+    "original_npz_sha": "f19edb535ddeb972c6451f14ae6927c3da186b641d2177c30bc6b55035cf1b06",
+    "rerun_npz_sha": "f19edb535ddeb972c6451f14ae6927c3da186b641d2177c30bc6b55035cf1b06",
+    "bytes_exact": true,
+    "array_digest": "ecea7cbb1abf7792b788826bfbca56c6235231597cfad9fa20cb03d06c1f556b"
+  },
+  {
+    "case": "pod-memory-hog/ts-order-service/2",
+    "system": "tt",
+    "view": "small",
+    "original_npz_sha": "6c573c2c565d7f8404e89da73c28e82b69cd39642819a3152f09bba75aaf5af7",
+    "rerun_npz_sha": "6c573c2c565d7f8404e89da73c28e82b69cd39642819a3152f09bba75aaf5af7",
+    "bytes_exact": true,
+    "array_digest": "04be44a8fd33f9281e29c61bc118a8dbe34ffeea749df72889643e16d8fe9030"
+  },
+  {
+    "case": "pod-memory-hog/ts-order-service/2",
+    "system": "tt",
+    "view": "medium",
+    "original_npz_sha": "2de320716fd90bcf55b7d2d597ea60765e3b83a38065d5579517162d01a37157",
+    "rerun_npz_sha": "2de320716fd90bcf55b7d2d597ea60765e3b83a38065d5579517162d01a37157",
+    "bytes_exact": true,
+    "array_digest": "fefef17808245393d39957e4ba6ceaf907c302a36adcec802c00454b64c963d8"
+  },
+  {
+    "case": "pod-memory-hog/ts-order-service/2",
+    "system": "tt",
+    "view": "shared",
+    "original_npz_sha": "0280995d3936f0f943f63177289969e3eace37f0497f76b60de833c00f9db6ba",
+    "rerun_npz_sha": "0280995d3936f0f943f63177289969e3eace37f0497f76b60de833c00f9db6ba",
+    "bytes_exact": true,
+    "array_digest": "ec935321e130f3fa9344f74a18ec02820ac8d17f393743197070cffaecda8dc2"
+  },
+  {
+    "case": "pod-memory-hog/ts-station-service/0",
+    "system": "tt",
+    "view": "small",
+    "original_npz_sha": "694617254d82269a2b927a27b6b3bd66eb6be239bdd9d5f4600a3ff09f9670d6",
+    "rerun_npz_sha": "694617254d82269a2b927a27b6b3bd66eb6be239bdd9d5f4600a3ff09f9670d6",
+    "bytes_exact": true,
+    "array_digest": "ce5218a78d0ac4ae6e8d0773a4b7d1b1296f60b4b3e95356fafb40a3d6cc71b5"
+  },
+  {
+    "case": "pod-memory-hog/ts-station-service/0",
+    "system": "tt",
+    "view": "medium",
+    "original_npz_sha": "cc457a1ede446720067d18bcc2bc67fd45184690189dd64b9f30d364daaf81aa",
+    "rerun_npz_sha": "cc457a1ede446720067d18bcc2bc67fd45184690189dd64b9f30d364daaf81aa",
+    "bytes_exact": true,
+    "array_digest": "7e92c3770961f895f7fbdceae76d1a9e463f8448e5e1b7cffb3dcfc57cfcc5f3"
+  },
+  {
+    "case": "pod-memory-hog/ts-station-service/0",
+    "system": "tt",
+    "view": "shared",
+    "original_npz_sha": "cbf9c1ec5c42465d4612525e73ad29e7794a0ffd26b3db0f042b2e0aee0bf42d",
+    "rerun_npz_sha": "cbf9c1ec5c42465d4612525e73ad29e7794a0ffd26b3db0f042b2e0aee0bf42d",
+    "bytes_exact": true,
+    "array_digest": "85afc198839f78be33e03d9745f4a3450a466439f47e7c1d32caf7bc6db9f8da"
+  },
+  {
+    "case": "pod-memory-hog/ts-station-service/1",
+    "system": "tt",
+    "view": "small",
+    "original_npz_sha": "3e15179ca5db2507f026d621687915c2bd6a29e7f9effe47d8850d21925819cb",
+    "rerun_npz_sha": "3e15179ca5db2507f026d621687915c2bd6a29e7f9effe47d8850d21925819cb",
+    "bytes_exact": true,
+    "array_digest": "b531ec436db658fe5cbf38376a02ed7af23ff96747d2d915167ae4f25a416e31"
+  },
+  {
+    "case": "pod-memory-hog/ts-station-service/1",
+    "system": "tt",
+    "view": "medium",
+    "original_npz_sha": "143a73b89f420703baa53a850bf046d9e7c8b093e0f2f26cfe4dcdd9a8d97e7d",
+    "rerun_npz_sha": "143a73b89f420703baa53a850bf046d9e7c8b093e0f2f26cfe4dcdd9a8d97e7d",
+    "bytes_exact": true,
+    "array_digest": "7755e0ead834a13cd1cd14af31046ed775ecdd85e748554b741cf27ff5a93e60"
+  },
+  {
+    "case": "pod-memory-hog/ts-station-service/1",
+    "system": "tt",
+    "view": "shared",
+    "original_npz_sha": "cfdeb120c9c1b20f320790f750ce1590b11647ad908d9664bf8000a44a37616f",
+    "rerun_npz_sha": "cfdeb120c9c1b20f320790f750ce1590b11647ad908d9664bf8000a44a37616f",
+    "bytes_exact": true,
+    "array_digest": "cd569328310631a9d62057d075285b8e495050e0cc2a76f0f448a8bbb7442d00"
+  },
+  {
+    "case": "pod-memory-hog/ts-station-service/2",
+    "system": "tt",
+    "view": "small",
+    "original_npz_sha": "c0eb0459a65b1eb118316f6c22abe6e5e23c2598d1801310ff842c270090c6d8",
+    "rerun_npz_sha": "c0eb0459a65b1eb118316f6c22abe6e5e23c2598d1801310ff842c270090c6d8",
+    "bytes_exact": true,
+    "array_digest": "d70dcc775636c7b43ef68788772c23bd6d25d6e8140fdf91cac34cdd7e0ae6b2"
+  },
+  {
+    "case": "pod-memory-hog/ts-station-service/2",
+    "system": "tt",
+    "view": "medium",
+    "original_npz_sha": "9300dfb4f9f236d4949b249cc666ea90f69a46864508660bff532162c907098a",
+    "rerun_npz_sha": "9300dfb4f9f236d4949b249cc666ea90f69a46864508660bff532162c907098a",
+    "bytes_exact": true,
+    "array_digest": "62131a8f625ba17f37050f4ac57f7fde42a25d3b4d7334be642a3d895fddf791"
+  },
+  {
+    "case": "pod-memory-hog/ts-station-service/2",
+    "system": "tt",
+    "view": "shared",
+    "original_npz_sha": "76944e4103abe91cc618e0c5a5542ccf2d87339443e2c9d79153da8bc69de111",
+    "rerun_npz_sha": "76944e4103abe91cc618e0c5a5542ccf2d87339443e2c9d79153da8bc69de111",
+    "bytes_exact": true,
+    "array_digest": "5af8f55e5007dfc016b0d9cc1601ef1bae2178559ae4959eb9709aecd9d1255f"
+  },
+  {
+    "case": "pod-memory-hog/ts-train-service/0",
+    "system": "tt",
+    "view": "small",
+    "original_npz_sha": "614f0cfdad018286d584a233ddd1f444116cd23263f58a3debbf04084553522f",
+    "rerun_npz_sha": "614f0cfdad018286d584a233ddd1f444116cd23263f58a3debbf04084553522f",
+    "bytes_exact": true,
+    "array_digest": "6a09fb2fe349440f938666aea3815712e737f16a4c26a823c87fff12c9b756e8"
+  },
+  {
+    "case": "pod-memory-hog/ts-train-service/0",
+    "system": "tt",
+    "view": "medium",
+    "original_npz_sha": "fb492aaab4ad29df3079becdac8cccd4e13480e07bfcd8f5ad8bfd3f0286e0e6",
+    "rerun_npz_sha": "fb492aaab4ad29df3079becdac8cccd4e13480e07bfcd8f5ad8bfd3f0286e0e6",
+    "bytes_exact": true,
+    "array_digest": "15568c7f148d3a5978133a2534260fa8a62d907e35bc24b3a83c2691b90c121e"
+  },
+  {
+    "case": "pod-memory-hog/ts-train-service/0",
+    "system": "tt",
+    "view": "shared",
+    "original_npz_sha": "1a55ad012819ec782b6e32aa45623be778a335650bc23abf575b0561d9d52e23",
+    "rerun_npz_sha": "1a55ad012819ec782b6e32aa45623be778a335650bc23abf575b0561d9d52e23",
+    "bytes_exact": true,
+    "array_digest": "fef6a943ab9f09b1f1e25e3d8397032fadcc25d62df61fd02e9daddfb1461870"
+  },
+  {
+    "case": "pod-memory-hog/ts-train-service/1",
+    "system": "tt",
+    "view": "small",
+    "original_npz_sha": "6583186c4763bbe781d57ed6f1b80b5a809467cb14bfb98836b31d3b2dbc9538",
+    "rerun_npz_sha": "6583186c4763bbe781d57ed6f1b80b5a809467cb14bfb98836b31d3b2dbc9538",
+    "bytes_exact": true,
+    "array_digest": "e32de6f2dd39445cca33855e3699bc1152432739df0d56c95725ac690976023b"
+  },
+  {
+    "case": "pod-memory-hog/ts-train-service/1",
+    "system": "tt",
+    "view": "medium",
+    "original_npz_sha": "12fbcaa7e06b3dd3f8ab22528be8cab4ac98e74271f553c49892dd102dfad10a",
+    "rerun_npz_sha": "12fbcaa7e06b3dd3f8ab22528be8cab4ac98e74271f553c49892dd102dfad10a",
+    "bytes_exact": true,
+    "array_digest": "0c80d84e23189fd4b0b786b18e878acd5e81b392a974978fbe32b7365da1263a"
+  },
+  {
+    "case": "pod-memory-hog/ts-train-service/1",
+    "system": "tt",
+    "view": "shared",
+    "original_npz_sha": "8bb424a6cf90040123adb921942e1e0635ead073d7b4ad6c24c1c495370d89af",
+    "rerun_npz_sha": "8bb424a6cf90040123adb921942e1e0635ead073d7b4ad6c24c1c495370d89af",
+    "bytes_exact": true,
+    "array_digest": "3f918bda946f3e480f705c23588fec920dcddb64bc388db3e722f0eac551630e"
+  },
+  {
+    "case": "pod-memory-hog/ts-train-service/2",
+    "system": "tt",
+    "view": "small",
+    "original_npz_sha": "8d2e47736e7fadfea78c63a8ef7a1651e6b746be48d0e3a2c0d0cbf0d90b968f",
+    "rerun_npz_sha": "8d2e47736e7fadfea78c63a8ef7a1651e6b746be48d0e3a2c0d0cbf0d90b968f",
+    "bytes_exact": true,
+    "array_digest": "9d808745a93a8c903815fed80005165114f7e75bb75a8373f8d2a4b33eb2bf48"
+  },
+  {
+    "case": "pod-memory-hog/ts-train-service/2",
+    "system": "tt",
+    "view": "medium",
+    "original_npz_sha": "63707a72260a61f2558906781f8b053e92fc7944578512fb516163428a62e09a",
+    "rerun_npz_sha": "63707a72260a61f2558906781f8b053e92fc7944578512fb516163428a62e09a",
+    "bytes_exact": true,
+    "array_digest": "3e3bb015682d271117f8e2a7ec98fd96fb849d3061352bc84ce97912ea229a90"
+  },
+  {
+    "case": "pod-memory-hog/ts-train-service/2",
+    "system": "tt",
+    "view": "shared",
+    "original_npz_sha": "955e3be92945386a9f21e6e49c674bda7402071a8e166caecc0df80857687214",
+    "rerun_npz_sha": "955e3be92945386a9f21e6e49c674bda7402071a8e166caecc0df80857687214",
+    "bytes_exact": true,
+    "array_digest": "eb620c547e4aaeea1b212a12cadbef6e07afa146fedce673a99b8981f8073950"
+  },
+  {
+    "case": "pod-memory-hog/ts-travel-service/0",
+    "system": "tt",
+    "view": "small",
+    "original_npz_sha": "b5187fd22861101c066aea6a6805ff42f6572ce1d2964d1bda3b447e7da14da8",
+    "rerun_npz_sha": "b5187fd22861101c066aea6a6805ff42f6572ce1d2964d1bda3b447e7da14da8",
+    "bytes_exact": true,
+    "array_digest": "5fd960064322c687c05ba77ac9baf248fe6c17a31a73c79dc75167d35875a6ca"
+  },
+  {
+    "case": "pod-memory-hog/ts-travel-service/0",
+    "system": "tt",
+    "view": "medium",
+    "original_npz_sha": "083fc3ac6f8f7c8b0aa2145e14be97295f61291359229369b2e1b487fd74ec12",
+    "rerun_npz_sha": "083fc3ac6f8f7c8b0aa2145e14be97295f61291359229369b2e1b487fd74ec12",
+    "bytes_exact": true,
+    "array_digest": "7b9484eeaa5de5c2b5b1c0b8763910b6158aa415cf69c8b24054a69f7639229b"
+  },
+  {
+    "case": "pod-memory-hog/ts-travel-service/0",
+    "system": "tt",
+    "view": "shared",
+    "original_npz_sha": "c344518ec8a98f3db27325a4653f13bf8f48591b6f191a01d0bb1c74270cc0f7",
+    "rerun_npz_sha": "c344518ec8a98f3db27325a4653f13bf8f48591b6f191a01d0bb1c74270cc0f7",
+    "bytes_exact": true,
+    "array_digest": "8bbe1b2d26e8f2403d203abd017c289b69831ff9e5a2f0dd8174717f9f5fd526"
+  },
+  {
+    "case": "pod-memory-hog/ts-travel-service/1",
+    "system": "tt",
+    "view": "small",
+    "original_npz_sha": "f4334e4421f7cfb02704497998c843fc0320d4612e0ae49f32b1374503dff849",
+    "rerun_npz_sha": "f4334e4421f7cfb02704497998c843fc0320d4612e0ae49f32b1374503dff849",
+    "bytes_exact": true,
+    "array_digest": "4d1a55d45a5b1c905ed787f1c11f6a9eb9bb4a2a6e1ae8cea317a8031688361f"
+  },
+  {
+    "case": "pod-memory-hog/ts-travel-service/1",
+    "system": "tt",
+    "view": "medium",
+    "original_npz_sha": "44d29bf567fa96844c5006a18aa0c0be4cca6210ab69fd37ffc7a702f8d2667f",
+    "rerun_npz_sha": "44d29bf567fa96844c5006a18aa0c0be4cca6210ab69fd37ffc7a702f8d2667f",
+    "bytes_exact": true,
+    "array_digest": "690476370da04405a23cdf5d5a6cea156672cabc7e6c915bf921e81636cc5f45"
+  },
+  {
+    "case": "pod-memory-hog/ts-travel-service/1",
+    "system": "tt",
+    "view": "shared",
+    "original_npz_sha": "e3a855c36d869aafdb715c41dd42e192ff2f6b4c0b42b94bd57668a44c7eccf5",
+    "rerun_npz_sha": "e3a855c36d869aafdb715c41dd42e192ff2f6b4c0b42b94bd57668a44c7eccf5",
+    "bytes_exact": true,
+    "array_digest": "27491746860d0c2f8c9a2a388936e30332918b4b3773403d293778ce3a0de546"
+  },
+  {
+    "case": "pod-memory-hog/ts-travel-service/2",
+    "system": "tt",
+    "view": "small",
+    "original_npz_sha": "0b3700ad17cea168d71f9507cb8bcbd037534c3250a90e86cea7cd339ca1aff9",
+    "rerun_npz_sha": "0b3700ad17cea168d71f9507cb8bcbd037534c3250a90e86cea7cd339ca1aff9",
+    "bytes_exact": true,
+    "array_digest": "e2ef8ff6e4d4da690996ba64d9fc8ff6f2bbc6f6689ea8f06a4679ba416e0888"
+  },
+  {
+    "case": "pod-memory-hog/ts-travel-service/2",
+    "system": "tt",
+    "view": "medium",
+    "original_npz_sha": "f626ec0a9cb02007eb47c8381006dd4e17633879f1a52c48c08e29801bd43124",
+    "rerun_npz_sha": "f626ec0a9cb02007eb47c8381006dd4e17633879f1a52c48c08e29801bd43124",
+    "bytes_exact": true,
+    "array_digest": "9125b9ebc15f91accb7ea3c31a5a48c74f14675d35fb0ea00de5da4762a17c0b"
+  },
+  {
+    "case": "pod-memory-hog/ts-travel-service/2",
+    "system": "tt",
+    "view": "shared",
+    "original_npz_sha": "7d7e02aec641378248fab716eb4e2ab9fce305b809efede5332f6417534e2099",
+    "rerun_npz_sha": "7d7e02aec641378248fab716eb4e2ab9fce305b809efede5332f6417534e2099",
+    "bytes_exact": true,
+    "array_digest": "aa6f13ea1b869cad14eb1fdb39c987bb39d56553c53cb32bf3b1d978666b6853"
+  },
+  {
+    "case": "pod-memory-hog/ts-user-service/0",
+    "system": "tt",
+    "view": "small",
+    "original_npz_sha": "a8cc6eb17f71f45556da0891f76d94bf8481ecba5493ac3931a4dfcdbc1e4a4a",
+    "rerun_npz_sha": "a8cc6eb17f71f45556da0891f76d94bf8481ecba5493ac3931a4dfcdbc1e4a4a",
+    "bytes_exact": true,
+    "array_digest": "8dd3a8eb8bbd16e33a1735fbc0c025f8e44a9dcab45cac58c9f6b9809658279a"
+  },
+  {
+    "case": "pod-memory-hog/ts-user-service/0",
+    "system": "tt",
+    "view": "medium",
+    "original_npz_sha": "6d646656b7d291deefe3182c75536658c15ce9f66f64410c8e3e0660e0a0a502",
+    "rerun_npz_sha": "6d646656b7d291deefe3182c75536658c15ce9f66f64410c8e3e0660e0a0a502",
+    "bytes_exact": true,
+    "array_digest": "844526005fd80ee3f6d7714bc4e0b77e30f341078e0a9cff2180d6518cd4526e"
+  },
+  {
+    "case": "pod-memory-hog/ts-user-service/0",
+    "system": "tt",
+    "view": "shared",
+    "original_npz_sha": "cb0a9f23746b76f358363fb7df1986edc31c29256f6087525e1d29999dd8a730",
+    "rerun_npz_sha": "cb0a9f23746b76f358363fb7df1986edc31c29256f6087525e1d29999dd8a730",
+    "bytes_exact": true,
+    "array_digest": "3cf9d709e8ceae132fe6631d91e50927a653a8479c109d02d022a1be80db05c2"
+  },
+  {
+    "case": "pod-memory-hog/ts-user-service/1",
+    "system": "tt",
+    "view": "small",
+    "original_npz_sha": "ac6a48544481003baad8e31bd7a83f2dba3b72ab8b3e3ac5217e0b78d82fa449",
+    "rerun_npz_sha": "ac6a48544481003baad8e31bd7a83f2dba3b72ab8b3e3ac5217e0b78d82fa449",
+    "bytes_exact": true,
+    "array_digest": "818ad74a79f833eae1cef6b2b07cc0f0ce0178dfbb5cc14ca41a56a9b0f7dfdb"
+  },
+  {
+    "case": "pod-memory-hog/ts-user-service/1",
+    "system": "tt",
+    "view": "medium",
+    "original_npz_sha": "f7b20adde3bd59afd2a4fef52595ba55382a2d5b9be8dfd4b8f4fbd372940cf3",
+    "rerun_npz_sha": "f7b20adde3bd59afd2a4fef52595ba55382a2d5b9be8dfd4b8f4fbd372940cf3",
+    "bytes_exact": true,
+    "array_digest": "0f34ebe647023ea0f7e54fe500c8fced503b8d755b619bd1bdf12fae0ff2604d"
+  },
+  {
+    "case": "pod-memory-hog/ts-user-service/1",
+    "system": "tt",
+    "view": "shared",
+    "original_npz_sha": "bfa1dc65634c37a74cc8c14945823c5d5afc43bbfeff8d9fb8825d1e9c620059",
+    "rerun_npz_sha": "bfa1dc65634c37a74cc8c14945823c5d5afc43bbfeff8d9fb8825d1e9c620059",
+    "bytes_exact": true,
+    "array_digest": "23aa57bbb89bf71e49b7b5197d9de687c4425a6cad9d1a5038d52ead91eed6b1"
+  },
+  {
+    "case": "pod-memory-hog/ts-user-service/2",
+    "system": "tt",
+    "view": "small",
+    "original_npz_sha": "0306dd63d9abb68483355452ee6ffcb1c771b0548997dc04b309b6656b03f05f",
+    "rerun_npz_sha": "0306dd63d9abb68483355452ee6ffcb1c771b0548997dc04b309b6656b03f05f",
+    "bytes_exact": true,
+    "array_digest": "bba382b89e2e73b3e101b108660646d379dd082dffb6b673a43c98f848b48743"
+  },
+  {
+    "case": "pod-memory-hog/ts-user-service/2",
+    "system": "tt",
+    "view": "medium",
+    "original_npz_sha": "6a7068de869c5fa18203cace08b9a667e1d05e4da30480377b702f8267f511cc",
+    "rerun_npz_sha": "6a7068de869c5fa18203cace08b9a667e1d05e4da30480377b702f8267f511cc",
+    "bytes_exact": true,
+    "array_digest": "6562f272a0a81171e6eb9f7e150f9256a3e80cbbab26b32a2a63958aa44928b6"
+  },
+  {
+    "case": "pod-memory-hog/ts-user-service/2",
+    "system": "tt",
+    "view": "shared",
+    "original_npz_sha": "df851d68dd03548f23f63e7e675a4d0566977167f31809a373a402d2f0f041f7",
+    "rerun_npz_sha": "df851d68dd03548f23f63e7e675a4d0566977167f31809a373a402d2f0f041f7",
+    "bytes_exact": true,
+    "array_digest": "2bcd545ae23c5810dc6ddea30b07e69c23ad0a3b8c316ce05e7338935f4933bc"
+  }
+]

@@ -1,0 +1,5 @@
+Ranker and scoring window,Full,Stagger16,Burst phase 1,Burst phase 8
+"N-sigma, full",76,75,83,82
+"N-sigma, known 60 s",83,84,86,86
+"BARO, full",30,31,32,32
+"BARO, known 60 s",62,62,63,62

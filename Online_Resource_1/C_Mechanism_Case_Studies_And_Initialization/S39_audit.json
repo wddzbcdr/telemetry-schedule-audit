@@ -1,0 +1,13 @@
+{
+  "cases": 162,
+  "conditions": 5760,
+  "failures": 0,
+  "reuse_exact_state": 576,
+  "unrestricted_root_absent": 0,
+  "within_common_root_absent": 0,
+  "all_common_root_absent": 0,
+  "coverage_conditions": 1440,
+  "warm_undefined_cutoff_cases": 494,
+  "post_carry_diff_cases": 44,
+  "post_canonical_diff_cases": 36
+}

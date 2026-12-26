@@ -1,0 +1,11 @@
+{
+  "rows": 28800,
+  "paired_rows": 9360,
+  "checks": {
+    "same_mask_selected": 2880,
+    "baseline_parity": 2880,
+    "rank_support_checks": 432000,
+    "fixed_actual_post_invariant": 1440
+  },
+  "case_count": 162
+}

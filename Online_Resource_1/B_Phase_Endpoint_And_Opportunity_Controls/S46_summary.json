@@ -1,0 +1,1682 @@
+[
+  {
+    "run": "leaf_delay",
+    "policy": "burst4p1",
+    "horizon": "post16",
+    "representation": "canonical",
+    "ranker": "baro",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "leaf_delay",
+    "policy": "burst4p1",
+    "horizon": "post16",
+    "representation": "canonical",
+    "ranker": "nsigma",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "leaf_delay",
+    "policy": "burst4p1",
+    "horizon": "post16",
+    "representation": "carry_nozero",
+    "ranker": "baro",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "leaf_delay",
+    "policy": "burst4p1",
+    "horizon": "post16",
+    "representation": "carry_nozero",
+    "ranker": "nsigma",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "leaf_delay",
+    "policy": "burst4p1",
+    "horizon": "post16",
+    "representation": "observed_only",
+    "ranker": "baro",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "leaf_delay",
+    "policy": "burst4p1",
+    "horizon": "post16",
+    "representation": "observed_only",
+    "ranker": "nsigma",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "leaf_delay",
+    "policy": "burst4p1",
+    "horizon": "post8",
+    "representation": "canonical",
+    "ranker": "baro",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "leaf_delay",
+    "policy": "burst4p1",
+    "horizon": "post8",
+    "representation": "canonical",
+    "ranker": "nsigma",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "leaf_delay",
+    "policy": "burst4p1",
+    "horizon": "post8",
+    "representation": "carry_nozero",
+    "ranker": "baro",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "leaf_delay",
+    "policy": "burst4p1",
+    "horizon": "post8",
+    "representation": "carry_nozero",
+    "ranker": "nsigma",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "leaf_delay",
+    "policy": "burst4p1",
+    "horizon": "post8",
+    "representation": "observed_only",
+    "ranker": "baro",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "leaf_delay",
+    "policy": "burst4p1",
+    "horizon": "post8",
+    "representation": "observed_only",
+    "ranker": "nsigma",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "leaf_delay",
+    "policy": "burst4p2",
+    "horizon": "post16",
+    "representation": "canonical",
+    "ranker": "baro",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "leaf_delay",
+    "policy": "burst4p2",
+    "horizon": "post16",
+    "representation": "canonical",
+    "ranker": "nsigma",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "leaf_delay",
+    "policy": "burst4p2",
+    "horizon": "post16",
+    "representation": "carry_nozero",
+    "ranker": "baro",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "leaf_delay",
+    "policy": "burst4p2",
+    "horizon": "post16",
+    "representation": "carry_nozero",
+    "ranker": "nsigma",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "leaf_delay",
+    "policy": "burst4p2",
+    "horizon": "post16",
+    "representation": "observed_only",
+    "ranker": "baro",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 0,
+    "MRR": 0.5,
+    "ranks": [
+      2
+    ]
+  },
+  {
+    "run": "leaf_delay",
+    "policy": "burst4p2",
+    "horizon": "post16",
+    "representation": "observed_only",
+    "ranker": "nsigma",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 0,
+    "MRR": 0.5,
+    "ranks": [
+      2
+    ]
+  },
+  {
+    "run": "leaf_delay",
+    "policy": "burst4p2",
+    "horizon": "post8",
+    "representation": "canonical",
+    "ranker": "baro",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "leaf_delay",
+    "policy": "burst4p2",
+    "horizon": "post8",
+    "representation": "canonical",
+    "ranker": "nsigma",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "leaf_delay",
+    "policy": "burst4p2",
+    "horizon": "post8",
+    "representation": "carry_nozero",
+    "ranker": "baro",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "leaf_delay",
+    "policy": "burst4p2",
+    "horizon": "post8",
+    "representation": "carry_nozero",
+    "ranker": "nsigma",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "leaf_delay",
+    "policy": "burst4p2",
+    "horizon": "post8",
+    "representation": "observed_only",
+    "ranker": "baro",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 0,
+    "MRR": 0.5,
+    "ranks": [
+      2
+    ]
+  },
+  {
+    "run": "leaf_delay",
+    "policy": "burst4p2",
+    "horizon": "post8",
+    "representation": "observed_only",
+    "ranker": "nsigma",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 0,
+    "MRR": 0.5,
+    "ranks": [
+      2
+    ]
+  },
+  {
+    "run": "leaf_delay",
+    "policy": "full",
+    "horizon": "post16",
+    "representation": "canonical",
+    "ranker": "baro",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "leaf_delay",
+    "policy": "full",
+    "horizon": "post16",
+    "representation": "canonical",
+    "ranker": "nsigma",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "leaf_delay",
+    "policy": "full",
+    "horizon": "post16",
+    "representation": "carry_nozero",
+    "ranker": "baro",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "leaf_delay",
+    "policy": "full",
+    "horizon": "post16",
+    "representation": "carry_nozero",
+    "ranker": "nsigma",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "leaf_delay",
+    "policy": "full",
+    "horizon": "post16",
+    "representation": "observed_only",
+    "ranker": "baro",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "leaf_delay",
+    "policy": "full",
+    "horizon": "post16",
+    "representation": "observed_only",
+    "ranker": "nsigma",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "leaf_delay",
+    "policy": "full",
+    "horizon": "post8",
+    "representation": "canonical",
+    "ranker": "baro",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "leaf_delay",
+    "policy": "full",
+    "horizon": "post8",
+    "representation": "canonical",
+    "ranker": "nsigma",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "leaf_delay",
+    "policy": "full",
+    "horizon": "post8",
+    "representation": "carry_nozero",
+    "ranker": "baro",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "leaf_delay",
+    "policy": "full",
+    "horizon": "post8",
+    "representation": "carry_nozero",
+    "ranker": "nsigma",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "leaf_delay",
+    "policy": "full",
+    "horizon": "post8",
+    "representation": "observed_only",
+    "ranker": "baro",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "leaf_delay",
+    "policy": "full",
+    "horizon": "post8",
+    "representation": "observed_only",
+    "ranker": "nsigma",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "leaf_delay",
+    "policy": "rr4_balanced",
+    "horizon": "post16",
+    "representation": "canonical",
+    "ranker": "baro",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "leaf_delay",
+    "policy": "rr4_balanced",
+    "horizon": "post16",
+    "representation": "canonical",
+    "ranker": "nsigma",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "leaf_delay",
+    "policy": "rr4_balanced",
+    "horizon": "post16",
+    "representation": "carry_nozero",
+    "ranker": "baro",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "leaf_delay",
+    "policy": "rr4_balanced",
+    "horizon": "post16",
+    "representation": "carry_nozero",
+    "ranker": "nsigma",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "leaf_delay",
+    "policy": "rr4_balanced",
+    "horizon": "post16",
+    "representation": "observed_only",
+    "ranker": "baro",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 0,
+    "MRR": 0.5,
+    "ranks": [
+      2
+    ]
+  },
+  {
+    "run": "leaf_delay",
+    "policy": "rr4_balanced",
+    "horizon": "post16",
+    "representation": "observed_only",
+    "ranker": "nsigma",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 0,
+    "MRR": 0.5,
+    "ranks": [
+      2
+    ]
+  },
+  {
+    "run": "leaf_delay",
+    "policy": "rr4_balanced",
+    "horizon": "post8",
+    "representation": "canonical",
+    "ranker": "baro",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "leaf_delay",
+    "policy": "rr4_balanced",
+    "horizon": "post8",
+    "representation": "canonical",
+    "ranker": "nsigma",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "leaf_delay",
+    "policy": "rr4_balanced",
+    "horizon": "post8",
+    "representation": "carry_nozero",
+    "ranker": "baro",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "leaf_delay",
+    "policy": "rr4_balanced",
+    "horizon": "post8",
+    "representation": "carry_nozero",
+    "ranker": "nsigma",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "leaf_delay",
+    "policy": "rr4_balanced",
+    "horizon": "post8",
+    "representation": "observed_only",
+    "ranker": "baro",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "leaf_delay",
+    "policy": "rr4_balanced",
+    "horizon": "post8",
+    "representation": "observed_only",
+    "ranker": "nsigma",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "leaf_delay",
+    "policy": "rr4_sorted",
+    "horizon": "post16",
+    "representation": "canonical",
+    "ranker": "baro",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "leaf_delay",
+    "policy": "rr4_sorted",
+    "horizon": "post16",
+    "representation": "canonical",
+    "ranker": "nsigma",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "leaf_delay",
+    "policy": "rr4_sorted",
+    "horizon": "post16",
+    "representation": "carry_nozero",
+    "ranker": "baro",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "leaf_delay",
+    "policy": "rr4_sorted",
+    "horizon": "post16",
+    "representation": "carry_nozero",
+    "ranker": "nsigma",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "leaf_delay",
+    "policy": "rr4_sorted",
+    "horizon": "post16",
+    "representation": "observed_only",
+    "ranker": "baro",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "leaf_delay",
+    "policy": "rr4_sorted",
+    "horizon": "post16",
+    "representation": "observed_only",
+    "ranker": "nsigma",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "leaf_delay",
+    "policy": "rr4_sorted",
+    "horizon": "post8",
+    "representation": "canonical",
+    "ranker": "baro",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "leaf_delay",
+    "policy": "rr4_sorted",
+    "horizon": "post8",
+    "representation": "canonical",
+    "ranker": "nsigma",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "leaf_delay",
+    "policy": "rr4_sorted",
+    "horizon": "post8",
+    "representation": "carry_nozero",
+    "ranker": "baro",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "leaf_delay",
+    "policy": "rr4_sorted",
+    "horizon": "post8",
+    "representation": "carry_nozero",
+    "ranker": "nsigma",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "leaf_delay",
+    "policy": "rr4_sorted",
+    "horizon": "post8",
+    "representation": "observed_only",
+    "ranker": "baro",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "leaf_delay",
+    "policy": "rr4_sorted",
+    "horizon": "post8",
+    "representation": "observed_only",
+    "ranker": "nsigma",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "middle_delay",
+    "policy": "burst4p1",
+    "horizon": "post16",
+    "representation": "canonical",
+    "ranker": "baro",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "middle_delay",
+    "policy": "burst4p1",
+    "horizon": "post16",
+    "representation": "canonical",
+    "ranker": "nsigma",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "middle_delay",
+    "policy": "burst4p1",
+    "horizon": "post16",
+    "representation": "carry_nozero",
+    "ranker": "baro",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "middle_delay",
+    "policy": "burst4p1",
+    "horizon": "post16",
+    "representation": "carry_nozero",
+    "ranker": "nsigma",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "middle_delay",
+    "policy": "burst4p1",
+    "horizon": "post16",
+    "representation": "observed_only",
+    "ranker": "baro",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "middle_delay",
+    "policy": "burst4p1",
+    "horizon": "post16",
+    "representation": "observed_only",
+    "ranker": "nsigma",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "middle_delay",
+    "policy": "burst4p1",
+    "horizon": "post8",
+    "representation": "canonical",
+    "ranker": "baro",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "middle_delay",
+    "policy": "burst4p1",
+    "horizon": "post8",
+    "representation": "canonical",
+    "ranker": "nsigma",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "middle_delay",
+    "policy": "burst4p1",
+    "horizon": "post8",
+    "representation": "carry_nozero",
+    "ranker": "baro",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "middle_delay",
+    "policy": "burst4p1",
+    "horizon": "post8",
+    "representation": "carry_nozero",
+    "ranker": "nsigma",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "middle_delay",
+    "policy": "burst4p1",
+    "horizon": "post8",
+    "representation": "observed_only",
+    "ranker": "baro",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "middle_delay",
+    "policy": "burst4p1",
+    "horizon": "post8",
+    "representation": "observed_only",
+    "ranker": "nsigma",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "middle_delay",
+    "policy": "burst4p2",
+    "horizon": "post16",
+    "representation": "canonical",
+    "ranker": "baro",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "middle_delay",
+    "policy": "burst4p2",
+    "horizon": "post16",
+    "representation": "canonical",
+    "ranker": "nsigma",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "middle_delay",
+    "policy": "burst4p2",
+    "horizon": "post16",
+    "representation": "carry_nozero",
+    "ranker": "baro",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "middle_delay",
+    "policy": "burst4p2",
+    "horizon": "post16",
+    "representation": "carry_nozero",
+    "ranker": "nsigma",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "middle_delay",
+    "policy": "burst4p2",
+    "horizon": "post16",
+    "representation": "observed_only",
+    "ranker": "baro",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "middle_delay",
+    "policy": "burst4p2",
+    "horizon": "post16",
+    "representation": "observed_only",
+    "ranker": "nsigma",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "middle_delay",
+    "policy": "burst4p2",
+    "horizon": "post8",
+    "representation": "canonical",
+    "ranker": "baro",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "middle_delay",
+    "policy": "burst4p2",
+    "horizon": "post8",
+    "representation": "canonical",
+    "ranker": "nsigma",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "middle_delay",
+    "policy": "burst4p2",
+    "horizon": "post8",
+    "representation": "carry_nozero",
+    "ranker": "baro",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "middle_delay",
+    "policy": "burst4p2",
+    "horizon": "post8",
+    "representation": "carry_nozero",
+    "ranker": "nsigma",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "middle_delay",
+    "policy": "burst4p2",
+    "horizon": "post8",
+    "representation": "observed_only",
+    "ranker": "baro",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "middle_delay",
+    "policy": "burst4p2",
+    "horizon": "post8",
+    "representation": "observed_only",
+    "ranker": "nsigma",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "middle_delay",
+    "policy": "full",
+    "horizon": "post16",
+    "representation": "canonical",
+    "ranker": "baro",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "middle_delay",
+    "policy": "full",
+    "horizon": "post16",
+    "representation": "canonical",
+    "ranker": "nsigma",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "middle_delay",
+    "policy": "full",
+    "horizon": "post16",
+    "representation": "carry_nozero",
+    "ranker": "baro",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "middle_delay",
+    "policy": "full",
+    "horizon": "post16",
+    "representation": "carry_nozero",
+    "ranker": "nsigma",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "middle_delay",
+    "policy": "full",
+    "horizon": "post16",
+    "representation": "observed_only",
+    "ranker": "baro",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "middle_delay",
+    "policy": "full",
+    "horizon": "post16",
+    "representation": "observed_only",
+    "ranker": "nsigma",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "middle_delay",
+    "policy": "full",
+    "horizon": "post8",
+    "representation": "canonical",
+    "ranker": "baro",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "middle_delay",
+    "policy": "full",
+    "horizon": "post8",
+    "representation": "canonical",
+    "ranker": "nsigma",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "middle_delay",
+    "policy": "full",
+    "horizon": "post8",
+    "representation": "carry_nozero",
+    "ranker": "baro",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "middle_delay",
+    "policy": "full",
+    "horizon": "post8",
+    "representation": "carry_nozero",
+    "ranker": "nsigma",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "middle_delay",
+    "policy": "full",
+    "horizon": "post8",
+    "representation": "observed_only",
+    "ranker": "baro",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "middle_delay",
+    "policy": "full",
+    "horizon": "post8",
+    "representation": "observed_only",
+    "ranker": "nsigma",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "middle_delay",
+    "policy": "rr4_balanced",
+    "horizon": "post16",
+    "representation": "canonical",
+    "ranker": "baro",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "middle_delay",
+    "policy": "rr4_balanced",
+    "horizon": "post16",
+    "representation": "canonical",
+    "ranker": "nsigma",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "middle_delay",
+    "policy": "rr4_balanced",
+    "horizon": "post16",
+    "representation": "carry_nozero",
+    "ranker": "baro",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "middle_delay",
+    "policy": "rr4_balanced",
+    "horizon": "post16",
+    "representation": "carry_nozero",
+    "ranker": "nsigma",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "middle_delay",
+    "policy": "rr4_balanced",
+    "horizon": "post16",
+    "representation": "observed_only",
+    "ranker": "baro",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "middle_delay",
+    "policy": "rr4_balanced",
+    "horizon": "post16",
+    "representation": "observed_only",
+    "ranker": "nsigma",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "middle_delay",
+    "policy": "rr4_balanced",
+    "horizon": "post8",
+    "representation": "canonical",
+    "ranker": "baro",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "middle_delay",
+    "policy": "rr4_balanced",
+    "horizon": "post8",
+    "representation": "canonical",
+    "ranker": "nsigma",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "middle_delay",
+    "policy": "rr4_balanced",
+    "horizon": "post8",
+    "representation": "carry_nozero",
+    "ranker": "baro",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "middle_delay",
+    "policy": "rr4_balanced",
+    "horizon": "post8",
+    "representation": "carry_nozero",
+    "ranker": "nsigma",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "middle_delay",
+    "policy": "rr4_balanced",
+    "horizon": "post8",
+    "representation": "observed_only",
+    "ranker": "baro",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "middle_delay",
+    "policy": "rr4_balanced",
+    "horizon": "post8",
+    "representation": "observed_only",
+    "ranker": "nsigma",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "middle_delay",
+    "policy": "rr4_sorted",
+    "horizon": "post16",
+    "representation": "canonical",
+    "ranker": "baro",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "middle_delay",
+    "policy": "rr4_sorted",
+    "horizon": "post16",
+    "representation": "canonical",
+    "ranker": "nsigma",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 0,
+    "MRR": 0.5,
+    "ranks": [
+      2
+    ]
+  },
+  {
+    "run": "middle_delay",
+    "policy": "rr4_sorted",
+    "horizon": "post16",
+    "representation": "carry_nozero",
+    "ranker": "baro",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "middle_delay",
+    "policy": "rr4_sorted",
+    "horizon": "post16",
+    "representation": "carry_nozero",
+    "ranker": "nsigma",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "middle_delay",
+    "policy": "rr4_sorted",
+    "horizon": "post16",
+    "representation": "observed_only",
+    "ranker": "baro",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "middle_delay",
+    "policy": "rr4_sorted",
+    "horizon": "post16",
+    "representation": "observed_only",
+    "ranker": "nsigma",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "middle_delay",
+    "policy": "rr4_sorted",
+    "horizon": "post8",
+    "representation": "canonical",
+    "ranker": "baro",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "middle_delay",
+    "policy": "rr4_sorted",
+    "horizon": "post8",
+    "representation": "canonical",
+    "ranker": "nsigma",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 0,
+    "MRR": 0.5,
+    "ranks": [
+      2
+    ]
+  },
+  {
+    "run": "middle_delay",
+    "policy": "rr4_sorted",
+    "horizon": "post8",
+    "representation": "carry_nozero",
+    "ranker": "baro",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "middle_delay",
+    "policy": "rr4_sorted",
+    "horizon": "post8",
+    "representation": "carry_nozero",
+    "ranker": "nsigma",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "middle_delay",
+    "policy": "rr4_sorted",
+    "horizon": "post8",
+    "representation": "observed_only",
+    "ranker": "baro",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  },
+  {
+    "run": "middle_delay",
+    "policy": "rr4_sorted",
+    "horizon": "post8",
+    "representation": "observed_only",
+    "ranker": "nsigma",
+    "n": 1,
+    "rankable": 1,
+    "AC1": 1,
+    "MRR": 1.0,
+    "ranks": [
+      1
+    ]
+  }
+]

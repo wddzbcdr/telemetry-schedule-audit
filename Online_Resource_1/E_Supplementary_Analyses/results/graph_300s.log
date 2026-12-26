@@ -1,0 +1,20 @@
+19 calls
+ICA-LiNGAM re2tt_ts-auth-service_disk_1 rr16 canonical ok 68 35.6
+ICA-LiNGAM re2tt_ts-auth-service_socket_1 rr16 canonical ok 68 59.5
+ICA-LiNGAM re2tt_ts-auth-service_disk_1 rr16 cutoff_cold ok 68 39.1
+ICA-LiNGAM re2tt_ts-auth-service_socket_1 burst16p1 canonical ok 34 199.5
+ICA-LiNGAM re2tt_ts-auth-service_disk_1 burst16p1 canonical ok 4 238.2
+ICA-LiNGAM re2tt_ts-auth-service_socket_1 burst16p1 cutoff_cold ok 37 92.4
+ICA-LiNGAM re2tt_ts-auth-service_disk_1 burst16p1 cutoff_cold ok 3 263.4
+ICA-LiNGAM re2tt_ts-auth-service_socket_1 rr16 cutoff_cold ok 52 180.8
+ICA-LiNGAM re2tt_ts-auth-service_disk_1 rr16 cutoff_warm ok 68 95.9
+ICA-LiNGAM re2tt_ts-auth-service_socket_1 rr16 cutoff_warm ok 68 57.7
+ICA-LiNGAM re2tt_ts-auth-service_disk_1 burst16p1 cutoff_warm ok 22 131.9
+CIRCA re2ob_checkoutservice_disk_1 rr16 canonical valid 1 22.6
+ICA-LiNGAM re2tt_ts-auth-service_socket_1 burst16p1 cutoff_warm ok 28 91.2
+CIRCA re2ob_checkoutservice_socket_1 rr16 canonical valid 1 32.1
+CIRCA re2ss_carts_socket_1 rr16 canonical valid 1 32.4
+CIRCA re2tt_ts-auth-service_disk_1 burst16p1 canonical error None 14.6
+CIRCA re2tt_ts-auth-service_socket_1 rr16 canonical error None 20.6
+CIRCA re2tt_ts-auth-service_disk_1 rr16 canonical error None 35.7
+CIRCA re2tt_ts-auth-service_socket_1 burst16p1 canonical error None 15.4

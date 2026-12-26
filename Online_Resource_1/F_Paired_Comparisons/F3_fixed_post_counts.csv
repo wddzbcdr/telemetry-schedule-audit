@@ -1,0 +1,13 @@
+Policy,Canonical policy fit,Shared dense-normal oracle,Policy fit without leading zero
+RR16,132,143,143
+Burst phase 1,147,143,142
+RR minus burst,-15,0,+1
+Full acquisition,140,140,141
+RE2 mean (162): RR16,141.69,144.19,143.88
+RE2 mean: burst,147.25,144.00,143.50
+RE2: RR minus burst,−5.56,+0.19,+0.38
+RE2: one schedule only,12.44,2.06,2.25
+RE1 mean (375): RR16,291.25,269.94,269.13
+RE1 mean: burst,308.25,269.56,269.25
+RE1: RR minus burst,−17.00,+0.38,−0.125
+RE1: one schedule only,44.88,6.88,24.38

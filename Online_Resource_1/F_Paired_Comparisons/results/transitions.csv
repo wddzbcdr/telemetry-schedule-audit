@@ -1,0 +1,5 @@
+cohort,initial,N,hits_ample,hits_64,hit_lost_elig,hit_lost_rank,miss_to_hit,net_loss,net_loss_pp,TT_eligible_cases
+re2,zero,1440,1076,903,183,0,10,173,12.0138888889,6
+re2,nozero,1440,1142,896,262,0,16,246,17.0833333333,6
+eadro_sn,zero,576,240,204,43,1,8,36,6.25,0
+eadro_sn,nozero,576,317,255,70,0,8,62,10.7638888889,0

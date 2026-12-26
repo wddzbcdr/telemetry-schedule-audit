@@ -1,0 +1,67 @@
+[
+  {
+    "system": "ob",
+    "case": "re1ob_adservice_cpu_1",
+    "raw_csv_shape": [
+      4201,
+      51
+    ],
+    "official_selected_csv": "ob_data.csv",
+    "official_selected_width": 51,
+    "hf_shape": [
+      4201,
+      50
+    ],
+    "dropped_duplicate_time_columns": [
+      "time.1"
+    ],
+    "metric_cells_checked": 210050,
+    "finite_mask_equal": true,
+    "values_equal_tolerance": true,
+    "max_abs": 1.4210854715202004e-14,
+    "marker_equal": true,
+    "hf_sha256": "464dcc215afe145d37f8b107ea291df7ffc0691756d375c54ddc1c09d0a2ac74"
+  },
+  {
+    "system": "ss",
+    "case": "re1ss_carts_cpu_1",
+    "raw_csv_shape": [
+      721,
+      438
+    ],
+    "official_selected_csv": "ss_simple_data.csv",
+    "official_selected_width": 60,
+    "hf_shape": [
+      721,
+      60
+    ],
+    "dropped_duplicate_time_columns": [],
+    "metric_cells_checked": 43260,
+    "finite_mask_equal": true,
+    "values_equal_tolerance": true,
+    "max_abs": 7.105427357601002e-15,
+    "marker_equal": true,
+    "hf_sha256": "25d22bb722e4a83d33d5e061012eeb5c3986bd3627c3fd5f2f41abce2a35df3d"
+  },
+  {
+    "system": "tt",
+    "case": "re1tt_ts-auth-service_cpu_1",
+    "raw_csv_shape": [
+      961,
+      1242
+    ],
+    "official_selected_csv": "tt_simple_data.csv",
+    "official_selected_width": 221,
+    "hf_shape": [
+      961,
+      221
+    ],
+    "dropped_duplicate_time_columns": [],
+    "metric_cells_checked": 212193,
+    "finite_mask_equal": true,
+    "values_equal_tolerance": true,
+    "max_abs": 7.105427357601002e-15,
+    "marker_equal": true,
+    "hf_sha256": "15dd9821d1091e525429fd912411fc6202a1b386f284a06ac4ff8e8d5830e4f7"
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "stage": "rca_rank_heldout90_v1",
+    "case": "re2ob_checkoutservice_disk_1",
+    "expected_sha256": "d1a58f0909273ae4467670ee51a8f1af85ccef64f3fffc0ed3f2c64c205e211d",
+    "actual_sha256": "d1a58f0909273ae4467670ee51a8f1af85ccef64f3fffc0ed3f2c64c205e211d",
+    "match": true,
+    "bytes": 76799,
+    "wall_s": 4.686
+  },
+  {
+    "stage": "rca_order_v1",
+    "case": "re2ob_currencyservice_cpu_1",
+    "expected_sha256": "b3fed1128c66188469a3cf4dbbad4c23951e6fa338e54cba25ce2d90a1b189a2",
+    "actual_sha256": "b3fed1128c66188469a3cf4dbbad4c23951e6fa338e54cba25ce2d90a1b189a2",
+    "match": true,
+    "bytes": 65402,
+    "wall_s": 4.004
+  },
+  {
+    "stage": "rca_imputation_v1",
+    "case": "re2ob_checkoutservice_disk_1",
+    "expected_sha256": "e10e90fc40076fae4258d6784c4b384471c5466c9ed9e08c236dce224598eb24",
+    "actual_sha256": "e10e90fc40076fae4258d6784c4b384471c5466c9ed9e08c236dce224598eb24",
+    "match": true,
+    "bytes": 104811,
+    "wall_s": 3.563
+  },
+  {
+    "stage": "rca_order_imputation_v1",
+    "case": "re2ob_currencyservice_cpu_1",
+    "expected_sha256": "24a433bae1d9516c6dac13ae38080541ad741cb1de0e09349a77eff6a418130f",
+    "actual_sha256": "24a433bae1d9516c6dac13ae38080541ad741cb1de0e09349a77eff6a418130f",
+    "match": true,
+    "bytes": 93720,
+    "wall_s": 2.362
+  },
+  {
+    "stage": "rca_phase_sweep90_v1",
+    "case": "re2ob_checkoutservice_disk_1",
+    "expected_sha256": "a3fd4a83746f91ab53ccba9bf2c25452831dbba31521178ef9811f21de880d20",
+    "actual_sha256": "a3fd4a83746f91ab53ccba9bf2c25452831dbba31521178ef9811f21de880d20",
+    "match": true,
+    "bytes": 18885,
+    "wall_s": 3.29
+  },
+  {
+    "stage": "rca_phase_complete90_v1",
+    "case": "re2ob_checkoutservice_disk_1",
+    "expected_sha256": "41ed930015c17a9ec90ff715e8ac51a0f775afd897437313628da2b05343f485",
+    "actual_sha256": "41ed930015c17a9ec90ff715e8ac51a0f775afd897437313628da2b05343f485",
+    "match": true,
+    "bytes": 19416,
+    "wall_s": 4.428
+  },
+  {
+    "stage": "rca_calibration_oracle162_v1",
+    "case": "re2ob_checkoutservice_disk_1",
+    "expected_sha256": "49d2002fd1430cde172d0259d55b289462f40c19db70e6281d2dbe5b5c81a86a",
+    "actual_sha256": "49d2002fd1430cde172d0259d55b289462f40c19db70e6281d2dbe5b5c81a86a",
+    "match": true,
+    "bytes": 35496,
+    "wall_s": 3.319
+  },
+  {
+    "stage": "rca_calibration_oracle162_v1",
+    "case": "re2ob_currencyservice_cpu_1",
+    "expected_sha256": "0a94d31760e797c5df7740d601c8aadc558cc94d18d6f23caba6a2e4eb4e5d8c",
+    "actual_sha256": "0a94d31760e797c5df7740d601c8aadc558cc94d18d6f23caba6a2e4eb4e5d8c",
+    "match": true,
+    "bytes": 34711,
+    "wall_s": 4.668
+  }
+]

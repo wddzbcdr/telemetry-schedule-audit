@@ -1,0 +1,25 @@
+Verified 8 main runs, 896 exact successful own-process stat reads; all complete-block group multisets verified, all children reaped.
+1 full 256 8 collector CPU ms 159.4 read wall p95 ms 1.725 tick lag max ms 174.903 target hot CPU s 2.886 worker CPU total s 13.825
+1 rr4 64 2 collector CPU ms 81.43 read wall p95 ms 32.197 tick lag max ms 35.911 target hot CPU s 2.94 worker CPU total s 13.057
+1 burst4p1 64 8 collector CPU ms 55.44 read wall p95 ms 2.524 tick lag max ms 36.977 target hot CPU s 2.964 worker CPU total s 13.288
+1 burst4p2 64 8 collector CPU ms 48.62 read wall p95 ms 1.779 tick lag max ms 38.566 target hot CPU s 2.994 worker CPU total s 12.909
+2 burst4p2 64 8 collector CPU ms 56.97 read wall p95 ms 2.536 tick lag max ms 39.83 target hot CPU s 2.942 worker CPU total s 13.75
+2 burst4p1 64 8 collector CPU ms 42.81 read wall p95 ms 1.984 tick lag max ms 40.254 target hot CPU s 3.007 worker CPU total s 13.437
+2 rr4 64 2 collector CPU ms 61.21 read wall p95 ms 3.035 tick lag max ms 38.45 target hot CPU s 2.959 worker CPU total s 13.47
+2 full 256 8 collector CPU ms 119.69 read wall p95 ms 1.026 tick lag max ms 68.223 target hot CPU s 2.905 worker CPU total s 13.345
+live 1 full target rate pre/post 0.04802187929068283 0.18655860160825147 other max delta 0.0005348157737479486 strict highest True
+live 1 rr4 target rate pre/post 0.041168644786679434 0.1850082836302693 other max delta 0.00013867962637960363 strict highest True
+live 1 burst4p1 target rate pre/post 0.040035371314889545 0.18753931296703727 other max delta 0.0006508318478877298 strict highest True
+live 1 burst4p2 target rate pre/post 0.04141319152991138 0.1902781238967104 other max delta 0.0015716152584547283 strict highest True
+live 2 full target rate pre/post 0.0406160736008378 0.18074280348918367 other max delta 0.0010034472428737118 strict highest True
+live 2 rr4 target rate pre/post 0.04124732554408589 0.18749016735940802 other max delta 0.0027448166800358442 strict highest True
+live 2 burst4p1 target rate pre/post 0.04376466963624652 0.18977668630979475 other max delta 0.0012434361891545329 strict highest True
+live 2 burst4p2 target rate pre/post 0.043523743617019384 0.18488011488237482 other max delta 0.0014536561040658993 strict highest True
+offline_mask_same_full_run 1 full target rate pre/post 0.04802187929068283 0.18655860160825147 other max delta 0.0005348157737479486 strict highest True
+offline_mask_same_full_run 1 rr4 target rate pre/post 0.04385801990243607 0.18229133844211168 other max delta 0.00019475015193518713 strict highest True
+offline_mask_same_full_run 1 burst4p1 target rate pre/post 0.046198613984041084 0.18391712525529902 other max delta 0.0011267124687741326 strict highest True
+offline_mask_same_full_run 1 burst4p2 target rate pre/post 0.04498101233212541 0.1845891855274458 other max delta -0.00041523463828394697 strict highest True
+offline_mask_same_full_run 2 full target rate pre/post 0.0406160736008378 0.18074280348918367 other max delta 0.0010034472428737118 strict highest True
+offline_mask_same_full_run 2 rr4 target rate pre/post 0.041227059728882506 0.18433642653350185 other max delta 0.0024191338084426986 strict highest True
+offline_mask_same_full_run 2 burst4p1 target rate pre/post 0.041305650489150414 0.1826365355353834 other max delta 0.0023802882527403993 strict highest True
+offline_mask_same_full_run 2 burst4p2 target rate pre/post 0.04126275340328128 0.18449079585603861 other max delta 0.0024191338084426986 strict highest True

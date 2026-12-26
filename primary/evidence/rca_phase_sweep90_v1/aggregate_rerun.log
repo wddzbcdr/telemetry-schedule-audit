@@ -1,0 +1,14 @@
+{"cases": 90, "conditions": 17820, "failed": 0, "canonical_parity_expected": 720, "canonical_parity_passed": 720, "canonical_vector_passed": 720, "scalar_fallbacks": 0, "canonical_parity_failed": 0, "nonrankable": 0}
+horizon          mode          kind  delta_AC1_min  delta_AC1_max  delta_AC1_mean  delta_MRR_min  delta_MRR_max  delta_MRR_mean
+   full     canonical     fixed_rr0           -9.0           -1.0         -7.1875      -0.051852       0.007884       -0.040595
+   full     canonical same_rotation           -9.0            3.0         -2.5625      -0.057606       0.016667       -0.014917
+   full  carry_nozero     fixed_rr0           -2.0            1.0         -0.9375      -0.012963       0.007037       -0.005565
+   full  carry_nozero same_rotation           -1.0            2.0          0.2500      -0.007963       0.013519        0.001591
+   full observed_only     fixed_rr0           -3.0            0.0         -1.8125      -0.018519       0.001852       -0.009871
+   full observed_only same_rotation           -2.0            2.0         -0.0625      -0.011111       0.014074       -0.000527
+short60     canonical     fixed_rr0           -3.0            3.0         -2.0625      -0.016667       0.025926       -0.010880
+short60     canonical same_rotation           -8.0            3.0         -1.1875      -0.044444       0.025926       -0.006829
+short60  carry_nozero     fixed_rr0            0.0            3.0          1.9375      -0.000926       0.017593        0.010185
+short60  carry_nozero same_rotation           -3.0            2.0         -0.1875      -0.020370       0.013889       -0.001852
+short60 observed_only     fixed_rr0            1.0            3.0          1.8750       0.006481       0.019444        0.011748
+short60 observed_only same_rotation           -3.0            2.0          0.0000      -0.020370       0.015741       -0.000984

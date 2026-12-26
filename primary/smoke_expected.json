@@ -1,0 +1,124 @@
+[
+  {
+    "stage": "rca_rank_heldout90_v1",
+    "case": {
+      "case": "re2ob_checkoutservice_disk_1",
+      "system": "ob",
+      "root_cause_service": "checkoutservice",
+      "fault": "disk",
+      "rep": 1,
+      "inject_index_unix_s": 1705373910
+    },
+    "kind": "original",
+    "relative_output": "checkpoints/re2ob_checkoutservice_disk_1.json",
+    "sha256": "d1a58f0909273ae4467670ee51a8f1af85ccef64f3fffc0ed3f2c64c205e211d",
+    "bytes": 76799
+  },
+  {
+    "stage": "rca_order_v1",
+    "case": {
+      "case": "re2ob_currencyservice_cpu_1",
+      "system": "ob",
+      "root_cause_service": "currencyservice",
+      "fault": "cpu",
+      "rep": 1,
+      "inject_index_unix_s": 1705682817
+    },
+    "kind": "original",
+    "relative_output": "checkpoints/re2ob_currencyservice_cpu_1.json",
+    "sha256": "b3fed1128c66188469a3cf4dbbad4c23951e6fa338e54cba25ce2d90a1b189a2",
+    "bytes": 65402
+  },
+  {
+    "stage": "rca_imputation_v1",
+    "case": {
+      "case": "re2ob_checkoutservice_disk_1",
+      "system": "ob",
+      "root_cause_service": "checkoutservice",
+      "fault": "disk",
+      "rep": 1,
+      "inject_index_unix_s": 1705373910
+    },
+    "kind": "sensitivity",
+    "relative_output": "checkpoints/re2ob_checkoutservice_disk_1.json.gz",
+    "sha256": "e10e90fc40076fae4258d6784c4b384471c5466c9ed9e08c236dce224598eb24",
+    "bytes": 104811
+  },
+  {
+    "stage": "rca_order_imputation_v1",
+    "case": {
+      "case": "re2ob_currencyservice_cpu_1",
+      "system": "ob",
+      "root_cause_service": "currencyservice",
+      "fault": "cpu",
+      "rep": 1,
+      "inject_index_unix_s": 1705682817
+    },
+    "kind": "sensitivity",
+    "relative_output": "checkpoints/re2ob_currencyservice_cpu_1.json.gz",
+    "sha256": "24a433bae1d9516c6dac13ae38080541ad741cb1de0e09349a77eff6a418130f",
+    "bytes": 93720
+  },
+  {
+    "stage": "rca_phase_sweep90_v1",
+    "case": {
+      "case": "re2ob_checkoutservice_disk_1",
+      "system": "ob",
+      "root_cause_service": "checkoutservice",
+      "fault": "disk",
+      "rep": 1,
+      "inject_index_unix_s": 1705373910
+    },
+    "kind": "sweep",
+    "relative_output": "checkpoints/re2ob_checkoutservice_disk_1.json.gz",
+    "sha256": "a3fd4a83746f91ab53ccba9bf2c25452831dbba31521178ef9811f21de880d20",
+    "bytes": 18885
+  },
+  {
+    "stage": "rca_phase_complete90_v1",
+    "case": {
+      "case": "re2ob_checkoutservice_disk_1",
+      "system": "ob",
+      "root_cause_service": "checkoutservice",
+      "fault": "disk",
+      "rep": 1,
+      "inject_index_unix_s": 1705373910
+    },
+    "kind": "sweep",
+    "relative_output": "checkpoints/re2ob_checkoutservice_disk_1.json.gz",
+    "sha256": "41ed930015c17a9ec90ff715e8ac51a0f775afd897437313628da2b05343f485",
+    "bytes": 19416
+  },
+  {
+    "stage": "rca_calibration_oracle162_v1",
+    "case": {
+      "case": "re2ob_checkoutservice_disk_1",
+      "system": "ob",
+      "root_cause_service": "checkoutservice",
+      "fault": "disk",
+      "rep": 1,
+      "inject_index_unix_s": 1705373910,
+      "cohort": "disk_socket"
+    },
+    "kind": "calibration",
+    "relative_output": "checkpoints/re2ob_checkoutservice_disk_1.json.gz",
+    "sha256": "49d2002fd1430cde172d0259d55b289462f40c19db70e6281d2dbe5b5c81a86a",
+    "bytes": 35496
+  },
+  {
+    "stage": "rca_calibration_oracle162_v1",
+    "case": {
+      "case": "re2ob_currencyservice_cpu_1",
+      "system": "ob",
+      "root_cause_service": "currencyservice",
+      "fault": "cpu",
+      "rep": 1,
+      "inject_index_unix_s": 1705682817,
+      "cohort": "cpu_delay"
+    },
+    "kind": "calibration",
+    "relative_output": "checkpoints/re2ob_currencyservice_cpu_1.json.gz",
+    "sha256": "0a94d31760e797c5df7740d601c8aadc558cc94d18d6f23caba6a2e4eb4e5d8c",
+    "bytes": 34711
+  }
+]

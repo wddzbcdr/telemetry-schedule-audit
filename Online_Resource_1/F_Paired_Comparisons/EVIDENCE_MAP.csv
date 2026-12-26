@@ -1,0 +1,19 @@
+Manuscript location,Sources (bare names inherit preceding directory),Output relative to F/results,Selection or calculation
+"§§1, 5.1 / Table 3",B/S1_reference_matrix_90cases.csv + B/S18_complete_block_phase_summary.csv,budget.csv,"nsigma, canonical, RR16 r0 vs burst p1. Compare original and trimmed endpoints, planned vs observed and pre vs post."
+"§§1, 5.2–5.3 / Table 4",E/results/eligibility.csv.gz + E/code/controls.py,eligibility.csv + changed_hits.csv,"Group by variant and policy. Inspect re2ob_currencyservice_socket_1, full, nsigma, canonical. Ordering uses CPU and DELAY. Check BARO short60 separately."
+§5.4.1 / Table 5a / Fig. 4A,C/S22_calibration_summary.csv + S22_calibration_between_masks.csv,../F3_fixed_post_counts.csv,"First four body rows only, one four-mask intersection. See root README for Fig. 4B."
+"§§3.3, 5.4.5, 8 / Table 5b / abstract and letter",E/results/phase_calibration.csv.gz + E/results/phase_calibration_summary.csv,calibration.csv,"matched, oracle, RE2 and RE1 with and without tt. Positive means shift toward stagger. Compute on paired differences. Compare nozero separately."
+§5.4.5 / fixed vs matched offsets and scale controls,E/results/phase_calibration.csv.gz + E/code/phase_calibration.py,calibration.csv,"Compare reference and matched base_hit_gap. See variable_catalog_cases, oracle_mean, oracle_scale, RE2 tt and both arms."
+§6.1 / Table 8,D/S49_catalog_mechanism_summary.json,metric_winners.csv,"full_canonical_winner_prefix, small, baro, n- grouped by system."
+§6.1 / Table 8 context,D/S49_view_summary.csv,"source_sha256.txt + rebuild.py, step 5","BARO, canonical full acquisition, by system and view."
+§6.3 / timing and rank,E/results/baro_end_to_end.json,"source_sha256.txt + rebuild.py, step 5",Valid first change points and joint success under the original 60-second rule.
+§7.3 / SocialNetwork endpoints,E/results/eadro_trim_check.csv,"source_sha256.txt + rebuild.py, step 5","36 records, both initializations. Count rank one before and after the trim."
+§6.2 / Table 9,E/results/circa_90.csv + E/results/input_geometry.csv,circa.csv,"Join case, system, fault, policy. Deficient if numerical rank < columns. Valid is a ranking, not a hit."
+§7.3 / Table 13a,E/PLAN_AUDIT.md + E/results/audit_cases.csv.gz + audit_comparisons.csv + audit_sensitivity.csv,performance.csv,"A vs B per receiver, 16 rotations per fault. t intervals, full hits, joint and marginal coverage, service regrouping and three loss denominators."
+§7.3.1 / Table 13b and Fig. 6,E/results/audit_cases.csv.gz + audit_sensitivity.csv,phases.csv + performance.csv,ample. One difference per phase. beyond5 counts strict exceedances. A_only and B_only count pairs.
+§7.3.1 / sensitivity,E/results/audit_outcomes.csv + audit_cases.csv.gz,margins.csv,"Compare five-point planned and three-point illustrative margins, with the same eligibility gate."
+§7.3.2 / Table 14,E/code/audit_cases.py + E/results/audit_cases.csv.gz,capacity.csv,"ample, maximum depth by system and schedule across cases and rotations. Check queue64 for loss."
+§7.3.2 / Table 15 and letter,E/results/audit_cases.csv.gz,transitions.csv + transition_pairs.csv,"B only. Align ample with queue64. Count former hits losing eligibility, eligible hits becoming misses and new hits."
+§7.3.3 / Table 16,E/results/audit_http.csv + audit_cases.csv.gz + E/code/audit_http.py,transport.csv,"Rotation 1. Aggregate target and burst GET, POST and bytes by primary cohort. Compare bytes to burst."
+§4 / historical run,E/results/repaired_driver.log + E/results/PLAN_AUDIT.sha256,source_sha256.txt,Checks on the included completion log and hashes. Other machine log absent.
+§§4–7 / secondary and historical tables,"Prior manuscript Tables 8, 3, 5, 13 respectively",../F1_secondary_probes.csv through ../F4_audit_hits.csv,"Exports, unchanged cell content. See README for scope."

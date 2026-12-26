@@ -1,0 +1,121 @@
+{
+  "cases": 72,
+  "conditions": 5184,
+  "failed": 0,
+  "empty": 0,
+  "raw_metric_condition_rows": 883512,
+  "canonical_conditions": 1728,
+  "canonical_vector_mismatches": 0,
+  "canonical_scalar_mismatches": 0,
+  "complete_metric_comparisons": 93268,
+  "complete_score_or_inclusion_mismatch": 0,
+  "canonical_nonexact_case_keys": []
+}
+all full balanced16 canonical 67 0.9572 144.1 0
+all full balanced16 carry_nozero 64 0.9274 142.2 0
+all full balanced16 observed_only 65 0.9343 142.1 0
+all full burst16p1 canonical 65 0.941 144.1 0
+all full burst16p1 carry_nozero 63 0.9206 142.2 0
+all full burst16p1 observed_only 64 0.9275 142.2 0
+all full burst16p8 canonical 66 0.9549 144.1 0
+all full burst16p8 carry_nozero 64 0.9278 142.2 0
+all full burst16p8 observed_only 64 0.9279 142.1 0
+all full full canonical 64 0.9255 142.3 0
+all full full carry_nozero 65 0.9324 142.3 0
+all full full observed_only 65 0.9324 142.3 0
+all full hash16 canonical 64 0.9387 144.0 0
+all full hash16 carry_nozero 65 0.9324 142.1 0
+all full hash16 observed_only 66 0.9395 142.1 0
+all full rr16 canonical 58 0.894 143.9 0
+all full rr16 carry_nozero 65 0.9347 142.2 0
+all full rr16 observed_only 65 0.9347 142.2 0
+all short60 balanced16 canonical 67 0.9595 135.2 0
+all short60 balanced16 carry_nozero 65 0.9403 134.6 0
+all short60 balanced16 observed_only 65 0.9403 130.4 0
+all short60 burst16p1 canonical 64 0.9322 136.0 0
+all short60 burst16p1 carry_nozero 61 0.9096 135.3 0
+all short60 burst16p1 observed_only 62 0.9154 132.4 0
+all short60 burst16p8 canonical 67 0.9595 135.9 0
+all short60 burst16p8 carry_nozero 64 0.9333 135.2 0
+all short60 burst16p8 observed_only 65 0.9403 132.3 0
+all short60 full canonical 68 0.9623 135.1 0
+all short60 full carry_nozero 68 0.9623 135.1 0
+all short60 full observed_only 68 0.9623 135.0 0
+all short60 hash16 canonical 64 0.9259 134.9 0
+all short60 hash16 carry_nozero 64 0.9275 134.3 0
+all short60 hash16 observed_only 64 0.9265 130.5 0
+all short60 rr16 canonical 59 0.9039 135.4 0
+all short60 rr16 carry_nozero 65 0.9391 134.9 0
+all short60 rr16 observed_only 65 0.9391 132.0 0
+tt_cpu full balanced16 canonical 11 0.9444 314.7 0
+tt_cpu full balanced16 carry_nozero 11 0.9226 311.8 0
+tt_cpu full balanced16 observed_only 11 0.9226 311.7 0
+tt_cpu full burst16p1 canonical 10 0.8958 314.5 0
+tt_cpu full burst16p1 carry_nozero 10 0.8819 311.7 0
+tt_cpu full burst16p1 observed_only 10 0.8819 311.7 0
+tt_cpu full burst16p8 canonical 10 0.9167 314.7 0
+tt_cpu full burst16p8 carry_nozero 10 0.8833 311.8 0
+tt_cpu full burst16p8 observed_only 10 0.8843 311.8 0
+tt_cpu full full canonical 10 0.8694 312.0 0
+tt_cpu full full carry_nozero 10 0.8694 312.0 0
+tt_cpu full full observed_only 10 0.8694 312.0 0
+tt_cpu full hash16 canonical 8 0.8194 314.4 0
+tt_cpu full hash16 carry_nozero 10 0.8694 311.6 0
+tt_cpu full hash16 observed_only 10 0.8704 311.5 0
+tt_cpu full rr16 canonical 8 0.8056 314.0 0
+tt_cpu full rr16 carry_nozero 10 0.8833 311.8 0
+tt_cpu full rr16 observed_only 10 0.8833 311.8 0
+tt_cpu short60 balanced16 canonical 11 0.9583 292.8 0
+tt_cpu short60 balanced16 carry_nozero 11 0.9583 292.3 0
+tt_cpu short60 balanced16 observed_only 11 0.9583 283.0 0
+tt_cpu short60 burst16p1 canonical 11 0.9583 294.7 0
+tt_cpu short60 burst16p1 carry_nozero 11 0.9583 294.0 0
+tt_cpu short60 burst16p1 observed_only 11 0.9583 288.6 0
+tt_cpu short60 burst16p8 canonical 11 0.9583 294.9 0
+tt_cpu short60 burst16p8 carry_nozero 11 0.9583 294.5 0
+tt_cpu short60 burst16p8 observed_only 11 0.9583 288.8 0
+tt_cpu short60 full canonical 11 0.9583 294.1 0
+tt_cpu short60 full carry_nozero 11 0.9583 294.1 0
+tt_cpu short60 full observed_only 11 0.9583 294.1 0
+tt_cpu short60 hash16 canonical 11 0.9583 293.2 0
+tt_cpu short60 hash16 carry_nozero 11 0.9583 292.8 0
+tt_cpu short60 hash16 observed_only 11 0.9583 285.4 0
+tt_cpu short60 rr16 canonical 9 0.875 293.9 0
+tt_cpu short60 rr16 carry_nozero 11 0.9583 293.8 0
+tt_cpu short60 rr16 observed_only 11 0.9583 287.7 0
+tt_delay full balanced16 canonical 12 1.0 315.2 0
+tt_delay full balanced16 carry_nozero 9 0.85 312.0 0
+tt_delay full balanced16 observed_only 9 0.85 311.7 0
+tt_delay full burst16p1 canonical 11 0.9375 315.1 0
+tt_delay full burst16p1 carry_nozero 10 0.8917 312.0 0
+tt_delay full burst16p1 observed_only 10 0.8917 311.8 0
+tt_delay full burst16p8 canonical 12 1.0 315.0 0
+tt_delay full burst16p8 carry_nozero 10 0.8917 311.8 0
+tt_delay full burst16p8 observed_only 10 0.8917 311.4 0
+tt_delay full full canonical 10 0.8917 312.3 0
+tt_delay full full carry_nozero 10 0.8917 312.2 0
+tt_delay full full observed_only 10 0.8917 312.0 0
+tt_delay full hash16 canonical 11 0.9583 315.0 0
+tt_delay full hash16 carry_nozero 10 0.8917 311.6 0
+tt_delay full hash16 observed_only 11 0.9333 311.4 0
+tt_delay full rr16 canonical 5 0.7083 315.0 0
+tt_delay full rr16 carry_nozero 10 0.8917 312.1 0
+tt_delay full rr16 observed_only 10 0.8917 311.9 0
+tt_delay short60 balanced16 canonical 12 1.0 296.1 0
+tt_delay short60 balanced16 carry_nozero 10 0.9028 294.8 0
+tt_delay short60 balanced16 observed_only 10 0.9028 283.9 0
+tt_delay short60 burst16p1 canonical 11 0.9333 298.0 0
+tt_delay short60 burst16p1 carry_nozero 10 0.8854 297.0 0
+tt_delay short60 burst16p1 observed_only 10 0.8854 289.1 0
+tt_delay short60 burst16p8 canonical 12 1.0 297.4 0
+tt_delay short60 burst16p8 carry_nozero 11 0.9444 296.1 0
+tt_delay short60 burst16p8 observed_only 11 0.9444 288.1 0
+tt_delay short60 full canonical 11 0.9375 295.2 0
+tt_delay short60 full carry_nozero 11 0.9375 295.0 0
+tt_delay short60 full observed_only 11 0.9375 294.8 0
+tt_delay short60 hash16 canonical 10 0.875 294.3 0
+tt_delay short60 hash16 carry_nozero 11 0.9236 293.2 0
+tt_delay short60 hash16 observed_only 11 0.9242 283.8 0
+tt_delay short60 rr16 canonical 5 0.7083 295.8 0
+tt_delay short60 rr16 carry_nozero 10 0.8958 294.8 0
+tt_delay short60 rr16 observed_only 10 0.8958 287.8 0

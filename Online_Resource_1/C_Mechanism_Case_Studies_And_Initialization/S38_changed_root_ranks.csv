@@ -1,0 +1,3 @@
+case,cohort,horizon,policy,mode,affected,removed,root,rank_before,rank_after,mrr_before,mrr_after,top1_before,top1_after,changed_rank,service_order_changed,removed_metric,root_present_after
+re2tt_ts-train-service_delay_1,cpu_delay,full,rr16,policy_canonical_pre,True,1,ts-train-service,2,1,0.5,1.0,False,True,True,True,ts-admin-travel-service_latency-90,True
+re2tt_ts-train-service_delay_1,cpu_delay,short60,rr16,policy_canonical_pre,True,1,ts-train-service,2,1,0.5,1.0,False,True,True,True,ts-admin-travel-service_latency-90,True

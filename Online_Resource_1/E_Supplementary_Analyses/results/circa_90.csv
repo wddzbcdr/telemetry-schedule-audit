@@ -1,0 +1,271 @@
+case,system,fault,policy,status,error,root_rank,nonzero_edges,wall_s
+re2ob_checkoutservice_disk_1,ob,disk,rr16,valid,,1.0,268.0,25.1
+re2ob_checkoutservice_disk_1,ob,disk,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,3.1
+re2ob_checkoutservice_disk_1,ob,disk,full,valid,,1.0,328.0,18.2
+re2ob_checkoutservice_disk_2,ob,disk,rr16,valid,,1.0,240.0,23.7
+re2ob_checkoutservice_disk_2,ob,disk,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,2.9
+re2ob_checkoutservice_disk_2,ob,disk,full,valid,,1.0,228.0,17.4
+re2ob_checkoutservice_disk_3,ob,disk,rr16,valid,,1.0,238.0,26.0
+re2ob_checkoutservice_disk_3,ob,disk,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,3.0
+re2ob_checkoutservice_disk_3,ob,disk,full,valid,,1.0,264.0,16.9
+re2ob_currencyservice_disk_1,ob,disk,rr16,valid,,2.0,248.0,28.9
+re2ob_currencyservice_disk_1,ob,disk,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,2.6
+re2ob_currencyservice_disk_1,ob,disk,full,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,4.2
+re2ob_currencyservice_disk_2,ob,disk,rr16,valid,,2.0,260.0,28.8
+re2ob_currencyservice_disk_2,ob,disk,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,3.5
+re2ob_currencyservice_disk_2,ob,disk,full,valid,,1.0,276.0,23.2
+re2ob_currencyservice_disk_3,ob,disk,rr16,valid,,2.0,262.0,31.5
+re2ob_currencyservice_disk_3,ob,disk,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,3.7
+re2ob_currencyservice_disk_3,ob,disk,full,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,3.6
+re2ob_emailservice_disk_1,ob,disk,rr16,valid,,1.0,248.0,27.8
+re2ob_emailservice_disk_1,ob,disk,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,3.7
+re2ob_emailservice_disk_1,ob,disk,full,valid,,1.0,302.0,20.0
+re2ob_emailservice_disk_2,ob,disk,rr16,valid,,1.0,252.0,28.5
+re2ob_emailservice_disk_2,ob,disk,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,3.7
+re2ob_emailservice_disk_2,ob,disk,full,valid,,1.0,298.0,22.7
+re2ob_emailservice_disk_3,ob,disk,rr16,valid,,1.0,290.0,28.1
+re2ob_emailservice_disk_3,ob,disk,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,3.8
+re2ob_emailservice_disk_3,ob,disk,full,valid,,1.0,312.0,21.9
+re2ob_productcatalogservice_disk_1,ob,disk,rr16,valid,,1.0,226.0,23.0
+re2ob_productcatalogservice_disk_1,ob,disk,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,3.2
+re2ob_productcatalogservice_disk_1,ob,disk,full,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,3.7
+re2ob_productcatalogservice_disk_2,ob,disk,rr16,valid,,1.0,226.0,25.0
+re2ob_productcatalogservice_disk_2,ob,disk,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,3.4
+re2ob_productcatalogservice_disk_2,ob,disk,full,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,3.1
+re2ob_productcatalogservice_disk_3,ob,disk,rr16,valid,,2.0,242.0,29.1
+re2ob_productcatalogservice_disk_3,ob,disk,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,3.0
+re2ob_productcatalogservice_disk_3,ob,disk,full,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,4.1
+re2ob_recommendationservice_disk_1,ob,disk,rr16,valid,,1.0,256.0,25.7
+re2ob_recommendationservice_disk_1,ob,disk,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,3.5
+re2ob_recommendationservice_disk_1,ob,disk,full,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,2.6
+re2ob_recommendationservice_disk_2,ob,disk,rr16,valid,,1.0,248.0,24.5
+re2ob_recommendationservice_disk_2,ob,disk,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,3.5
+re2ob_recommendationservice_disk_2,ob,disk,full,valid,,1.0,294.0,17.8
+re2ob_recommendationservice_disk_3,ob,disk,rr16,valid,,1.0,258.0,32.3
+re2ob_recommendationservice_disk_3,ob,disk,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,5.0
+re2ob_recommendationservice_disk_3,ob,disk,full,valid,,1.0,286.0,22.7
+re2ob_checkoutservice_socket_1,ob,socket,rr16,valid,,1.0,262.0,42.1
+re2ob_checkoutservice_socket_1,ob,socket,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,3.5
+re2ob_checkoutservice_socket_1,ob,socket,full,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,4.3
+re2ob_checkoutservice_socket_2,ob,socket,rr16,valid,,1.0,252.0,27.6
+re2ob_checkoutservice_socket_2,ob,socket,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,3.7
+re2ob_checkoutservice_socket_2,ob,socket,full,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,3.6
+re2ob_checkoutservice_socket_3,ob,socket,rr16,valid,,2.0,248.0,27.7
+re2ob_checkoutservice_socket_3,ob,socket,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,3.3
+re2ob_checkoutservice_socket_3,ob,socket,full,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,3.5
+re2ob_currencyservice_socket_1,ob,socket,rr16,valid,,1.0,282.0,29.6
+re2ob_currencyservice_socket_1,ob,socket,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,3.3
+re2ob_currencyservice_socket_1,ob,socket,full,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,3.5
+re2ob_currencyservice_socket_2,ob,socket,rr16,valid,,2.0,240.0,28.3
+re2ob_currencyservice_socket_2,ob,socket,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,3.4
+re2ob_currencyservice_socket_2,ob,socket,full,valid,,2.0,250.0,19.5
+re2ob_currencyservice_socket_3,ob,socket,rr16,valid,,1.0,246.0,24.9
+re2ob_currencyservice_socket_3,ob,socket,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,3.4
+re2ob_currencyservice_socket_3,ob,socket,full,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,2.8
+re2ob_emailservice_socket_1,ob,socket,rr16,valid,,1.0,260.0,26.0
+re2ob_emailservice_socket_1,ob,socket,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,2.8
+re2ob_emailservice_socket_1,ob,socket,full,valid,,1.0,322.0,17.6
+re2ob_emailservice_socket_2,ob,socket,rr16,valid,,1.0,248.0,24.6
+re2ob_emailservice_socket_2,ob,socket,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,2.7
+re2ob_emailservice_socket_2,ob,socket,full,valid,,1.0,290.0,18.1
+re2ob_emailservice_socket_3,ob,socket,rr16,valid,,1.0,256.0,25.9
+re2ob_emailservice_socket_3,ob,socket,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,3.5
+re2ob_emailservice_socket_3,ob,socket,full,valid,,1.0,292.0,18.9
+re2ob_productcatalogservice_socket_1,ob,socket,rr16,valid,,1.0,224.0,24.5
+re2ob_productcatalogservice_socket_1,ob,socket,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,3.1
+re2ob_productcatalogservice_socket_1,ob,socket,full,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,3.9
+re2ob_productcatalogservice_socket_2,ob,socket,rr16,valid,,1.0,266.0,28.6
+re2ob_productcatalogservice_socket_2,ob,socket,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,3.5
+re2ob_productcatalogservice_socket_2,ob,socket,full,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,4.5
+re2ob_productcatalogservice_socket_3,ob,socket,rr16,valid,,3.0,250.0,22.8
+re2ob_productcatalogservice_socket_3,ob,socket,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,3.5
+re2ob_productcatalogservice_socket_3,ob,socket,full,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,3.1
+re2ob_recommendationservice_socket_1,ob,socket,rr16,valid,,2.0,244.0,27.4
+re2ob_recommendationservice_socket_1,ob,socket,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,2.8
+re2ob_recommendationservice_socket_1,ob,socket,full,valid,,2.0,282.0,22.5
+re2ob_recommendationservice_socket_2,ob,socket,rr16,valid,,1.0,260.0,27.2
+re2ob_recommendationservice_socket_2,ob,socket,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,4.0
+re2ob_recommendationservice_socket_2,ob,socket,full,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,3.3
+re2ob_recommendationservice_socket_3,ob,socket,rr16,valid,,2.0,262.0,26.9
+re2ob_recommendationservice_socket_3,ob,socket,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,4.0
+re2ob_recommendationservice_socket_3,ob,socket,full,valid,,2.0,314.0,24.9
+re2ss_carts_disk_1,ss,disk,rr16,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,3.7
+re2ss_carts_disk_1,ss,disk,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,3.2
+re2ss_carts_disk_1,ss,disk,full,valid,,2.0,320.0,23.7
+re2ss_carts_disk_2,ss,disk,rr16,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,3.1
+re2ss_carts_disk_2,ss,disk,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,3.5
+re2ss_carts_disk_2,ss,disk,full,valid,,4.0,312.0,22.2
+re2ss_carts_disk_3,ss,disk,rr16,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,3.6
+re2ss_carts_disk_3,ss,disk,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,3.6
+re2ss_carts_disk_3,ss,disk,full,valid,,4.0,298.0,23.1
+re2ss_catalogue_disk_1,ss,disk,rr16,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,3.0
+re2ss_catalogue_disk_1,ss,disk,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,3.3
+re2ss_catalogue_disk_1,ss,disk,full,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,6.2
+re2ss_catalogue_disk_2,ss,disk,rr16,valid,,1.0,250.0,39.3
+re2ss_catalogue_disk_2,ss,disk,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,3.8
+re2ss_catalogue_disk_2,ss,disk,full,valid,,1.0,252.0,30.6
+re2ss_catalogue_disk_3,ss,disk,rr16,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,2.9
+re2ss_catalogue_disk_3,ss,disk,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,3.4
+re2ss_catalogue_disk_3,ss,disk,full,valid,,1.0,368.0,29.5
+re2ss_orders_disk_1,ss,disk,rr16,valid,,6.0,262.0,45.8
+re2ss_orders_disk_1,ss,disk,burst16p1,valid,,6.0,248.0,40.7
+re2ss_orders_disk_1,ss,disk,full,valid,,7.0,254.0,46.8
+re2ss_orders_disk_2,ss,disk,rr16,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,4.1
+re2ss_orders_disk_2,ss,disk,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,4.1
+re2ss_orders_disk_2,ss,disk,full,valid,,2.0,280.0,24.6
+re2ss_orders_disk_3,ss,disk,rr16,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,4.0
+re2ss_orders_disk_3,ss,disk,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,3.3
+re2ss_orders_disk_3,ss,disk,full,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,3.4
+re2ss_payment_disk_1,ss,disk,rr16,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,2.9
+re2ss_payment_disk_1,ss,disk,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,3.4
+re2ss_payment_disk_1,ss,disk,full,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,4.2
+re2ss_payment_disk_2,ss,disk,rr16,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,3.4
+re2ss_payment_disk_2,ss,disk,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,2.8
+re2ss_payment_disk_2,ss,disk,full,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,3.3
+re2ss_payment_disk_3,ss,disk,rr16,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,3.2
+re2ss_payment_disk_3,ss,disk,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,3.5
+re2ss_payment_disk_3,ss,disk,full,valid,,3.0,310.0,26.2
+re2ss_user_disk_1,ss,disk,rr16,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,4.4
+re2ss_user_disk_1,ss,disk,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,3.2
+re2ss_user_disk_1,ss,disk,full,valid,,1.0,268.0,43.0
+re2ss_user_disk_2,ss,disk,rr16,valid,,1.0,282.0,33.2
+re2ss_user_disk_2,ss,disk,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,3.0
+re2ss_user_disk_2,ss,disk,full,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,4.7
+re2ss_user_disk_3,ss,disk,rr16,valid,,1.0,286.0,30.3
+re2ss_user_disk_3,ss,disk,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,4.0
+re2ss_user_disk_3,ss,disk,full,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,4.3
+re2ss_carts_socket_1,ss,socket,rr16,valid,,1.0,288.0,31.8
+re2ss_carts_socket_1,ss,socket,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,3.3
+re2ss_carts_socket_1,ss,socket,full,valid,,3.0,338.0,20.4
+re2ss_carts_socket_2,ss,socket,rr16,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,3.3
+re2ss_carts_socket_2,ss,socket,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,2.2
+re2ss_carts_socket_2,ss,socket,full,valid,,4.0,286.0,13.6
+re2ss_carts_socket_3,ss,socket,rr16,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,2.6
+re2ss_carts_socket_3,ss,socket,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,2.4
+re2ss_carts_socket_3,ss,socket,full,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,2.0
+re2ss_catalogue_socket_1,ss,socket,rr16,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,1.9
+re2ss_catalogue_socket_1,ss,socket,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,2.1
+re2ss_catalogue_socket_1,ss,socket,full,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,2.0
+re2ss_catalogue_socket_2,ss,socket,rr16,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,2.5
+re2ss_catalogue_socket_2,ss,socket,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,2.0
+re2ss_catalogue_socket_2,ss,socket,full,valid,,2.0,316.0,12.8
+re2ss_catalogue_socket_3,ss,socket,rr16,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,2.7
+re2ss_catalogue_socket_3,ss,socket,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,2.4
+re2ss_catalogue_socket_3,ss,socket,full,valid,,2.0,318.0,16.8
+re2ss_orders_socket_1,ss,socket,rr16,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,2.5
+re2ss_orders_socket_1,ss,socket,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,2.5
+re2ss_orders_socket_1,ss,socket,full,valid,,2.0,316.0,21.8
+re2ss_orders_socket_2,ss,socket,rr16,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,2.4
+re2ss_orders_socket_2,ss,socket,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,2.6
+re2ss_orders_socket_2,ss,socket,full,valid,,1.0,294.0,12.3
+re2ss_orders_socket_3,ss,socket,rr16,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,3.7
+re2ss_orders_socket_3,ss,socket,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,2.6
+re2ss_orders_socket_3,ss,socket,full,valid,,3.0,300.0,14.3
+re2ss_payment_socket_1,ss,socket,rr16,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,2.7
+re2ss_payment_socket_1,ss,socket,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,2.3
+re2ss_payment_socket_1,ss,socket,full,valid,,2.0,308.0,15.5
+re2ss_payment_socket_2,ss,socket,rr16,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,2.3
+re2ss_payment_socket_2,ss,socket,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,2.1
+re2ss_payment_socket_2,ss,socket,full,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,2.6
+re2ss_payment_socket_3,ss,socket,rr16,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,2.5
+re2ss_payment_socket_3,ss,socket,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,2.3
+re2ss_payment_socket_3,ss,socket,full,valid,,2.0,304.0,12.5
+re2ss_user_socket_1,ss,socket,rr16,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,2.5
+re2ss_user_socket_1,ss,socket,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,2.3
+re2ss_user_socket_1,ss,socket,full,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,2.3
+re2ss_user_socket_2,ss,socket,rr16,valid,,2.0,268.0,24.2
+re2ss_user_socket_2,ss,socket,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,2.6
+re2ss_user_socket_2,ss,socket,full,valid,,2.0,320.0,17.1
+re2ss_user_socket_3,ss,socket,rr16,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,2.7
+re2ss_user_socket_3,ss,socket,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,2.6
+re2ss_user_socket_3,ss,socket,full,valid,,3.0,276.0,13.9
+re2tt_ts-auth-service_disk_1,tt,disk,rr16,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,34.6
+re2tt_ts-auth-service_disk_1,tt,disk,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,13.7
+re2tt_ts-auth-service_disk_1,tt,disk,full,timeout,,,,300.0
+re2tt_ts-auth-service_disk_2,tt,disk,rr16,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,12.7
+re2tt_ts-auth-service_disk_2,tt,disk,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,37.3
+re2tt_ts-auth-service_disk_2,tt,disk,full,timeout,,,,300.0
+re2tt_ts-auth-service_disk_3,tt,disk,rr16,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,13.9
+re2tt_ts-auth-service_disk_3,tt,disk,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,35.2
+re2tt_ts-auth-service_disk_3,tt,disk,full,timeout,,,,300.0
+re2tt_ts-order-service_disk_1,tt,disk,rr16,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,20.8
+re2tt_ts-order-service_disk_1,tt,disk,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,11.7
+re2tt_ts-order-service_disk_1,tt,disk,full,timeout,,,,300.0
+re2tt_ts-order-service_disk_2,tt,disk,rr16,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,29.2
+re2tt_ts-order-service_disk_2,tt,disk,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,14.9
+re2tt_ts-order-service_disk_2,tt,disk,full,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,55.8
+re2tt_ts-order-service_disk_3,tt,disk,rr16,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,40.7
+re2tt_ts-order-service_disk_3,tt,disk,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,15.0
+re2tt_ts-order-service_disk_3,tt,disk,full,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,36.4
+re2tt_ts-route-service_disk_1,tt,disk,rr16,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,16.2
+re2tt_ts-route-service_disk_1,tt,disk,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,10.5
+re2tt_ts-route-service_disk_1,tt,disk,full,timeout,,,,300.0
+re2tt_ts-route-service_disk_2,tt,disk,rr16,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,30.9
+re2tt_ts-route-service_disk_2,tt,disk,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,10.0
+re2tt_ts-route-service_disk_2,tt,disk,full,timeout,,,,300.0
+re2tt_ts-route-service_disk_3,tt,disk,rr16,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,21.3
+re2tt_ts-route-service_disk_3,tt,disk,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,10.5
+re2tt_ts-route-service_disk_3,tt,disk,full,timeout,,,,300.0
+re2tt_ts-train-service_disk_1,tt,disk,rr16,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,13.5
+re2tt_ts-train-service_disk_1,tt,disk,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,14.7
+re2tt_ts-train-service_disk_1,tt,disk,full,timeout,,,,300.0
+re2tt_ts-train-service_disk_2,tt,disk,rr16,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,38.4
+re2tt_ts-train-service_disk_2,tt,disk,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,38.8
+re2tt_ts-train-service_disk_2,tt,disk,full,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,44.2
+re2tt_ts-train-service_disk_3,tt,disk,rr16,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,36.4
+re2tt_ts-train-service_disk_3,tt,disk,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,39.9
+re2tt_ts-train-service_disk_3,tt,disk,full,timeout,,,,300.0
+re2tt_ts-travel-service_disk_1,tt,disk,rr16,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,13.4
+re2tt_ts-travel-service_disk_1,tt,disk,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,16.1
+re2tt_ts-travel-service_disk_1,tt,disk,full,timeout,,,,300.0
+re2tt_ts-travel-service_disk_2,tt,disk,rr16,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,47.3
+re2tt_ts-travel-service_disk_2,tt,disk,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,34.9
+re2tt_ts-travel-service_disk_2,tt,disk,full,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,48.2
+re2tt_ts-travel-service_disk_3,tt,disk,rr16,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,31.2
+re2tt_ts-travel-service_disk_3,tt,disk,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,32.6
+re2tt_ts-travel-service_disk_3,tt,disk,full,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,36.3
+re2tt_ts-auth-service_socket_1,tt,socket,rr16,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,20.8
+re2tt_ts-auth-service_socket_1,tt,socket,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,14.0
+re2tt_ts-auth-service_socket_1,tt,socket,full,timeout,,,,300.0
+re2tt_ts-auth-service_socket_2,tt,socket,rr16,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,13.3
+re2tt_ts-auth-service_socket_2,tt,socket,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,13.8
+re2tt_ts-auth-service_socket_2,tt,socket,full,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,53.7
+re2tt_ts-auth-service_socket_3,tt,socket,rr16,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,10.5
+re2tt_ts-auth-service_socket_3,tt,socket,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,38.8
+re2tt_ts-auth-service_socket_3,tt,socket,full,timeout,,,,300.0
+re2tt_ts-order-service_socket_1,tt,socket,rr16,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,20.6
+re2tt_ts-order-service_socket_1,tt,socket,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,9.9
+re2tt_ts-order-service_socket_1,tt,socket,full,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,70.9
+re2tt_ts-order-service_socket_2,tt,socket,rr16,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,17.4
+re2tt_ts-order-service_socket_2,tt,socket,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,12.4
+re2tt_ts-order-service_socket_2,tt,socket,full,timeout,,,,300.0
+re2tt_ts-order-service_socket_3,tt,socket,rr16,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,40.7
+re2tt_ts-order-service_socket_3,tt,socket,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,38.3
+re2tt_ts-order-service_socket_3,tt,socket,full,timeout,,,,300.0
+re2tt_ts-route-service_socket_1,tt,socket,rr16,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,17.4
+re2tt_ts-route-service_socket_1,tt,socket,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,10.0
+re2tt_ts-route-service_socket_1,tt,socket,full,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,97.8
+re2tt_ts-route-service_socket_2,tt,socket,rr16,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,32.1
+re2tt_ts-route-service_socket_2,tt,socket,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,11.6
+re2tt_ts-route-service_socket_2,tt,socket,full,timeout,,,,300.0
+re2tt_ts-route-service_socket_3,tt,socket,rr16,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,42.3
+re2tt_ts-route-service_socket_3,tt,socket,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,13.9
+re2tt_ts-route-service_socket_3,tt,socket,full,timeout,,,,300.0
+re2tt_ts-train-service_socket_1,tt,socket,rr16,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,19.0
+re2tt_ts-train-service_socket_1,tt,socket,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,13.9
+re2tt_ts-train-service_socket_1,tt,socket,full,timeout,,,,300.0
+re2tt_ts-train-service_socket_2,tt,socket,rr16,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,18.2
+re2tt_ts-train-service_socket_2,tt,socket,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,29.2
+re2tt_ts-train-service_socket_2,tt,socket,full,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,74.2
+re2tt_ts-train-service_socket_3,tt,socket,rr16,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,12.9
+re2tt_ts-train-service_socket_3,tt,socket,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,13.7
+re2tt_ts-train-service_socket_3,tt,socket,full,timeout,,,,300.0
+re2tt_ts-travel-service_socket_1,tt,socket,rr16,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,10.5
+re2tt_ts-travel-service_socket_1,tt,socket,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,12.9
+re2tt_ts-travel-service_socket_1,tt,socket,full,timeout,,,,300.0
+re2tt_ts-travel-service_socket_2,tt,socket,rr16,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,40.0
+re2tt_ts-travel-service_socket_2,tt,socket,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,10.3
+re2tt_ts-travel-service_socket_2,tt,socket,full,timeout,,,,300.0
+re2tt_ts-travel-service_socket_3,tt,socket,rr16,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,14.6
+re2tt_ts-travel-service_socket_3,tt,socket,burst16p1,error,Data correlation matrix is singular. Cannot run fisherz test. Please check your data.,,,40.4
+re2tt_ts-travel-service_socket_3,tt,socket,full,timeout,,,,300.0
